@@ -67,17 +67,18 @@ public abstract class SegmentDigitRenderer {
             .normal(entry, 0f, 0f, 1f);
             vertexConsumer.vertex(entry, x2, y2, z).color(r, g, b, a)
             .texture(1f, 0f).overlay(DEFAULT_UV).light(15728880)
-            .normal(entry, 0.0f, 0.0f, 1.0f);
+            .normal(entry, 0f, 0f, 1f);
             vertexConsumer.vertex(entry, x1, y2, z).color(r, g, b, a)
             .texture(0f, 0f).overlay(DEFAULT_UV).light(15728880)
-            .normal(entry, 0.0f, 0.0f, 1.0f);
+            .normal(entry, 0f, 0f, 1f);
         });
     }
 
     static {
         for (int i = 0; i < 16; i++) {
             DIGIT_TEXTURES[i] = RegisterHelper.nsId(
-                "textures/entity/traffic_light/digit_" + i + ".png"
+                "textures/entity/traffic_light/digit_" +
+                Integer.toHexString(i) + ".png"
             );
         }
     }

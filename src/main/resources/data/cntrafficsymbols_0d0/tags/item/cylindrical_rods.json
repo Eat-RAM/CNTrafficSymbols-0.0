@@ -1,6 +1,10 @@
 {
   "values": [
     "#cntrafficsymbols_0d0:half1_cylindrical_rods",
-    "#cntrafficsymbols_0d0:full1_cylindrical_rods"
+    "#cntrafficsymbols_0d0:extended_half1_cylindrical_rods",
+    "#cntrafficsymbols_0d0:retracted_half1_cylindrical_rods",
+    "#cntrafficsymbols_0d0:full1_cylindrical_rods",
+    "#cntrafficsymbols_0d0:extended_full1_cylindrical_rods",
+    "#cntrafficsymbols_0d0:retracted_full1_cylindrical_rods"
   ]
 }

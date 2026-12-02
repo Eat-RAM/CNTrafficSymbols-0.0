@@ -6,6 +6,7 @@ from os import path
 from typing import Any, Callable, List, Optional, Tuple
 
 from . import (
+    axis9_cylindrical_rod_blockstates,
     circle_models,
     circle_parent_models,
     countdown_timer_blockstates,
@@ -19,13 +20,12 @@ from . import (
     double_loot_tables,
     doublefacefacing90_blockstates,
     dyed_ctags,
+    face9_cylindrical_rod_blockstates,
     floor_line_cross_blockstates,
     floor_line_cross_models,
     floor_line_eighths,
-    full1_cylindrical_rod_blockstates,
     full1_cylindrical_rod_recipes,
     generated_item_models,
-    half1_cylindrical_rod_blockstates,
     half1_cylindrical_rod_recipes,
     highway_exit_distance_info_loot_tables,
     highway_hm_loot_tables,
@@ -59,7 +59,10 @@ from . import (
     traffic_light_parent_models,
     traffic_light_textures,
     wideboard_models,
-    wideboard_recipes
+    wideboard_recipes,
+    yellow_grid_line_blockstates,
+    yellow_grid_line_item_models,
+    yellow_grid_line_models
 )
 
 
@@ -164,13 +167,13 @@ def main(argv: Optional[List[str]] = None) -> None:
          [out_recipes, "--tags-dir", src_tag_i] + dry_arg),
         # Advancements (1)
         (recipe_advancements.main, [out_adv, "--tags-dir", src_tag_i]+dry_arg),
-        # Blockstates (11)
+        # Blockstates (12)
         (countdown_timer_blockstates.main, [out_bst] + dry_arg),
         (doublefacefacing90_blockstates.main,
          [out_bst, "--tags-dir", src_tag_b] + dry_arg),
         (floor_line_cross_blockstates.main, [out_bst] + dry_arg),
-        (full1_cylindrical_rod_blockstates.main, [out_bst] + dry_arg),
-        (half1_cylindrical_rod_blockstates.main, [out_bst] + dry_arg),
+        (axis9_cylindrical_rod_blockstates.main, [out_bst] + dry_arg),
+        (face9_cylindrical_rod_blockstates.main, [out_bst] + dry_arg),
         (rod_with_lamp_blockstates.main, [out_bst] + dry_arg),
         (rotation_blockstates.main,
          [out_bst, "--tags-dir", src_tag_b] + dry_arg),
@@ -179,6 +182,7 @@ def main(argv: Optional[List[str]] = None) -> None:
         (tp_blockstates.main, [out_bst] + dry_arg),
         (traffic_light_blockstates.main,
          [out_bst, "--tags-dir", src_tag_b] + dry_arg),
+        (yellow_grid_line_blockstates.main, [out_bst] + dry_arg),
         # Loot tables (5)
         (double_loot_tables.main, [out_loot, "--tags-dir", src_tag_b]+dry_arg),
         (double90_loot_tables.main,
@@ -199,7 +203,8 @@ def main(argv: Optional[List[str]] = None) -> None:
         (thin_45_floor_line_item_models.main, [out_i_models] + dry_arg),
         (traffic_light_item_models.main,
          [out_i_models, "--tags-dir", src_tag_i] + dry_arg),
-        # Block models (16)
+        (yellow_grid_line_item_models.main, [out_i_models] + dry_arg),
+        # Block models (19)
         (circle_models.main, [out_b_models, "--tags-dir", src_tag_b]+dry_arg),
         (circle_parent_models.main,
          [out_b_models, "--texture", src_tex_b] + dry_arg),
@@ -222,6 +227,7 @@ def main(argv: Optional[List[str]] = None) -> None:
         (traffic_light_parent_models.main, [out_b_models] + dry_arg),
         (wideboard_models.main,
          [out_b_models, "--tags-dir", src_tag_b] + dry_arg),
+        (yellow_grid_line_models.main, [out_b_models] + dry_arg),
         # Tags (2)
         (dyed_ctags.main, [out_ctag_b] + dry_arg),
         (dyed_ctags.main, [out_ctag_i] + dry_arg),

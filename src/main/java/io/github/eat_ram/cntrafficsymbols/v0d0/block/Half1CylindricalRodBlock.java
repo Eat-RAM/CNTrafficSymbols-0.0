@@ -14,15 +14,17 @@ import net.minecraft.state.StateManager;
 import net.minecraft.util.math.BlockMirror;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.BlockRotation;
+import net.minecraft.util.math.Vec3d;
 import net.minecraft.util.shape.VoxelShape;
 import net.minecraft.world.BlockView;
+import org.jetbrains.annotations.Contract;
 
 import static io.github.eat_ram.cntrafficsymbols.core.helper.RangeUtil
               .closedRangeTo;
 
 public class Half1CylindricalRodBlock extends AbstractCylindricalRodBlock
 implements FluidloggedConfigurable {
-    private static final VoxelShape[] COLLISION_SHAPES_BY_ID = {
+    static final VoxelShape[] COLLISION_SHAPES_BY_ID = {
         WEST_CENTER, WEST_UPPER, WEST_UPPERSOUTH, WEST_SOUTH, WEST_LOWERSOUTH,
         WEST_LOWER, WEST_LOWERNORTH, WEST_NORTH, WEST_UPPERNORTH, EAST_CENTER,
         EAST_UPPER, EAST_UPPERSOUTH, EAST_SOUTH, EAST_LOWERSOUTH, EAST_LOWER,
@@ -36,7 +38,7 @@ implements FluidloggedConfigurable {
         SOUTH_EAST, SOUTH_LOWEREAST, SOUTH_LOWER, SOUTH_LOWERWEST, SOUTH_WEST,
         SOUTH_UPPERWEST
     };
-    private static final VoxelShape[] OUTLINE_SHAPES_BY_ID = {
+    static final VoxelShape[] OUTLINE_SHAPES_BY_ID = {
         OUTLINE_WEST_CENTER, OUTLINE_WEST_UPPER, OUTLINE_WEST_UPPERSOUTH,
         OUTLINE_WEST_SOUTH, OUTLINE_WEST_LOWERSOUTH, OUTLINE_WEST_LOWER,
         OUTLINE_WEST_LOWERNORTH, OUTLINE_WEST_NORTH, OUTLINE_WEST_UPPERNORTH,
@@ -57,6 +59,99 @@ implements FluidloggedConfigurable {
         OUTLINE_SOUTH_LOWERWEST, OUTLINE_SOUTH_WEST, OUTLINE_SOUTH_UPPERWEST
     };
 
+    @Contract(value = "_, _, _, _, !null -> !null", pure = true)
+    public static FacePosition9 calcPosition(
+        int sIndex, double rx, double ry, double rz, FacePosition9 fallback
+    ) {
+        switch (sIndex) {
+            case 5:
+                switch (closedRangeTo(.25, .75, ry) * 3 +
+                        closedRangeTo(.25, .75, rz)) {
+                    case -4: return FacePosition9.WEST_LOWERNORTH;
+                    case -3: return FacePosition9.WEST_LOWER;
+                    case -2: return FacePosition9.WEST_LOWERSOUTH;
+                    case -1: return FacePosition9.WEST_NORTH;
+                    case 0: return FacePosition9.WEST_CENTER;
+                    case 1: return FacePosition9.WEST_SOUTH;
+                    case 2: return FacePosition9.WEST_UPPERNORTH;
+                    case 3: return FacePosition9.WEST_UPPER;
+                    case 4: return FacePosition9.WEST_UPPERSOUTH;
+                }
+                break;
+            case 4:
+                switch (closedRangeTo(.25, .75, ry) * 3 +
+                        closedRangeTo(.25, .75, rz)) {
+                    case -4: return FacePosition9.EAST_LOWERNORTH;
+                    case -3: return FacePosition9.EAST_LOWER;
+                    case -2: return FacePosition9.EAST_LOWERSOUTH;
+                    case -1: return FacePosition9.EAST_NORTH;
+                    case 0: return FacePosition9.EAST_CENTER;
+                    case 1: return FacePosition9.EAST_SOUTH;
+                    case 2: return FacePosition9.EAST_UPPERNORTH;
+                    case 3: return FacePosition9.EAST_UPPER;
+                    case 4: return FacePosition9.EAST_UPPERSOUTH;
+                }
+                break;
+            case 1:
+                switch (closedRangeTo(.25, .75, rx) * 3 +
+                        closedRangeTo(.25, .75, rz)) {
+                    case -4: return FacePosition9.DOWN_NORTHWEST;
+                    case -3: return FacePosition9.DOWN_WEST;
+                    case -2: return FacePosition9.DOWN_SOUTHWEST;
+                    case -1: return FacePosition9.DOWN_NORTH;
+                    case 0: return FacePosition9.DOWN_CENTER;
+                    case 1: return FacePosition9.DOWN_SOUTH;
+                    case 2: return FacePosition9.DOWN_NORTHEAST;
+                    case 3: return FacePosition9.DOWN_EAST;
+                    case 4: return FacePosition9.DOWN_SOUTHEAST;
+                }
+                break;
+            case 0:
+                switch (closedRangeTo(.25, .75, rx) * 3 +
+                        closedRangeTo(.25, .75, rz)) {
+                    case -4: return FacePosition9.UP_NORTHWEST;
+                    case -3: return FacePosition9.UP_WEST;
+                    case -2: return FacePosition9.UP_SOUTHWEST;
+                    case -1: return FacePosition9.UP_NORTH;
+                    case 0: return FacePosition9.UP_CENTER;
+                    case 1: return FacePosition9.UP_SOUTH;
+                    case 2: return FacePosition9.UP_NORTHEAST;
+                    case 3: return FacePosition9.UP_EAST;
+                    case 4: return FacePosition9.UP_SOUTHEAST;
+                }
+                break;
+            case 3:
+                switch (closedRangeTo(.25, .75, rx) * 3 +
+                        closedRangeTo(.25, .75, ry)) {
+                    case -4: return FacePosition9.NORTH_LOWERWEST;
+                    case -3: return FacePosition9.NORTH_WEST;
+                    case -2: return FacePosition9.NORTH_UPPERWEST;
+                    case -1: return FacePosition9.NORTH_LOWER;
+                    case 0: return FacePosition9.NORTH_CENTER;
+                    case 1: return FacePosition9.NORTH_UPPER;
+                    case 2: return FacePosition9.NORTH_LOWEREAST;
+                    case 3: return FacePosition9.NORTH_EAST;
+                    case 4: return FacePosition9.NORTH_UPPEREAST;
+                }
+                break;
+            case 2:
+                switch (closedRangeTo(.25, .75, rx) * 3 +
+                        closedRangeTo(.25, .75, ry)) {
+                    case -4: return FacePosition9.SOUTH_LOWERWEST;
+                    case -3: return FacePosition9.SOUTH_WEST;
+                    case -2: return FacePosition9.SOUTH_UPPERWEST;
+                    case -1: return FacePosition9.SOUTH_LOWER;
+                    case 0: return FacePosition9.SOUTH_CENTER;
+                    case 1: return FacePosition9.SOUTH_UPPER;
+                    case 2: return FacePosition9.SOUTH_LOWEREAST;
+                    case 3: return FacePosition9.SOUTH_EAST;
+                    case 4: return FacePosition9.SOUTH_UPPEREAST;
+                }
+                break;
+        }
+        return fallback;
+    }
+
     public Half1CylindricalRodBlock(Settings settings) {
         super(settings);
         this.setDefaultState(this.getDefaultState().with(
@@ -71,120 +166,40 @@ implements FluidloggedConfigurable {
     }
 
     @Override
-    public VoxelShape getOutlineShape(
+    protected VoxelShape getOutlineShape(
         BlockState state, BlockView view, BlockPos pos, ShapeContext context
     ) {
         return OUTLINE_SHAPES_BY_ID[state.get(FacePosition9.POSITION).id];
     }
 
     @Override
-    public VoxelShape
-    getCollisionShape(
+    protected VoxelShape getCollisionShape(
         BlockState state, BlockView view, BlockPos pos, ShapeContext context
     ) {
         return COLLISION_SHAPES_BY_ID[state.get(FacePosition9.POSITION).id];
     }
 
     @Override
+    protected VoxelShape getCullingShape(BlockState state) {
+        return COLLISION_SHAPES_BY_ID[state.get(FacePosition9.POSITION).id];
+    }
+
+    @Override
     public BlockState getPlacementState(ItemPlacementContext ctx) {
         BlockState st = this.getDefaultState();
-        double rx = ctx.getHitPos().x - ctx.getBlockPos().getX();
-        double ry = ctx.getHitPos().y - ctx.getBlockPos().getY();
-        double rz = ctx.getHitPos().z - ctx.getBlockPos().getZ();
-        FacePosition9 rp = st.get(FacePosition9.POSITION);
-        switch (ctx.getSide().getIndex()) {
-            case 5:
-                switch (closedRangeTo(.25, .75, ry) * 3 +
-                        closedRangeTo(.25, .75, rz)) {
-                    case -4: rp = FacePosition9.WEST_LOWERNORTH; break;
-                    case -3: rp = FacePosition9.WEST_LOWER; break;
-                    case -2: rp = FacePosition9.WEST_LOWERSOUTH; break;
-                    case -1: rp = FacePosition9.WEST_NORTH; break;
-                    case 0: rp = FacePosition9.WEST_CENTER; break;
-                    case 1: rp = FacePosition9.WEST_SOUTH; break;
-                    case 2: rp = FacePosition9.WEST_UPPERNORTH; break;
-                    case 3: rp = FacePosition9.WEST_UPPER; break;
-                    case 4: rp = FacePosition9.WEST_UPPERSOUTH; break;
-                }
-                break;
-            case 4:
-                switch (closedRangeTo(.25, .75, ry) * 3 +
-                        closedRangeTo(.25, .75, rz)) {
-                    case -4: rp = FacePosition9.EAST_LOWERNORTH; break;
-                    case -3: rp = FacePosition9.EAST_LOWER; break;
-                    case -2: rp = FacePosition9.EAST_LOWERSOUTH; break;
-                    case -1: rp = FacePosition9.EAST_NORTH; break;
-                    case 0: rp = FacePosition9.EAST_CENTER; break;
-                    case 1: rp = FacePosition9.EAST_SOUTH; break;
-                    case 2: rp = FacePosition9.EAST_UPPERNORTH; break;
-                    case 3: rp = FacePosition9.EAST_UPPER; break;
-                    case 4: rp = FacePosition9.EAST_UPPERSOUTH; break;
-                }
-                break;
-            case 1:
-                switch (closedRangeTo(.25, .75, rx) * 3 +
-                        closedRangeTo(.25, .75, rz)) {
-                    case -4: rp = FacePosition9.DOWN_NORTHWEST; break;
-                    case -3: rp = FacePosition9.DOWN_WEST; break;
-                    case -2: rp = FacePosition9.DOWN_SOUTHWEST; break;
-                    case -1: rp = FacePosition9.DOWN_NORTH; break;
-                    case 0: rp = FacePosition9.DOWN_CENTER; break;
-                    case 1: rp = FacePosition9.DOWN_SOUTH; break;
-                    case 2: rp = FacePosition9.DOWN_NORTHEAST; break;
-                    case 3: rp = FacePosition9.DOWN_EAST; break;
-                    case 4: rp = FacePosition9.DOWN_SOUTHEAST; break;
-                }
-                break;
-            case 0:
-                switch (closedRangeTo(.25, .75, rx) * 3 +
-                        closedRangeTo(.25, .75, rz)) {
-                    case -4: rp = FacePosition9.UP_NORTHWEST; break;
-                    case -3: rp = FacePosition9.UP_WEST; break;
-                    case -2: rp = FacePosition9.UP_SOUTHWEST; break;
-                    case -1: rp = FacePosition9.UP_NORTH; break;
-                    case 0: rp = FacePosition9.UP_CENTER; break;
-                    case 1: rp = FacePosition9.UP_SOUTH; break;
-                    case 2: rp = FacePosition9.UP_NORTHEAST; break;
-                    case 3: rp = FacePosition9.UP_EAST; break;
-                    case 4: rp = FacePosition9.UP_SOUTHEAST; break;
-                }
-                break;
-            case 3:
-                switch (closedRangeTo(.25, .75, rx) * 3 +
-                        closedRangeTo(.25, .75, ry)) {
-                    case -4: rp = FacePosition9.NORTH_LOWERWEST; break;
-                    case -3: rp = FacePosition9.NORTH_WEST; break;
-                    case -2: rp = FacePosition9.NORTH_UPPERWEST; break;
-                    case -1: rp = FacePosition9.NORTH_LOWER; break;
-                    case 0: rp = FacePosition9.NORTH_CENTER; break;
-                    case 1: rp = FacePosition9.NORTH_UPPER; break;
-                    case 2: rp = FacePosition9.NORTH_LOWEREAST; break;
-                    case 3: rp = FacePosition9.NORTH_EAST; break;
-                    case 4: rp = FacePosition9.NORTH_UPPEREAST; break;
-                }
-                break;
-            case 2:
-                switch (closedRangeTo(.25, .75, rx) * 3 +
-                        closedRangeTo(.25, .75, ry)) {
-                    case -4: rp = FacePosition9.SOUTH_LOWERWEST; break;
-                    case -3: rp = FacePosition9.SOUTH_WEST; break;
-                    case -2: rp = FacePosition9.SOUTH_UPPERWEST; break;
-                    case -1: rp = FacePosition9.SOUTH_LOWER; break;
-                    case 0: rp = FacePosition9.SOUTH_CENTER; break;
-                    case 1: rp = FacePosition9.SOUTH_UPPER; break;
-                    case 2: rp = FacePosition9.SOUTH_LOWEREAST; break;
-                    case 3: rp = FacePosition9.SOUTH_EAST; break;
-                    case 4: rp = FacePosition9.SOUTH_UPPEREAST; break;
-                }
-                break;
-        }
+        Vec3d hp = ctx.getHitPos();
+        BlockPos bp = ctx.getBlockPos();
+        FacePosition9 rp = calcPosition(
+            ctx.getSide().getIndex(), hp.x - bp.getX(), hp.y - bp.getY(),
+            hp.z - bp.getZ(), st.get(FacePosition9.POSITION)
+        );
         return this.configurePlacedFluid(
             st.with(FacePosition9.POSITION, rp), ctx
         );
     }
 
     @Override
-    public BlockState rotate(BlockState st, BlockRotation rot) {
+    protected BlockState rotate(BlockState st, BlockRotation rot) {
         return rot == BlockRotation.NONE ? st : st.with(
             FacePosition9.POSITION, FacePosition9Rotator.rotate(
                 st.get(FacePosition9.POSITION),
@@ -195,7 +210,7 @@ implements FluidloggedConfigurable {
     }
 
     @Override
-    public BlockState mirror(BlockState st, BlockMirror mirror) {
+    protected BlockState mirror(BlockState st, BlockMirror mirror) {
         return mirror == BlockMirror.NONE ? st : st.with(
             FacePosition9.POSITION,
             mirror == BlockMirror.FRONT_BACK ?

@@ -435,10 +435,10 @@ def main(argv: Optional[List[str]] = None) -> None:
         args.dir, "bicycle_left.png", make_bicycle_left(), args.dry_run
     )
 
-    # 7. Digits 0..15 (0..9 and A..F)
+    # 7. Digits 0..15 (0..9 and a..f)
     for i in range(16):
         write_image_idempotent(
-            args.dir, f"digit_{i}.png", make_digit(i), args.dry_run
+            args.dir, f"digit_{i:x}.png", make_digit(i), args.dry_run
         )
 
 

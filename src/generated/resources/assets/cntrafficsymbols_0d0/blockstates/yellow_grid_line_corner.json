@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "corner=northwest": {"model": "cntrafficsymbols_0d0:block/yellow_grid_line_corner"},
+    "corner=northeast": {"model": "cntrafficsymbols_0d0:block/yellow_grid_line_corner", "y": 90},
+    "corner=southeast": {"model": "cntrafficsymbols_0d0:block/yellow_grid_line_corner", "y": 180},
+    "corner=southwest": {"model": "cntrafficsymbols_0d0:block/yellow_grid_line_corner", "y": 270}
+  }
+}

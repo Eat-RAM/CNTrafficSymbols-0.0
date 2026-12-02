@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,rotation=q13": {"model": "cntrafficsymbols_0d0:block/yellow_wide_grid_line_edge"},
+    "facing=north,rotation=q24": {"model": "cntrafficsymbols_0d0:block/yellow_wide_grid_line_edge_flipped"},
+    "facing=east,rotation=q13": {"model": "cntrafficsymbols_0d0:block/yellow_wide_grid_line_edge_flipped", "y": 90},
+    "facing=east,rotation=q24": {"model": "cntrafficsymbols_0d0:block/yellow_wide_grid_line_edge", "y": 90},
+    "facing=south,rotation=q13": {"model": "cntrafficsymbols_0d0:block/yellow_wide_grid_line_edge", "y": 180},
+    "facing=south,rotation=q24": {"model": "cntrafficsymbols_0d0:block/yellow_wide_grid_line_edge_flipped", "y": 180},
+    "facing=west,rotation=q13": {"model": "cntrafficsymbols_0d0:block/yellow_wide_grid_line_edge_flipped", "y": 270},
+    "facing=west,rotation=q24": {"model": "cntrafficsymbols_0d0:block/yellow_wide_grid_line_edge", "y": 270}
+  }
+}

@@ -16,7 +16,11 @@
     "cntrafficsymbols_0d0:orange_lined9_tp",
     "cntrafficsymbols_0d0:orange_lined10_tp",
     "cntrafficsymbols_0d0:orange_half1_cylindrical_rod",
+    "cntrafficsymbols_0d0:orange_extended_half1_cylindrical_rod",
+    "cntrafficsymbols_0d0:orange_retracted_half1_cylindrical_rod",
     "cntrafficsymbols_0d0:orange_full1_cylindrical_rod",
+    "cntrafficsymbols_0d0:orange_extended_full1_cylindrical_rod",
+    "cntrafficsymbols_0d0:orange_retracted_full1_cylindrical_rod",
     "cntrafficsymbols_0d0:orange_rod_with_lamp"
   ]
 }

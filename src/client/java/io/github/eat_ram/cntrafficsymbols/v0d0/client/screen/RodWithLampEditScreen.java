@@ -290,9 +290,8 @@ public class RodWithLampEditScreen extends Screen {
     private void selectColor(int idx) {
         this.selectedColor = LightVisualColor.VARS.get(idx);
         for (int i = 0; i < this.colorButtons.size(); i++) {
-            this.colorButtons.get(i).setMessage(
-                this.getColorButtonText(LightVisualColor.VARS.get(i))
-            );
+            this.colorButtons.get(i)
+            .setMessage(this.getColorButtonText(LightVisualColor.VARS.get(i)));
         }
     }
 
@@ -325,9 +324,8 @@ public class RodWithLampEditScreen extends Screen {
                 }
             }
         }
-        this.intervals.set(
-            this.selectedIntervalIndex, new DoubleInterval(s, e)
-        );
+        this.intervals
+        .set(this.selectedIntervalIndex, new DoubleInterval(s, e));
         this.syncIntervalFieldText();
         if (this.intervalInfoBtn != null) {
             this.intervalInfoBtn.setMessage(this.getIntervalInfoText());
@@ -335,9 +333,8 @@ public class RodWithLampEditScreen extends Screen {
     }
 
     private void applyPreset(double s, double e) {
-        this.intervals = new ArrayList<>(
-            DoubleIntervalHelper.fromLoopedMeasure(s, e)
-        );
+        this.intervals =
+        new ArrayList<>(DoubleIntervalHelper.fromLoopedMeasure(s, e));
         this.selectedIntervalIndex = this.intervals.isEmpty() ? -1 : 0;
         this.updateControlsForSelection();
         this.syncIntervalFieldText();
@@ -476,19 +473,18 @@ public class RodWithLampEditScreen extends Screen {
 
         @Override
         protected void updateMessage() {
-            int mins = (int)Math.round(
-                ((this.value * 24. + 6.) % 24.) * 60.
-            );
+            int mins = (int)Math.round(((this.value * 24. + 6.) % 24.) * 60.);
             int h = (mins / 60) % 24;
             int m = mins % 60;
             int h12 = (h + 11) % 12 + 1;
+            int h12Zero = h % 12;
             String ampm = I18n.translate(
                 h < 12 ?
                 "gui.cntrafficsymbols_0d0.am" : "gui.cntrafficsymbols_0d0.pm"
             );
             this.setMessage(tagTr(
                 "gui.cntrafficsymbols_0d0.tag_clocktime_01v",
-                this.label, h, m, this.value, h12, ampm
+                this.label, h, m, this.value, h12, ampm, h12Zero
             ));
         }
 

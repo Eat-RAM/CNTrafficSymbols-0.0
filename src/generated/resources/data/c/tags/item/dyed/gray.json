@@ -16,7 +16,11 @@
     "cntrafficsymbols_0d0:gray_lined9_tp",
     "cntrafficsymbols_0d0:gray_lined10_tp",
     "cntrafficsymbols_0d0:gray_half1_cylindrical_rod",
+    "cntrafficsymbols_0d0:gray_extended_half1_cylindrical_rod",
+    "cntrafficsymbols_0d0:gray_retracted_half1_cylindrical_rod",
     "cntrafficsymbols_0d0:gray_full1_cylindrical_rod",
+    "cntrafficsymbols_0d0:gray_extended_full1_cylindrical_rod",
+    "cntrafficsymbols_0d0:gray_retracted_full1_cylindrical_rod",
     "cntrafficsymbols_0d0:gray_rod_with_lamp"
   ]
 }

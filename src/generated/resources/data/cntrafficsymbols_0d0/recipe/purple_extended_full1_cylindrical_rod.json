@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {"R": "cntrafficsymbols_0d0:purple_half1_cylindrical_rod"},
+  "pattern": [
+    "RRR",
+    "RRR",
+    "RRR"
+  ],
+  "result": {
+    "id": "cntrafficsymbols_0d0:purple_extended_full1_cylindrical_rod",
+    "count": 4
+  },
+  "show_notification": true
+}

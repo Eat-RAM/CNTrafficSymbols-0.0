@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "rotation=q13": {"model": "cntrafficsymbols_0d0:block/yellow_wide_grid_line_inner"},
+    "rotation=q24": {"model": "cntrafficsymbols_0d0:block/yellow_wide_grid_line_inner", "y": 90}
+  }
+}

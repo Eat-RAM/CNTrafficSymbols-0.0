@@ -1,5 +1,5 @@
 from argparse import ArgumentParser, Namespace
-from typing import Any, Dict, List, Optional, Tuple, Union
+from typing import Any, Dict, List, Optional, Tuple
 
 from .reg_utils import (
     CompactDict, CompactList, create_parser, ensure_output_dir,
@@ -38,17 +38,16 @@ def add_cullface(element: Dict[str, Any]) -> None:
         if (axis == "y" and face not in ("down", "up")) or \
            (axis == "z" and face not in ("north", "south")):
             continue
-        if element["to" if l else "from"][idx] == l and \
+        if (element["to"][idx] >= l if l else element["from"][idx] <= l) and \
            face in element["faces"]:
             element["faces"][face]["cullface"] = face
 
 
-def build_y_model(half: Union[bool, None], offset: Tuple[int, int]) -> Any:
+def build_y_model(bottom: int, top: int, offset: Tuple[int, int]) -> Any:
     dx: int = offset[0]
     dy: int = offset[1]
-    bottom: int = 8 if half else 0
-    height: int = 16 if half is None else 8
-    top: int = bottom + height
+    height: int = top - bottom
+    uv_h: int = min(height, 16)
     x0: int = 8 + dx
     z0: int = 8 + dy
 
@@ -59,9 +58,9 @@ def build_y_model(half: Union[bool, None], offset: Tuple[int, int]) -> Any:
             "to": CompactList([round(x0+HALF_SIDE, 4), top, z0 + 2]),
             "faces": {
                 "north":
-                CompactDict({"uv": [1, 0, 3, height], "texture": "#side"}),
+                CompactDict({"uv": [1, 0, 3, uv_h], "texture": "#side"}),
                 "south":
-                CompactDict({"uv": [1, 0, 3, height], "texture": "#side"}),
+                CompactDict({"uv": [1, 0, 3, uv_h], "texture": "#side"}),
                 "down": CompactDict({"uv": [1, 0, 3, 10], "texture": "#side"}),
                 "up": CompactDict({"uv": [1, 0, 3, 10], "texture": "#side"})
             }
@@ -71,9 +70,9 @@ def build_y_model(half: Union[bool, None], offset: Tuple[int, int]) -> Any:
             "to": CompactList([x0 + 2, top, round(z0+HALF_SIDE, 4)]),
             "faces": {
                 "west":
-                CompactDict({"uv": [1, 0, 3, height], "texture": "#side"}),
+                CompactDict({"uv": [1, 0, 3, uv_h], "texture": "#side"}),
                 "east":
-                CompactDict({"uv": [1, 0, 3, height], "texture": "#side"}),
+                CompactDict({"uv": [1, 0, 3, uv_h], "texture": "#side"}),
                 "down":
                 CompactDict({"uv": [6, 13, 16, 15], "texture": "#side"}),
                 "up": CompactDict({"uv": [6, 13, 16, 15], "texture": "#side"})
@@ -98,12 +97,11 @@ def build_y_model(half: Union[bool, None], offset: Tuple[int, int]) -> Any:
     }
 
 
-def build_z_model(half: Union[bool, None], offset: Tuple[int, int]) -> Any:
+def build_z_model(bottom: int, top: int, offset: Tuple[int, int]) -> Any:
     dx: int = offset[0]
     dy: int = offset[1]
-    bottom: int = 8 if half else 0
-    height: int = 16 if half is None else 8
-    top: int = bottom + height
+    height: int = top - bottom
+    uv_h: int = min(height, 16)
     x0: int = 8 + dx
     y0: int = 8 + dy
 
@@ -114,9 +112,9 @@ def build_z_model(half: Union[bool, None], offset: Tuple[int, int]) -> Any:
             "to": CompactList([round(x0+HALF_SIDE, 4), y0 + 2, top]),
             "faces": {
                 "down":
-                CompactDict({"uv": [0, 13, height, 15], "texture": "#side"}),
+                CompactDict({"uv": [0, 13, uv_h, 15], "texture": "#side"}),
                 "up":
-                CompactDict({"uv": [0, 13, height, 15], "texture": "#side"}),
+                CompactDict({"uv": [0, 13, uv_h, 15], "texture": "#side"}),
                 "north":
                 CompactDict({"uv": [1, 0, 3, 10], "texture": "#side"}),
                 "south": CompactDict({"uv": [1, 0, 3, 10], "texture": "#side"})
@@ -127,9 +125,9 @@ def build_z_model(half: Union[bool, None], offset: Tuple[int, int]) -> Any:
             "to": CompactList([x0 + 2, round(y0+HALF_SIDE, 4), top]),
             "faces": {
                 "west":
-                CompactDict({"uv": [0, 13, height, 15], "texture": "#side"}),
+                CompactDict({"uv": [0, 13, uv_h, 15], "texture": "#side"}),
                 "east":
-                CompactDict({"uv": [0, 13, height, 15], "texture": "#side"}),
+                CompactDict({"uv": [0, 13, uv_h, 15], "texture": "#side"}),
                 "north":
                 CompactDict({"uv": [6, 13, 16, 15], "texture": "#side"}),
                 "south":
@@ -155,6 +153,14 @@ def build_z_model(half: Union[bool, None], offset: Tuple[int, int]) -> Any:
     }
 
 
+ROD_BOUNDS: Tuple[Tuple[str, int, int, int, int, int, int], ...] = (
+    ("extended_full1", -2, 16, 0, 18, -2, 16),
+    ("retracted_full1", 2, 16, 0, 14, 2, 16),
+    ("extended_half1", -2, 8, 8, 18, -2, 8),
+    ("retracted_half1", 2, 8, 8, 14, 2, 8),
+)
+
+
 def main(argv: Optional[List[str]] = None) -> None:
     parser: ArgumentParser = \
     create_parser("Generate all cylindrical rod parent models")
@@ -162,26 +168,45 @@ def main(argv: Optional[List[str]] = None) -> None:
     ensure_output_dir(args.dir, args.dry_run)
 
     for offset, name in Y_OFFSETS.items():
-        for half, p in ((False, "down"), (True, "up"), (None, "y")):
-            to_write = build_y_model(half, offset)
+        for bot, top, p in ((0, 8, "down"), (8, 16, "up"), (0, 16, "y")):
+            to_write = build_y_model(bot, top, offset)
             filename: str = \
-            (f"{'full' if half is None else 'half'}1_cylindrical_rod_"
+            (f"{'full' if p == 'y' else 'half'}1_cylindrical_rod_"
              f"{p}_{name}.json")
             write_json_idempotent(
                 args.dir, filename, to_write, args.dry_run, compact=True
             )
     for offset, name in Z_OFFSETS.items():
-        to_write = build_z_model(None, offset)
+        to_write = build_z_model(0, 16, offset)
         write_json_idempotent(
             args.dir, f"full1_cylindrical_rod_z_{name}.json", to_write,
             args.dry_run, compact=True
         )
     for offset, name in NORTH_OFFSETS.items():
-        to_write = build_z_model(False, offset)
+        to_write = build_z_model(0, 8, offset)
         write_json_idempotent(
             args.dir, f"half1_cylindrical_rod_north_{name}.json", to_write,
             args.dry_run, compact=True
         )
+
+    for form, db, dt, ub, ut, nb, nt in ROD_BOUNDS:
+        for offset, name in Y_OFFSETS.items():
+            to_write = build_y_model(db, dt, offset)
+            write_json_idempotent(
+                args.dir, f"{form}_cylindrical_rod_down_{name}.json",
+                to_write, args.dry_run, compact=True
+            )
+            to_write = build_y_model(ub, ut, offset)
+            write_json_idempotent(
+                args.dir, f"{form}_cylindrical_rod_up_{name}.json",
+                to_write, args.dry_run, compact=True
+            )
+        for offset, name in NORTH_OFFSETS.items():
+            to_write = build_z_model(nb, nt, offset)
+            write_json_idempotent(
+                args.dir, f"{form}_cylindrical_rod_north_{name}.json",
+                to_write, args.dry_run, compact=True
+            )
 
 
 if __name__ == "__main__":

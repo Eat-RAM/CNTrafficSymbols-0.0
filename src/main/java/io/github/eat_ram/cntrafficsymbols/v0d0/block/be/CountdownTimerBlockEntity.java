@@ -1,5 +1,7 @@
 package io.github.eat_ram.cntrafficsymbols.v0d0.block.be;
 
+import java.util.UUID;
+
 import io.github.eat_ram.cntrafficsymbols.v0d0.block.AllBlocks;
 import net.fabricmc.fabric.api.object.builder.v1.block.entity
        .FabricBlockEntityTypeBuilder;
@@ -17,14 +19,10 @@ import net.minecraft.util.Uuids;
 import net.minecraft.util.math.BlockPos;
 import org.jetbrains.annotations.Nullable;
 
-import java.util.UUID;
-
 public class CountdownTimerBlockEntity extends BlockEntity {
     public static final BlockEntityType<CountdownTimerBlockEntity> TYPE =
-        FabricBlockEntityTypeBuilder.create(
-            CountdownTimerBlockEntity::new,
-            AllBlocks.COUNTDOWN_TIMER
-        ).build();
+    FabricBlockEntityTypeBuilder
+    .create(CountdownTimerBlockEntity::new, AllBlocks.COUNTDOWN_TIMER).build();
 
     private @Nullable UUID groupId;
     private @Nullable BlockPos boundLightPos;
@@ -74,9 +72,8 @@ public class CountdownTimerBlockEntity extends BlockEntity {
     }
 
     @Override
-    public NbtCompound toInitialChunkDataNbt(
-        RegistryView.WrapperLookup registries
-    ) {
+    public NbtCompound
+    toInitialChunkDataNbt(RegistryView.WrapperLookup registries) {
         return this.createNbt(registries);
     }
 }

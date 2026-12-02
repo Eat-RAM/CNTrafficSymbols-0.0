@@ -19,16 +19,11 @@ public abstract class FluidloggingConfig {
     private static final @NotNull FluidloggableType DEFAULT_FALLBACK =
     FluidloggableType.NONE;
 
-    static {
-        loadRules(DEFAULT_RULES);
-    }
-
     public static void loadRules(@Nullable String rawRules) {
         if (rawRules == null || rawRules.isBlank()) {
             rawRules = DEFAULT_RULES;
         }
-        List<Function<String, @Nullable FluidloggableType>> list =
-        new ArrayList<>();
+        List<Function<String, FluidloggableType>> list = new ArrayList<>();
         for (String entry : rawRules.split(";")) {
             entry = entry.strip();
             if (entry.isEmpty() || entry.startsWith("#")) {
@@ -45,7 +40,7 @@ public abstract class FluidloggingConfig {
                 continue;
             }
 
-            if (patternStr.equals("*")) {
+            if ("*".equals(patternStr)) {
                 list.add(s -> type);
             } else if (patternStr.contains("*") || patternStr.contains("?")) {
                 Pattern pattern = globToPattern(patternStr);
@@ -57,9 +52,10 @@ public abstract class FluidloggingConfig {
         rules = List.copyOf(list);
     }
 
-    public static @NotNull Pattern globToPattern(String glob) {
+    public static @NotNull Pattern globToPattern(@NotNull String glob) {
         StringBuilder sb = new StringBuilder("^");
-        for (int i = 0; i < glob.length(); i++) {
+        int len = glob.length();
+        for (int i = 0; i < len; i++) {
             char c = glob.charAt(i);
             switch (c) {
                 case '*' -> sb.append(".*");
@@ -72,12 +68,11 @@ public abstract class FluidloggingConfig {
         return Pattern.compile(sb.append('$').toString());
     }
 
-    public static @NotNull FluidloggableType resolve(String path) {
-        String fullId = path.contains(":") ?
-                        path : "cntrafficsymbols_0d0:" + path;
-        String rawPath = path.contains(":") ?
-                         path.substring(path.indexOf(':') + 1) : path;
-        for (Function<String, @Nullable FluidloggableType> rule : rules) {
+    public static @NotNull FluidloggableType resolve(@NotNull String path) {
+        int colonIdx = path.indexOf(':');
+        String fullId = colonIdx != -1 ? path : "cntrafficsymbols_0d0:" + path;
+        String rawPath = colonIdx != -1 ? path.substring(colonIdx + 1) : path;
+        for (Function<String, FluidloggableType> rule : rules) {
             FluidloggableType type = rule.apply(rawPath);
             if (type == null) {
                 type = rule.apply(fullId);
@@ -87,6 +82,10 @@ public abstract class FluidloggingConfig {
             }
         }
         return DEFAULT_FALLBACK;
+    }
+
+    static {
+        loadRules(DEFAULT_RULES);
     }
 
     @Contract(value = "-> fail", pure = true)

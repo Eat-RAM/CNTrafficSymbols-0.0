@@ -119,6 +119,12 @@ public class TrafficLightConnectorItem extends Item {
         }
     }
 
+    private static void syncPlayer(@Nullable PlayerEntity player) {
+        if (player instanceof ServerPlayerEntity) {
+            player.currentScreenHandler.sendContentUpdates();
+        }
+    }
+
     private static void
     broadcastGroupRemoval(ServerWorld world, UUID groupId) {
         RemoveTrafficLightGroupPayload payload =
@@ -150,12 +156,6 @@ public class TrafficLightConnectorItem extends Item {
                 "item.cntrafficsymbols_0d0.connector.pending_timer",
                 timer.getX(), timer.getY(), timer.getZ()
             ));
-        }
-    }
-
-    private static void syncPlayer(@Nullable PlayerEntity player) {
-        if (player instanceof ServerPlayerEntity sp) {
-            sp.currentScreenHandler.sendContentUpdates();
         }
     }
 
@@ -293,7 +293,7 @@ public class TrafficLightConnectorItem extends Item {
             TrafficLightGroup activeGroup =
             activeGid != null ? mgr.getGroup(activeGid) : null;
             LightConfig lightCfg =
-                ((BaseTrafficLightBlock) blk).createDefaultLightConfig();
+            ((BaseTrafficLightBlock)blk).createDefaultLightConfig();
 
             if (activeGroup == null) {
                 UUID newId = UUID.randomUUID();

@@ -45,8 +45,7 @@ public class MainClient implements ClientModInitializer {
         BlockEntityRendererFactories
         .register(TrafficLightBlockEntity.TYPE, TrafficLightBERenderer::new);
         BlockEntityRendererFactories.register(
-            CountdownTimerBlockEntity.TYPE,
-            CountdownTimerBERenderer::new
+            CountdownTimerBlockEntity.TYPE, CountdownTimerBERenderer::new
         );
         io.github.eat_ram.cntrafficsymbols.v0d0.client.network
         .ModClientNetworking.init();

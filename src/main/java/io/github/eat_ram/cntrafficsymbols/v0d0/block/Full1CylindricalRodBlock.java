@@ -55,16 +55,21 @@ implements FluidloggedConfigurable {
     }
 
     @Override
-    public VoxelShape getOutlineShape(
+    protected VoxelShape getOutlineShape(
         BlockState state, BlockView view, BlockPos pos, ShapeContext context
     ) {
         return OUTLINE_SHAPES_BY_ID[state.get(AxisPosition9.POSITION).id];
     }
 
     @Override
-    public VoxelShape getCollisionShape(
+    protected VoxelShape getCollisionShape(
         BlockState state, BlockView view, BlockPos pos, ShapeContext context
     ) {
+        return COLLISION_SHAPES_BY_ID[state.get(AxisPosition9.POSITION).id];
+    }
+
+    @Override
+    protected VoxelShape getCullingShape(BlockState state) {
         return COLLISION_SHAPES_BY_ID[state.get(AxisPosition9.POSITION).id];
     }
 
@@ -128,7 +133,7 @@ implements FluidloggedConfigurable {
     }
 
     @Override
-    public BlockState rotate(BlockState st, BlockRotation rot) {
+    protected BlockState rotate(BlockState st, BlockRotation rot) {
         return rot == BlockRotation.NONE ? st : st.with(
             AxisPosition9.POSITION, AxisPosition9Rotator.rotate(
                 st.get(AxisPosition9.POSITION),
@@ -139,7 +144,7 @@ implements FluidloggedConfigurable {
     }
 
     @Override
-    public BlockState mirror(BlockState st, BlockMirror mirror) {
+    protected BlockState mirror(BlockState st, BlockMirror mirror) {
         return mirror == BlockMirror.NONE ? st : st.with(
             AxisPosition9.POSITION,
             mirror == BlockMirror.FRONT_BACK ?

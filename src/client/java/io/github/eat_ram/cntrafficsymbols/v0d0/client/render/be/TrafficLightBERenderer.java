@@ -9,11 +9,11 @@ import io.github.eat_ram.cntrafficsymbols.core.traffic.LightConfig;
 import io.github.eat_ram.cntrafficsymbols.core.traffic.TrafficLightGroup;
 import io.github.eat_ram.cntrafficsymbols.v0d0.block
        .HorizontalTrafficLightBlock;
-import io.github.eat_ram.cntrafficsymbols.v0d0.block.VerticalTrafficLightBlock;
 import io.github.eat_ram.cntrafficsymbols.v0d0.block
        .Horizontal3SqMidTrafficLightBlock;
 import io.github.eat_ram.cntrafficsymbols.v0d0.block
        .Vertical3SqMidTrafficLightBlock;
+import io.github.eat_ram.cntrafficsymbols.v0d0.block.VerticalTrafficLightBlock;
 import io.github.eat_ram.cntrafficsymbols.v0d0.block.be
        .TrafficLightBlockEntity;
 import net.minecraft.block.Block;
@@ -195,8 +195,7 @@ implements CustomBERenderer<TrafficLightBlockEntity> {
         TrafficLightGroup group, LightConfig cfg, BlockPos pos, Block block,
         int unitIndex, long time, float cx, float cy, float z
     ) {
-        byte pattern =
-        cfg != null ? cfg.getPattern(unitIndex) : (byte) 0;
+        byte pattern = cfg != null ? cfg.getPattern(unitIndex) : (byte)0;
         LampSignal signal = group.getActiveSignal(time, pos, unitIndex);
 
         boolean isSqMidCountdownUnit = unitIndex == 1 && (

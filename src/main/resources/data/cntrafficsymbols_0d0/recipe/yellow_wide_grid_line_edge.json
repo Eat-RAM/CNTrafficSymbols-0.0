@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "cntrafficsymbols_0d0:yellow_thin_45_floor_line",
+    "L": "cntrafficsymbols_0d0:yellow_wide_grid_line_inner"
+  },
+  "pattern": [
+    "E",
+    "L"
+  ],
+  "result": {"id": "cntrafficsymbols_0d0:yellow_wide_grid_line_edge"},
+  "show_notification": true
+}

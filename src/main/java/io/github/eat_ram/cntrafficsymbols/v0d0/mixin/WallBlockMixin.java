@@ -61,7 +61,7 @@ public abstract class WallBlockMixin {
             }
         }
         RodWallUpConnection rMode = Main.getRodWallUpConnectionMode();
-        if (rMode != null) {
+        if (rMode != null) { // no extended & retracted by design
             if (block instanceof Half1CylindricalRodBlock ||
                 block instanceof RodWithLampBlock) {
                 switch (rMode) {

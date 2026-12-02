@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": "cntrafficsymbols_0d0:yellow_floor_line_eighth"
+  },
+  "pattern": [
+    "L L",
+    "LLL",
+    "L L"
+  ],
+  "result": {
+    "id": "cntrafficsymbols_0d0:yellow_wide_grid_line_inner",
+    "count": 6
+  },
+  "show_notification": true
+}

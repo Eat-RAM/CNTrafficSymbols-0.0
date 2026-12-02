@@ -22,7 +22,11 @@ ALL_BLOCKS: Tuple[str, ...] = (
     "lined9_tp",
     "lined10_tp",
     "half1_cylindrical_rod",
+    "extended_half1_cylindrical_rod",
+    "retracted_half1_cylindrical_rod",
     "full1_cylindrical_rod",
+    "extended_full1_cylindrical_rod",
+    "retracted_full1_cylindrical_rod",
     "rod_with_lamp"
 )
 

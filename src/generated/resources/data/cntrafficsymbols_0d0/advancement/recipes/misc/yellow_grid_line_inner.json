@@ -1,0 +1,21 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_yellow_wide_grid_line_inner": {
+      "conditions": {"items": [{"items": "cntrafficsymbols_0d0:yellow_wide_grid_line_inner"}]},
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {"recipes": "cntrafficsymbols_0d0:yellow_grid_line_inner"},
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_yellow_wide_grid_line_inner"
+    ]
+  ],
+  "rewards": {"recipes": ["cntrafficsymbols_0d0:yellow_grid_line_inner"]},
+  "sends_telemetry_event": false
+}

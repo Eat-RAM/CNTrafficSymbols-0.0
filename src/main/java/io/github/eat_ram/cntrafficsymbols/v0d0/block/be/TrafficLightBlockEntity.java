@@ -1,5 +1,7 @@
 package io.github.eat_ram.cntrafficsymbols.v0d0.block.be;
 
+import java.util.UUID;
+
 import io.github.eat_ram.cntrafficsymbols.v0d0.block.AllBlocks;
 import net.fabricmc.fabric.api.object.builder.v1.block.entity
        .FabricBlockEntityTypeBuilder;
@@ -17,19 +19,17 @@ import net.minecraft.util.Uuids;
 import net.minecraft.util.math.BlockPos;
 import org.jetbrains.annotations.Nullable;
 
-import java.util.UUID;
-
 public class TrafficLightBlockEntity extends BlockEntity {
     public static final BlockEntityType<TrafficLightBlockEntity> TYPE =
-        FabricBlockEntityTypeBuilder.create(
-            TrafficLightBlockEntity::new,
-            AllBlocks.HORIZONTAL2_TRAFFIC_LIGHT,
-            AllBlocks.HORIZONTAL3_TRAFFIC_LIGHT,
-            AllBlocks.HORIZONTAL3_SQMID_TRAFFIC_LIGHT,
-            AllBlocks.VERTICAL2_TRAFFIC_LIGHT,
-            AllBlocks.VERTICAL3_TRAFFIC_LIGHT,
-            AllBlocks.VERTICAL3_SQMID_TRAFFIC_LIGHT
-        ).build();
+    FabricBlockEntityTypeBuilder.create(
+        TrafficLightBlockEntity::new,
+        AllBlocks.HORIZONTAL2_TRAFFIC_LIGHT,
+        AllBlocks.HORIZONTAL3_TRAFFIC_LIGHT,
+        AllBlocks.HORIZONTAL3_SQMID_TRAFFIC_LIGHT,
+        AllBlocks.VERTICAL2_TRAFFIC_LIGHT,
+        AllBlocks.VERTICAL3_TRAFFIC_LIGHT,
+        AllBlocks.VERTICAL3_SQMID_TRAFFIC_LIGHT
+    ).build();
 
     private @Nullable UUID groupId;
 
@@ -65,9 +65,8 @@ public class TrafficLightBlockEntity extends BlockEntity {
     }
 
     @Override
-    public NbtCompound toInitialChunkDataNbt(
-        RegistryView.WrapperLookup registries
-    ) {
+    public NbtCompound
+    toInitialChunkDataNbt(RegistryView.WrapperLookup registries) {
         return this.createNbt(registries);
     }
 }

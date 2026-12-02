@@ -35,8 +35,9 @@ def main(argv: Optional[List[str]] = None) -> None:
                     "side": "cntrafficsymbols_0d0:block/circle_backboard"
                 }
             }
-            write_json_idempotent(args.dir, f"{block}_rotation{rot}.json",
-                                  to_write, args.dry_run)
+            write_json_idempotent(
+                args.dir, f"{block}_rotation{rot}.json", to_write, args.dry_run
+            )
         for rot in rotations((16, 17, 18, 23)):
             to_write = {
                 "parent": f"cntrafficsymbols_0d0:block/circle_rotation{rot}",
@@ -45,8 +46,9 @@ def main(argv: Optional[List[str]] = None) -> None:
                     "side": "cntrafficsymbols_0d0:block/circle_backboard"
                 }
             }
-            write_json_idempotent(args.dir, f"{block}_rotation{rot}.json",
-                                  to_write, args.dry_run)
+            write_json_idempotent(
+                args.dir, f"{block}_rotation{rot}.json", to_write, args.dry_run
+            )
 
 
 if __name__ == "__main__":

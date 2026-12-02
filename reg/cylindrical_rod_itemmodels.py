@@ -6,7 +6,14 @@ from .reg_utils import (
 )
 
 
-FORMS: Dict[str, str] = {"half1": "down_center", "full1": "y_center"}
+FORMS: Dict[str, str] = {
+    "half1": "down_center",
+    "extended_half1": "down_center",
+    "retracted_half1": "down_center",
+    "full1": "y_center",
+    "extended_full1": "down_center",
+    "retracted_full1": "down_center"
+}
 
 
 def main(argv: Optional[List[str]] = None) -> None:
