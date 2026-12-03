@@ -33,6 +33,7 @@ public abstract class MapColorConfig {
         COLOR_MAP.put(name, color);
     }
 
+    @Contract("null -> null")
     public static @Nullable MapColor parseColor(@Nullable String name) {
         if (name == null) {
             return null;
@@ -53,7 +54,7 @@ public abstract class MapColorConfig {
         if (rawRules == null || rawRules.isBlank()) {
             rawRules = DEFAULT_RULES;
         }
-        List<Function<String, @Nullable String>> list = new ArrayList<>();
+        List<Function<String, String>> list = new ArrayList<>();
         for (String entry : rawRules.split(";")) {
             entry = entry.strip();
             if (entry.isEmpty() || entry.startsWith("#")) {
@@ -66,7 +67,7 @@ public abstract class MapColorConfig {
             String patternStr = entry.substring(0, eq).strip();
             String valStr = entry.substring(eq + 1).strip();
 
-            if (patternStr.equals("*")) {
+            if ("*".equals(patternStr)) {
                 list.add(s -> valStr);
             } else if (patternStr.contains("*") || patternStr.contains("?")) {
                 Pattern pattern = globToPattern(patternStr);
@@ -79,12 +80,11 @@ public abstract class MapColorConfig {
     }
 
     public static @NotNull Object resolve(@NotNull String path) {
-        String fullId = path.contains(":") ?
-                        path : "cntrafficsymbols_0d0:" + path;
-        String rawPath = path.contains(":") ?
-                         path.substring(path.indexOf(':') + 1) : path;
+        int colonIdx = path.indexOf(':');
+        String fullId = colonIdx != -1 ? path : "cntrafficsymbols_0d0:" + path;
+        String rawPath = colonIdx != -1 ? path.substring(colonIdx + 1) : path;
         String valStr = null;
-        for (Function<String, @Nullable String> rule : rules) {
+        for (Function<String, String> rule : rules) {
             valStr = rule.apply(rawPath);
             if (valStr == null) {
                 valStr = rule.apply(fullId);
@@ -143,8 +143,8 @@ public abstract class MapColorConfig {
         return Collections.unmodifiableMap(fluidMap);
     }
 
-    public static @NotNull Block.Settings
-    apply(@NotNull Block.Settings settings, @NotNull String name) {
+    public static Block.@NotNull Settings
+    apply(Block.@NotNull Settings settings, @NotNull String name) {
         Object colorConf = resolve(name);
         if (colorConf instanceof MapColor) {
             return colorConf != MapColor.CLEAR ?

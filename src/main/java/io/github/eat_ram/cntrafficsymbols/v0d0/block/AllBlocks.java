@@ -1527,6 +1527,410 @@ public class AllBlocks {
         full1CylindricalRod("black_full1_cylindrical_rod"),
         Block.Settings.create().strength(5f, 20f).solid()
     );
+    public static final Block WHITE_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("white_extended_half1_cylindrical_rod"),
+        extendedHalf1CylindricalRod("white_extended_half1_cylindrical_rod"),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block ORANGE_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("orange_extended_half1_cylindrical_rod"),
+        extendedHalf1CylindricalRod("orange_extended_half1_cylindrical_rod"),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block MAGENTA_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("magenta_extended_half1_cylindrical_rod"),
+        extendedHalf1CylindricalRod("magenta_extended_half1_cylindrical_rod"),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block LIGHT_BLUE_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("light_blue_extended_half1_cylindrical_rod"),
+        extendedHalf1CylindricalRod(
+            "light_blue_extended_half1_cylindrical_rod"
+        ),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block YELLOW_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("yellow_extended_half1_cylindrical_rod"),
+        extendedHalf1CylindricalRod("yellow_extended_half1_cylindrical_rod"),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block LIME_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("lime_extended_half1_cylindrical_rod"),
+        extendedHalf1CylindricalRod("lime_extended_half1_cylindrical_rod"),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block PINK_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("pink_extended_half1_cylindrical_rod"),
+        extendedHalf1CylindricalRod("pink_extended_half1_cylindrical_rod"),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block GRAY_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("gray_extended_half1_cylindrical_rod"),
+        extendedHalf1CylindricalRod("gray_extended_half1_cylindrical_rod"),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block LIGHT_GRAY_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("light_gray_extended_half1_cylindrical_rod"),
+        extendedHalf1CylindricalRod(
+            "light_gray_extended_half1_cylindrical_rod"
+        ),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block CYAN_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("cyan_extended_half1_cylindrical_rod"),
+        extendedHalf1CylindricalRod("cyan_extended_half1_cylindrical_rod"),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block PURPLE_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("purple_extended_half1_cylindrical_rod"),
+        extendedHalf1CylindricalRod("purple_extended_half1_cylindrical_rod"),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block BLUE_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("blue_extended_half1_cylindrical_rod"),
+        extendedHalf1CylindricalRod("blue_extended_half1_cylindrical_rod"),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block BROWN_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("brown_extended_half1_cylindrical_rod"),
+        extendedHalf1CylindricalRod("brown_extended_half1_cylindrical_rod"),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block GREEN_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("green_extended_half1_cylindrical_rod"),
+        extendedHalf1CylindricalRod("green_extended_half1_cylindrical_rod"),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block RED_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("red_extended_half1_cylindrical_rod"),
+        extendedHalf1CylindricalRod("red_extended_half1_cylindrical_rod"),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block BLACK_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("black_extended_half1_cylindrical_rod"),
+        extendedHalf1CylindricalRod("black_extended_half1_cylindrical_rod"),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block WHITE_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("white_retracted_half1_cylindrical_rod"),
+        retractedHalf1CylindricalRod("white_retracted_half1_cylindrical_rod"),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block ORANGE_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("orange_retracted_half1_cylindrical_rod"),
+        retractedHalf1CylindricalRod("orange_retracted_half1_cylindrical_rod"),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block MAGENTA_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("magenta_retracted_half1_cylindrical_rod"),
+        retractedHalf1CylindricalRod(
+            "magenta_retracted_half1_cylindrical_rod"
+        ),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block LIGHT_BLUE_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("light_blue_retracted_half1_cylindrical_rod"),
+        retractedHalf1CylindricalRod(
+            "light_blue_retracted_half1_cylindrical_rod"
+        ),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block YELLOW_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("yellow_retracted_half1_cylindrical_rod"),
+        retractedHalf1CylindricalRod("yellow_retracted_half1_cylindrical_rod"),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block LIME_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("lime_retracted_half1_cylindrical_rod"),
+        retractedHalf1CylindricalRod("lime_retracted_half1_cylindrical_rod"),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block PINK_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("pink_retracted_half1_cylindrical_rod"),
+        retractedHalf1CylindricalRod("pink_retracted_half1_cylindrical_rod"),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block GRAY_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("gray_retracted_half1_cylindrical_rod"),
+        retractedHalf1CylindricalRod("gray_retracted_half1_cylindrical_rod"),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block LIGHT_GRAY_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("light_gray_retracted_half1_cylindrical_rod"),
+        retractedHalf1CylindricalRod(
+            "light_gray_retracted_half1_cylindrical_rod"
+        ),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block CYAN_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("cyan_retracted_half1_cylindrical_rod"),
+        retractedHalf1CylindricalRod("cyan_retracted_half1_cylindrical_rod"),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block PURPLE_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("purple_retracted_half1_cylindrical_rod"),
+        retractedHalf1CylindricalRod("purple_retracted_half1_cylindrical_rod"),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block BLUE_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("blue_retracted_half1_cylindrical_rod"),
+        retractedHalf1CylindricalRod("blue_retracted_half1_cylindrical_rod"),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block BROWN_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("brown_retracted_half1_cylindrical_rod"),
+        retractedHalf1CylindricalRod("brown_retracted_half1_cylindrical_rod"),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block GREEN_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("green_retracted_half1_cylindrical_rod"),
+        retractedHalf1CylindricalRod("green_retracted_half1_cylindrical_rod"),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block RED_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("red_retracted_half1_cylindrical_rod"),
+        retractedHalf1CylindricalRod("red_retracted_half1_cylindrical_rod"),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block BLACK_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("black_retracted_half1_cylindrical_rod"),
+        retractedHalf1CylindricalRod("black_retracted_half1_cylindrical_rod"),
+        Block.Settings.create().strength(2.5f, 10f).solid()
+    );
+    public static final Block WHITE_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("white_extended_full1_cylindrical_rod"),
+        extendedFull1CylindricalRod("white_extended_full1_cylindrical_rod"),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block ORANGE_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("orange_extended_full1_cylindrical_rod"),
+        extendedFull1CylindricalRod("orange_extended_full1_cylindrical_rod"),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block MAGENTA_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("magenta_extended_full1_cylindrical_rod"),
+        extendedFull1CylindricalRod("magenta_extended_full1_cylindrical_rod"),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block LIGHT_BLUE_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("light_blue_extended_full1_cylindrical_rod"),
+        extendedFull1CylindricalRod(
+            "light_blue_extended_full1_cylindrical_rod"
+        ),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block YELLOW_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("yellow_extended_full1_cylindrical_rod"),
+        extendedFull1CylindricalRod("yellow_extended_full1_cylindrical_rod"),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block LIME_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("lime_extended_full1_cylindrical_rod"),
+        extendedFull1CylindricalRod("lime_extended_full1_cylindrical_rod"),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block PINK_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("pink_extended_full1_cylindrical_rod"),
+        extendedFull1CylindricalRod("pink_extended_full1_cylindrical_rod"),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block GRAY_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("gray_extended_full1_cylindrical_rod"),
+        extendedFull1CylindricalRod("gray_extended_full1_cylindrical_rod"),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block LIGHT_GRAY_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("light_gray_extended_full1_cylindrical_rod"),
+        extendedFull1CylindricalRod(
+            "light_gray_extended_full1_cylindrical_rod"
+        ),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block CYAN_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("cyan_extended_full1_cylindrical_rod"),
+        extendedFull1CylindricalRod("cyan_extended_full1_cylindrical_rod"),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block PURPLE_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("purple_extended_full1_cylindrical_rod"),
+        extendedFull1CylindricalRod("purple_extended_full1_cylindrical_rod"),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block BLUE_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("blue_extended_full1_cylindrical_rod"),
+        extendedFull1CylindricalRod("blue_extended_full1_cylindrical_rod"),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block BROWN_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("brown_extended_full1_cylindrical_rod"),
+        extendedFull1CylindricalRod("brown_extended_full1_cylindrical_rod"),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block GREEN_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("green_extended_full1_cylindrical_rod"),
+        extendedFull1CylindricalRod("green_extended_full1_cylindrical_rod"),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block RED_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("red_extended_full1_cylindrical_rod"),
+        extendedFull1CylindricalRod("red_extended_full1_cylindrical_rod"),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block BLACK_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("black_extended_full1_cylindrical_rod"),
+        extendedFull1CylindricalRod("black_extended_full1_cylindrical_rod"),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block WHITE_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("white_retracted_full1_cylindrical_rod"),
+        retractedFull1CylindricalRod("white_retracted_full1_cylindrical_rod"),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block ORANGE_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("orange_retracted_full1_cylindrical_rod"),
+        retractedFull1CylindricalRod("orange_retracted_full1_cylindrical_rod"),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block MAGENTA_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("magenta_retracted_full1_cylindrical_rod"),
+        retractedFull1CylindricalRod(
+            "magenta_retracted_full1_cylindrical_rod"
+        ),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block LIGHT_BLUE_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("light_blue_retracted_full1_cylindrical_rod"),
+        retractedFull1CylindricalRod(
+            "light_blue_retracted_full1_cylindrical_rod"
+        ),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block YELLOW_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("yellow_retracted_full1_cylindrical_rod"),
+        retractedFull1CylindricalRod("yellow_retracted_full1_cylindrical_rod"),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block LIME_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("lime_retracted_full1_cylindrical_rod"),
+        retractedFull1CylindricalRod("lime_retracted_full1_cylindrical_rod"),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block PINK_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("pink_retracted_full1_cylindrical_rod"),
+        retractedFull1CylindricalRod("pink_retracted_full1_cylindrical_rod"),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block GRAY_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("gray_retracted_full1_cylindrical_rod"),
+        retractedFull1CylindricalRod("gray_retracted_full1_cylindrical_rod"),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block LIGHT_GRAY_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("light_gray_retracted_full1_cylindrical_rod"),
+        retractedFull1CylindricalRod(
+            "light_gray_retracted_full1_cylindrical_rod"
+        ),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block CYAN_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("cyan_retracted_full1_cylindrical_rod"),
+        retractedFull1CylindricalRod("cyan_retracted_full1_cylindrical_rod"),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block PURPLE_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("purple_retracted_full1_cylindrical_rod"),
+        retractedFull1CylindricalRod("purple_retracted_full1_cylindrical_rod"),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block BLUE_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("blue_retracted_full1_cylindrical_rod"),
+        retractedFull1CylindricalRod("blue_retracted_full1_cylindrical_rod"),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block BROWN_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("brown_retracted_full1_cylindrical_rod"),
+        retractedFull1CylindricalRod("brown_retracted_full1_cylindrical_rod"),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block GREEN_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("green_retracted_full1_cylindrical_rod"),
+        retractedFull1CylindricalRod("green_retracted_full1_cylindrical_rod"),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block RED_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("red_retracted_full1_cylindrical_rod"),
+        retractedFull1CylindricalRod("red_retracted_full1_cylindrical_rod"),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
+    public static final Block BLACK_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerBlock(
+        nsId("black_retracted_full1_cylindrical_rod"),
+        retractedFull1CylindricalRod("black_retracted_full1_cylindrical_rod"),
+        Block.Settings.create().strength(5f, 20f).solid()
+    );
     public static final Block WHITE_ROD_WITH_LAMP = registerBlock(
         commitDouble("white_rod_with_lamp"),
         rodWithLamp("white_rod_with_lamp"),
@@ -2771,6 +3175,47 @@ public class AllBlocks {
         nsId("yellow_thin_45_floor_line"),
         thin45FloorLine("yellow_thin_45_floor_line"),
         Block.Settings.create().nonOpaque().strength(4f, 4f)
+    );
+    public static final GridLineInnerBlock
+    YELLOW_GRID_LINE_INNER = registerBlock(
+        nsId("yellow_grid_line_inner"),
+        gridLineInner("yellow_grid_line_inner"),
+        Block.Settings.create().nonOpaque().strength(8f, 8f)
+    );
+    public static final GridLineEdgeBlock
+    YELLOW_GRID_LINE_EDGE = registerBlock(
+        nsId("yellow_grid_line_edge"), gridLineEdge("yellow_grid_line_edge"),
+        Block.Settings.create().nonOpaque().strength(12f, 12f).solid()
+    );
+    public static final GridLineCornerBlock
+    YELLOW_GRID_LINE_CORNER = registerBlock(
+        nsId("yellow_grid_line_corner"),
+        gridLineCorner("yellow_grid_line_corner"),
+        Block.Settings.create().nonOpaque().strength(16f, 16f).solid()
+    );
+    public static final WideGridLineInnerBlock
+    YELLOW_WIDE_GRID_LINE_INNER = registerBlock(
+        nsId("yellow_wide_grid_line_inner"),
+        wideGridLineInner("yellow_wide_grid_line_inner"),
+        Block.Settings.create().nonOpaque().strength(4f, 4f)
+    );
+    public static final WideGridLineEdgeBlock
+    YELLOW_WIDE_GRID_LINE_EDGE = registerBlock(
+        nsId("yellow_wide_grid_line_edge"),
+        wideGridLineEdge("yellow_wide_grid_line_edge"),
+        Block.Settings.create().nonOpaque().strength(8f, 8f).solid()
+    );
+    public static final GridLineCornerBlock
+    YELLOW_WIDE_GRID_LINE_CORNER1 = registerBlock(
+        nsId("yellow_wide_grid_line_corner1"),
+        gridLineCorner("yellow_wide_grid_line_corner1"),
+        Block.Settings.create().nonOpaque().strength(12f, 12f).solid()
+    );
+    public static final GridLineCornerBlock
+    YELLOW_WIDE_GRID_LINE_CORNER2 = registerBlock(
+        nsId("yellow_wide_grid_line_corner2"),
+        gridLineCorner("yellow_wide_grid_line_corner2"),
+        Block.Settings.create().nonOpaque().strength(13.5f, 13.5f).solid()
     );
     public static final DiagonalFloorLineCrossBlock
     WHITE_R1_12_C1_12_FLOOR_LINE = registerBlock(

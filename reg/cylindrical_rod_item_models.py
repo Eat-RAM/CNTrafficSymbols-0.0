@@ -6,12 +6,19 @@ from .reg_utils import (
 )
 
 
-FORMS: Dict[str, str] = {"half1": "down_center", "full1": "y_center"}
+FORMS: Dict[str, str] = {
+    "half1": "down_center",
+    "extended_half1": "down_center",
+    "retracted_half1": "down_center",
+    "full1": "y_center",
+    "extended_full1": "down_center",
+    "retracted_full1": "down_center"
+}
 
 
 def main(argv: Optional[List[str]] = None) -> None:
     parser: ArgumentParser = \
-    create_parser("Generate all cylindrical rod item-models")
+    create_parser("Generate all cylindrical rod item models")
     args: Namespace = parser.parse_args(argv)
     ensure_output_dir(args.dir, args.dry_run)
 

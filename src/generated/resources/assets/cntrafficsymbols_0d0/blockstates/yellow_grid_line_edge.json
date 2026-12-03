@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "cntrafficsymbols_0d0:block/yellow_grid_line_edge"},
+    "facing=east": {"model": "cntrafficsymbols_0d0:block/yellow_grid_line_edge", "y": 90},
+    "facing=south": {"model": "cntrafficsymbols_0d0:block/yellow_grid_line_edge", "y": 180},
+    "facing=west": {"model": "cntrafficsymbols_0d0:block/yellow_grid_line_edge", "y": 270}
+  }
+}

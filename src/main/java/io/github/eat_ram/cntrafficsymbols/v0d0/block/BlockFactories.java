@@ -28,6 +28,7 @@ import static net.minecraft.state.property.Properties.WATERLOGGED;
 import static net.minecraft.util.shape.VoxelShapes.cuboid;
 import static net.minecraft.util.shape.VoxelShapes.union;
 
+@SuppressWarnings("deprecation")
 public abstract class BlockFactories {
     @Contract(pure = true)
     private static <T extends Block> @NotNull Function<Block.Settings, T>
@@ -235,6 +236,162 @@ public abstract class BlockFactories {
             return wrap(name, WaterloggedHalf1CylindricalRodBlock::new);
         }
         return wrap(name, Half1CylindricalRodBlock::new);
+    }
+
+    public static @NotNull Function<
+        Block.Settings, @NotNull ExtendedFull1CylindricalRodBlock
+    > extendedFull1CylindricalRod(String name) {
+        if (FluidloggingConfig.resolve(name) == FluidloggableType.VANILLA) {
+            class WaterloggedExtendedFull1CylindricalRodBlock
+            extends ExtendedFull1CylindricalRodBlock
+            implements VanillaWaterloggable {
+                WaterloggedExtendedFull1CylindricalRodBlock(
+                    Settings settings
+                ) {
+                    super(settings);
+                    this.setDefaultState(
+                        this.getDefaultState().with(WATERLOGGED, false)
+                    );
+                }
+
+                @Override
+                protected void
+                appendProperties(
+                    StateManager.Builder<Block, BlockState> builder
+                ) {
+                    super.appendProperties(builder);
+                    builder.add(WATERLOGGED);
+                }
+
+                @Override
+                public FluidState getFluidState(BlockState state) {
+                    return state.get(WATERLOGGED) ?
+                           Fluids.WATER.getStill(false) :
+                           super.getFluidState(state);
+                }
+            }
+            return wrap(
+                name, WaterloggedExtendedFull1CylindricalRodBlock::new
+            );
+        }
+        return wrap(name, ExtendedFull1CylindricalRodBlock::new);
+    }
+
+    public static @NotNull Function<
+        Block.Settings, @NotNull RetractedFull1CylindricalRodBlock
+    > retractedFull1CylindricalRod(String name) {
+        if (FluidloggingConfig.resolve(name) == FluidloggableType.VANILLA) {
+            class WaterloggedRetractedFull1CylindricalRodBlock
+            extends RetractedFull1CylindricalRodBlock
+            implements VanillaWaterloggable {
+                WaterloggedRetractedFull1CylindricalRodBlock(
+                    Settings settings
+                ) {
+                    super(settings);
+                    this.setDefaultState(
+                        this.getDefaultState().with(WATERLOGGED, false)
+                    );
+                }
+
+                @Override
+                protected void
+                appendProperties(
+                    StateManager.Builder<Block, BlockState> builder
+                ) {
+                    super.appendProperties(builder);
+                    builder.add(WATERLOGGED);
+                }
+
+                @Override
+                public FluidState getFluidState(BlockState state) {
+                    return state.get(WATERLOGGED) ?
+                           Fluids.WATER.getStill(false) :
+                           super.getFluidState(state);
+                }
+            }
+            return wrap(
+                name, WaterloggedRetractedFull1CylindricalRodBlock::new
+            );
+        }
+        return wrap(name, RetractedFull1CylindricalRodBlock::new);
+    }
+
+    public static @NotNull Function<
+        Block.Settings, @NotNull ExtendedHalf1CylindricalRodBlock
+    > extendedHalf1CylindricalRod(String name) {
+        if (FluidloggingConfig.resolve(name) == FluidloggableType.VANILLA) {
+            class WaterloggedExtendedHalf1CylindricalRodBlock
+            extends ExtendedHalf1CylindricalRodBlock
+            implements VanillaWaterloggable {
+                WaterloggedExtendedHalf1CylindricalRodBlock(
+                    Settings settings
+                ) {
+                    super(settings);
+                    this.setDefaultState(
+                        this.getDefaultState().with(WATERLOGGED, false)
+                    );
+                }
+
+                @Override
+                protected void
+                appendProperties(
+                    StateManager.Builder<Block, BlockState> builder
+                ) {
+                    super.appendProperties(builder);
+                    builder.add(WATERLOGGED);
+                }
+
+                @Override
+                public FluidState getFluidState(BlockState state) {
+                    return state.get(WATERLOGGED) ?
+                           Fluids.WATER.getStill(false) :
+                           super.getFluidState(state);
+                }
+            }
+            return wrap(
+                name, WaterloggedExtendedHalf1CylindricalRodBlock::new
+            );
+        }
+        return wrap(name, ExtendedHalf1CylindricalRodBlock::new);
+    }
+
+    public static @NotNull Function<
+        Block.Settings, @NotNull RetractedHalf1CylindricalRodBlock
+    > retractedHalf1CylindricalRod(String name) {
+        if (FluidloggingConfig.resolve(name) == FluidloggableType.VANILLA) {
+            class WaterloggedRetractedHalf1CylindricalRodBlock
+            extends RetractedHalf1CylindricalRodBlock
+            implements VanillaWaterloggable {
+                WaterloggedRetractedHalf1CylindricalRodBlock(
+                    Settings settings
+                ) {
+                    super(settings);
+                    this.setDefaultState(
+                        this.getDefaultState().with(WATERLOGGED, false)
+                    );
+                }
+
+                @Override
+                protected void
+                appendProperties(
+                    StateManager.Builder<Block, BlockState> builder
+                ) {
+                    super.appendProperties(builder);
+                    builder.add(WATERLOGGED);
+                }
+
+                @Override
+                public FluidState getFluidState(BlockState state) {
+                    return state.get(WATERLOGGED) ?
+                           Fluids.WATER.getStill(false) :
+                           super.getFluidState(state);
+                }
+            }
+            return wrap(
+                name, WaterloggedRetractedHalf1CylindricalRodBlock::new
+            );
+        }
+        return wrap(name, RetractedHalf1CylindricalRodBlock::new);
     }
 
     public static @NotNull Function<Block.Settings, @NotNull DottedTPBlock>
@@ -810,6 +967,188 @@ public abstract class BlockFactories {
             );
         }
         return wrap(name, CenterSymmetricFloorLineCrossBlock::new);
+    }
+
+    public static @NotNull Function<
+        Block.Settings, @NotNull GridLineInnerBlock
+    > gridLineInner(@NotNull String name) {
+        if (FluidloggingConfig.resolve(name) == FluidloggableType.VANILLA) {
+            class WaterloggedGridLineInnerBlock extends GridLineInnerBlock
+            implements VanillaWaterloggable {
+                WaterloggedGridLineInnerBlock(Settings settings) {
+                    super(settings);
+                    this.setDefaultState(
+                        this.getDefaultState().with(WATERLOGGED, false)
+                    );
+                }
+
+                @Override
+                protected void
+                appendProperties(
+                    StateManager.Builder<Block, BlockState> builder
+                ) {
+                    super.appendProperties(builder);
+                    builder.add(WATERLOGGED);
+                }
+
+                @Override
+                public FluidState getFluidState(BlockState state) {
+                    return state.get(WATERLOGGED) ?
+                           Fluids.WATER.getStill(false) :
+                           super.getFluidState(state);
+                }
+
+                @Override
+                public boolean
+                canBucketPlace(BlockState state, Fluid fluid) {
+                    return fluid == Fluids.WATER;
+                }
+            }
+            return wrap(name, WaterloggedGridLineInnerBlock::new);
+        }
+        return wrap(name, GridLineInnerBlock::new);
+    }
+
+    public static @NotNull Function<
+        Block.Settings, @NotNull GridLineEdgeBlock
+    > gridLineEdge(@NotNull String name) {
+        if (FluidloggingConfig.resolve(name) == FluidloggableType.VANILLA) {
+            class WaterloggedGridLineEdgeBlock extends GridLineEdgeBlock
+            implements VanillaWaterloggable {
+                WaterloggedGridLineEdgeBlock(Settings settings) {
+                    super(settings);
+                    this.setDefaultState(
+                        this.getDefaultState().with(WATERLOGGED, false)
+                    );
+                }
+
+                @Override
+                protected void
+                appendProperties(
+                    StateManager.Builder<Block, BlockState> builder
+                ) {
+                    super.appendProperties(builder);
+                    builder.add(WATERLOGGED);
+                }
+
+                @Override
+                public FluidState getFluidState(BlockState state) {
+                    return state.get(WATERLOGGED) ?
+                           Fluids.WATER.getStill(false) :
+                           super.getFluidState(state);
+                }
+            }
+            return wrap(name, WaterloggedGridLineEdgeBlock::new);
+        }
+        return wrap(name, GridLineEdgeBlock::new);
+    }
+
+    public static @NotNull Function<
+        Block.Settings, @NotNull GridLineCornerBlock
+    > gridLineCorner(@NotNull String name) {
+        if (FluidloggingConfig.resolve(name) == FluidloggableType.VANILLA) {
+            class WaterloggedGridLineCornerBlock extends GridLineCornerBlock
+            implements VanillaWaterloggable {
+                WaterloggedGridLineCornerBlock(Settings settings) {
+                    super(settings);
+                    this.setDefaultState(
+                        this.getDefaultState().with(WATERLOGGED, false)
+                    );
+                }
+
+                @Override
+                protected void
+                appendProperties(
+                    StateManager.Builder<Block, BlockState> builder
+                ) {
+                    super.appendProperties(builder);
+                    builder.add(WATERLOGGED);
+                }
+
+                @Override
+                public FluidState getFluidState(BlockState state) {
+                    return state.get(WATERLOGGED) ?
+                           Fluids.WATER.getStill(false) :
+                           super.getFluidState(state);
+                }
+            }
+            return wrap(name, WaterloggedGridLineCornerBlock::new);
+        }
+        return wrap(name, GridLineCornerBlock::new);
+    }
+
+    public static @NotNull Function<
+        Block.Settings, @NotNull WideGridLineInnerBlock
+    > wideGridLineInner(@NotNull String name) {
+        if (FluidloggingConfig.resolve(name) == FluidloggableType.VANILLA) {
+            class WaterloggedWideGridLineInnerBlock
+            extends WideGridLineInnerBlock implements VanillaWaterloggable {
+                WaterloggedWideGridLineInnerBlock(Settings settings) {
+                    super(settings);
+                    this.setDefaultState(
+                        this.getDefaultState().with(WATERLOGGED, false)
+                    );
+                }
+
+                @Override
+                protected void
+                appendProperties(
+                    StateManager.Builder<Block, BlockState> builder
+                ) {
+                    super.appendProperties(builder);
+                    builder.add(WATERLOGGED);
+                }
+
+                @Override
+                public FluidState getFluidState(BlockState state) {
+                    return state.get(WATERLOGGED) ?
+                           Fluids.WATER.getStill(false) :
+                           super.getFluidState(state);
+                }
+
+                @Override
+                public boolean
+                canBucketPlace(BlockState state, Fluid fluid) {
+                    return fluid == Fluids.WATER;
+                }
+            }
+            return wrap(name, WaterloggedWideGridLineInnerBlock::new);
+        }
+        return wrap(name, WideGridLineInnerBlock::new);
+    }
+
+    public static @NotNull Function<
+        Block.Settings, @NotNull WideGridLineEdgeBlock
+    > wideGridLineEdge(@NotNull String name) {
+        if (FluidloggingConfig.resolve(name) == FluidloggableType.VANILLA) {
+            class WaterloggedWideGridLineEdgeBlock
+            extends WideGridLineEdgeBlock implements VanillaWaterloggable {
+                WaterloggedWideGridLineEdgeBlock(Settings settings) {
+                    super(settings);
+                    this.setDefaultState(
+                        this.getDefaultState().with(WATERLOGGED, false)
+                    );
+                }
+
+                @Override
+                protected void
+                appendProperties(
+                    StateManager.Builder<Block, BlockState> builder
+                ) {
+                    super.appendProperties(builder);
+                    builder.add(WATERLOGGED);
+                }
+
+                @Override
+                public FluidState getFluidState(BlockState state) {
+                    return state.get(WATERLOGGED) ?
+                           Fluids.WATER.getStill(false) :
+                           super.getFluidState(state);
+                }
+            }
+            return wrap(name, WaterloggedWideGridLineEdgeBlock::new);
+        }
+        return wrap(name, WideGridLineEdgeBlock::new);
     }
 
     public static @NotNull Function<

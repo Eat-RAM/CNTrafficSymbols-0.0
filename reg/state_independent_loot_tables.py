@@ -9,10 +9,13 @@ from .tag_swap_recipes import resolve_tag_items
 
 def blocks(tags_dir: str) -> Iterable[str]:
     for id_ in (
-        "#half1_cylindrical_rods", "#full1_cylindrical_rods",
-        "#rod_with_lamps", "#dotted_tp", "#lined_tp",
-        "white_thin_22d5_floor_line", "yellow_thin_22d5_floor_line",
-        "white_thin_45_floor_line", "yellow_thin_45_floor_line",
+        "#half1_cylindrical_rods", "#extended_half1_cylindrical_rods",
+        "#retracted_half1_cylindrical_rods", "#full1_cylindrical_rods",
+        "#extended_full1_cylindrical_rods",
+        "#retracted_full1_cylindrical_rods", "#rod_with_lamps", "#dotted_tp",
+        "#lined_tp", "white_thin_22d5_floor_line",
+        "yellow_thin_22d5_floor_line", "white_thin_45_floor_line",
+        "yellow_thin_45_floor_line", "#yellow_grid_lines",
         "#floor_line_crosses", "#traffic_lights", "countdown_timer"
     ):
         if id_.startswith("#"):

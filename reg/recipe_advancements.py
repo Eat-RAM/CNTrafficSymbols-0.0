@@ -76,7 +76,19 @@ RECIPES_TO_ITEMS: Dict[str, Iterable[str]] = {
     "horizontal3_traffic_light":
     ("minecraft:redstone_lamp", "minecraft:amethyst_shard", "iron_plate"),
     "countdown_timer":
-    ("minecraft:redstone_lamp", "minecraft:amethyst_shard", "iron_plate")
+    ("minecraft:redstone_lamp", "minecraft:amethyst_shard", "iron_plate"),
+    "yellow_grid_line_inner": ("yellow_wide_grid_line_inner",),
+    "yellow_grid_line_edge":
+    ("yellow_floor_line_eighth", "yellow_grid_line_inner"),
+    "yellow_grid_line_corner":
+    ("yellow_floor_line_eighth", "yellow_grid_line_edge"),
+    "yellow_wide_grid_line_inner": ("yellow_floor_line_eighth",),
+    "yellow_wide_grid_line_edge":
+    ("yellow_thin_45_floor_line", "yellow_wide_grid_line_inner"),
+    "yellow_wide_grid_line_corner1":
+    ("yellow_floor_line_eighth", "yellow_wide_grid_line_edge"),
+    "yellow_wide_grid_line_corner2":
+    ("yellow_thin_45_floor_line", "yellow_wide_grid_line_edge")
 }
 
 
@@ -89,6 +101,12 @@ for color in COLORS:
     RECIPES_TO_ITEMS[f"{color}_full1_cylindrical_rod"] = (concrete,)
     RECIPES_TO_ITEMS[f"{color}_half1_cylindrical_rod"] = \
     (f"{color}_full1_cylindrical_rod",)
+    for form in ("extended_full1", "retracted_full1"):
+        RECIPES_TO_ITEMS[f"{color}_{form}_cylindrical_rod"] = \
+        (f"{color}_half1_cylindrical_rod",)
+    for form in ("extended_half1", "retracted_half1"):
+        RECIPES_TO_ITEMS[f"{color}_{form}_cylindrical_rod"] = \
+        (f"{color}_half1_cylindrical_rod",)
     RECIPES_TO_ITEMS[f"{color}_rod_with_lamp"] = \
     ("minecraft:redstone_lamp", concrete)
 for lc in ("white", "yellow"):

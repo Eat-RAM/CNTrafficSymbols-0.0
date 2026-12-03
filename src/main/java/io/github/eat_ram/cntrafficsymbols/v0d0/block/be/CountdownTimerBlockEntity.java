@@ -61,8 +61,8 @@ public class CountdownTimerBlockEntity extends BlockEntity {
     @Override
     public void readNbt(NbtCompound nbt) {
         super.readNbt(nbt);
-        this.groupId = nbt.containsUuid("GroupId") ?
-                       nbt.getUuid("GroupId") : null;
+        this.groupId =
+        nbt.containsUuid("GroupId") ? nbt.getUuid("GroupId") : null;
         this.boundLightPos = nbt.contains(
             "BoundLightPos", NbtElement.COMPOUND_TYPE
         ) ? NbtHelper.toBlockPos(nbt.getCompound("BoundLightPos")) : null;

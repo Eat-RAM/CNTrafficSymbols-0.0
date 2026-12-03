@@ -7,24 +7,25 @@ from .reg_utils import (
 )
 
 
-VARIANTS: Tuple[Tuple[str, str], ...] = (
-    ("half1", "down_center"), ("half1", "down_south"),
-    ("half1", "down_southeast"), ("half1", "down_east"),
-    ("half1", "down_northeast"), ("half1", "down_north"),
-    ("half1", "down_northwest"), ("half1", "down_west"),
-    ("half1", "down_southwest"), ("half1", "up_center"), ("half1", "up_south"),
-    ("half1", "up_southeast"), ("half1", "up_east"), ("half1", "up_northeast"),
-    ("half1", "up_north"), ("half1", "up_northwest"), ("half1", "up_west"),
-    ("half1", "up_southwest"), ("half1", "north_center"),
-    ("half1", "north_upper"), ("half1", "north_uppereast"),
-    ("half1", "north_east"), ("half1", "north_lowereast"),
-    ("half1", "north_lower"), ("half1", "north_lowerwest"),
-    ("half1", "north_west"), ("half1", "north_upperwest"),
-    ("full1", "y_center"), ("full1", "y_south"), ("full1", "y_southeast"),
-    ("full1", "y_east"), ("full1", "y_northeast"), ("full1", "y_north"),
-    ("full1", "y_northwest"), ("full1", "y_west"), ("full1", "y_southwest"),
-    ("full1", "z_center"), ("full1", "z_upper"), ("full1", "z_lower"),
-    ("full1", "z_lowerwest"), ("full1", "z_west"), ("full1", "z_upperwest")
+FACE9_FORMS: Tuple[str, ...] = (
+    "half1", "extended_half1", "retracted_half1",
+    "extended_full1", "retracted_full1"
+)
+
+FACE9_POSITIONS: Tuple[str, ...] = (
+    "down_center", "down_south", "down_southeast", "down_east",
+    "down_northeast", "down_north", "down_northwest", "down_west",
+    "down_southwest", "up_center", "up_south", "up_southeast", "up_east",
+    "up_northeast", "up_north", "up_northwest", "up_west", "up_southwest",
+    "north_center", "north_upper", "north_uppereast", "north_east",
+    "north_lowereast", "north_lower", "north_lowerwest", "north_west",
+    "north_upperwest"
+)
+
+FULL1_POSITIONS: Tuple[str, ...] = (
+    "y_center", "y_south", "y_southeast", "y_east", "y_northeast",
+    "y_north", "y_northwest", "y_west", "y_southwest",
+    "z_center", "z_upper", "z_lower", "z_lowerwest", "z_west", "z_upperwest"
 )
 
 
@@ -35,17 +36,32 @@ def main(argv: Optional[List[str]] = None) -> None:
     ensure_output_dir(args.dir, args.dry_run)
 
     for color in COLORS:
-        for form, pos in VARIANTS:
+        for form in FACE9_FORMS:
+            tex_form: str = "full1" if "full1" in form else "half1"
+            for pos in FACE9_POSITIONS:
+                to_write = {
+                    "parent":
+                    f"cntrafficsymbols_0d0:block/{form}_cylindrical_rod_{pos}",
+                    "textures": CompactDict({
+                        "side": "cntrafficsymbols_0d0:block/"
+                               f"{color}_{tex_form}_cylindrical_rod"
+                    })
+                }
+                write_json_idempotent(
+                    args.dir, f"{color}_{form}_cylindrical_rod_{pos}.json",
+                    to_write, args.dry_run, compact=True
+                )
+        for pos in FULL1_POSITIONS:
             to_write = {
                 "parent":
-                f"cntrafficsymbols_0d0:block/{form}_cylindrical_rod_{pos}",
+                f"cntrafficsymbols_0d0:block/full1_cylindrical_rod_{pos}",
                 "textures": CompactDict({
                     "side": "cntrafficsymbols_0d0:block/"
-                           f"{color}_{form}_cylindrical_rod"
+                           f"{color}_full1_cylindrical_rod"
                 })
             }
             write_json_idempotent(
-                args.dir, f"{color}_{form}_cylindrical_rod_{pos}.json",
+                args.dir, f"{color}_full1_cylindrical_rod_{pos}.json",
                 to_write, args.dry_run, compact=True
             )
 

@@ -71,6 +71,13 @@ implements FluidloggedConfigurable {
     }
 
     @Override
+    @SuppressWarnings("deprecation")
+    public VoxelShape
+    getCullingShape(BlockState state, BlockView view, BlockPos pos) {
+        return COLLISION_SHAPES_BY_ID[state.get(AxisPosition9.POSITION).id];
+    }
+
+    @Override
     public BlockState getPlacementState(ItemPlacementContext ctx) {
         BlockState st = this.getDefaultState();
         double rx = ctx.getHitPos().x - ctx.getBlockPos().getX();

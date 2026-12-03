@@ -50,8 +50,8 @@ public class TrafficLightBlockEntity extends BlockEntity {
     @Override
     public void readNbt(NbtCompound nbt) {
         super.readNbt(nbt);
-        this.groupId = nbt.containsUuid("GroupId") ?
-                       nbt.getUuid("GroupId") : null;
+        this.groupId =
+        nbt.containsUuid("GroupId") ? nbt.getUuid("GroupId") : null;
     }
 
     @Override

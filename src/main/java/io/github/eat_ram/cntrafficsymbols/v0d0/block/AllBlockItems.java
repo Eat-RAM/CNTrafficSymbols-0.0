@@ -1,5 +1,6 @@
 package io.github.eat_ram.cntrafficsymbols.v0d0.block;
 
+import io.github.eat_ram.cntrafficsymbols.v0d0.helper.RegisterHelper;
 import io.github.eat_ram.cntrafficsymbols.v0d0.item
        .TrafficLightConnectorItem;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
@@ -634,6 +635,134 @@ public class AllBlockItems {
     registerNormal(AllBlocks.RED_FULL1_CYLINDRICAL_ROD);
     public static final Item BLACK_FULL1_CYLINDRICAL_ROD =
     registerNormal(AllBlocks.BLACK_FULL1_CYLINDRICAL_ROD);
+    public static final Item WHITE_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.WHITE_EXTENDED_HALF1_CYLINDRICAL_ROD);
+    public static final Item ORANGE_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.ORANGE_EXTENDED_HALF1_CYLINDRICAL_ROD);
+    public static final Item MAGENTA_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.MAGENTA_EXTENDED_HALF1_CYLINDRICAL_ROD);
+    public static final Item LIGHT_BLUE_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.LIGHT_BLUE_EXTENDED_HALF1_CYLINDRICAL_ROD);
+    public static final Item YELLOW_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.YELLOW_EXTENDED_HALF1_CYLINDRICAL_ROD);
+    public static final Item LIME_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.LIME_EXTENDED_HALF1_CYLINDRICAL_ROD);
+    public static final Item PINK_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.PINK_EXTENDED_HALF1_CYLINDRICAL_ROD);
+    public static final Item GRAY_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.GRAY_EXTENDED_HALF1_CYLINDRICAL_ROD);
+    public static final Item LIGHT_GRAY_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.LIGHT_GRAY_EXTENDED_HALF1_CYLINDRICAL_ROD);
+    public static final Item CYAN_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.CYAN_EXTENDED_HALF1_CYLINDRICAL_ROD);
+    public static final Item PURPLE_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.PURPLE_EXTENDED_HALF1_CYLINDRICAL_ROD);
+    public static final Item BLUE_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.BLUE_EXTENDED_HALF1_CYLINDRICAL_ROD);
+    public static final Item BROWN_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.BROWN_EXTENDED_HALF1_CYLINDRICAL_ROD);
+    public static final Item GREEN_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.GREEN_EXTENDED_HALF1_CYLINDRICAL_ROD);
+    public static final Item RED_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.RED_EXTENDED_HALF1_CYLINDRICAL_ROD);
+    public static final Item BLACK_EXTENDED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.BLACK_EXTENDED_HALF1_CYLINDRICAL_ROD);
+    public static final Item WHITE_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.WHITE_RETRACTED_HALF1_CYLINDRICAL_ROD);
+    public static final Item ORANGE_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.ORANGE_RETRACTED_HALF1_CYLINDRICAL_ROD);
+    public static final Item MAGENTA_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.MAGENTA_RETRACTED_HALF1_CYLINDRICAL_ROD);
+    public static final Item LIGHT_BLUE_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.LIGHT_BLUE_RETRACTED_HALF1_CYLINDRICAL_ROD);
+    public static final Item YELLOW_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.YELLOW_RETRACTED_HALF1_CYLINDRICAL_ROD);
+    public static final Item LIME_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.LIME_RETRACTED_HALF1_CYLINDRICAL_ROD);
+    public static final Item PINK_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.PINK_RETRACTED_HALF1_CYLINDRICAL_ROD);
+    public static final Item GRAY_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.GRAY_RETRACTED_HALF1_CYLINDRICAL_ROD);
+    public static final Item LIGHT_GRAY_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.LIGHT_GRAY_RETRACTED_HALF1_CYLINDRICAL_ROD);
+    public static final Item CYAN_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.CYAN_RETRACTED_HALF1_CYLINDRICAL_ROD);
+    public static final Item PURPLE_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.PURPLE_RETRACTED_HALF1_CYLINDRICAL_ROD);
+    public static final Item BLUE_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.BLUE_RETRACTED_HALF1_CYLINDRICAL_ROD);
+    public static final Item BROWN_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.BROWN_RETRACTED_HALF1_CYLINDRICAL_ROD);
+    public static final Item GREEN_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.GREEN_RETRACTED_HALF1_CYLINDRICAL_ROD);
+    public static final Item RED_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.RED_RETRACTED_HALF1_CYLINDRICAL_ROD);
+    public static final Item BLACK_RETRACTED_HALF1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.BLACK_RETRACTED_HALF1_CYLINDRICAL_ROD);
+    public static final Item WHITE_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.WHITE_EXTENDED_FULL1_CYLINDRICAL_ROD);
+    public static final Item ORANGE_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.ORANGE_EXTENDED_FULL1_CYLINDRICAL_ROD);
+    public static final Item MAGENTA_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.MAGENTA_EXTENDED_FULL1_CYLINDRICAL_ROD);
+    public static final Item LIGHT_BLUE_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.LIGHT_BLUE_EXTENDED_FULL1_CYLINDRICAL_ROD);
+    public static final Item YELLOW_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.YELLOW_EXTENDED_FULL1_CYLINDRICAL_ROD);
+    public static final Item LIME_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.LIME_EXTENDED_FULL1_CYLINDRICAL_ROD);
+    public static final Item PINK_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.PINK_EXTENDED_FULL1_CYLINDRICAL_ROD);
+    public static final Item GRAY_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.GRAY_EXTENDED_FULL1_CYLINDRICAL_ROD);
+    public static final Item LIGHT_GRAY_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.LIGHT_GRAY_EXTENDED_FULL1_CYLINDRICAL_ROD);
+    public static final Item CYAN_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.CYAN_EXTENDED_FULL1_CYLINDRICAL_ROD);
+    public static final Item PURPLE_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.PURPLE_EXTENDED_FULL1_CYLINDRICAL_ROD);
+    public static final Item BLUE_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.BLUE_EXTENDED_FULL1_CYLINDRICAL_ROD);
+    public static final Item BROWN_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.BROWN_EXTENDED_FULL1_CYLINDRICAL_ROD);
+    public static final Item GREEN_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.GREEN_EXTENDED_FULL1_CYLINDRICAL_ROD);
+    public static final Item RED_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.RED_EXTENDED_FULL1_CYLINDRICAL_ROD);
+    public static final Item BLACK_EXTENDED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.BLACK_EXTENDED_FULL1_CYLINDRICAL_ROD);
+    public static final Item WHITE_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.WHITE_RETRACTED_FULL1_CYLINDRICAL_ROD);
+    public static final Item ORANGE_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.ORANGE_RETRACTED_FULL1_CYLINDRICAL_ROD);
+    public static final Item MAGENTA_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.MAGENTA_RETRACTED_FULL1_CYLINDRICAL_ROD);
+    public static final Item LIGHT_BLUE_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.LIGHT_BLUE_RETRACTED_FULL1_CYLINDRICAL_ROD);
+    public static final Item YELLOW_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.YELLOW_RETRACTED_FULL1_CYLINDRICAL_ROD);
+    public static final Item LIME_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.LIME_RETRACTED_FULL1_CYLINDRICAL_ROD);
+    public static final Item PINK_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.PINK_RETRACTED_FULL1_CYLINDRICAL_ROD);
+    public static final Item GRAY_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.GRAY_RETRACTED_FULL1_CYLINDRICAL_ROD);
+    public static final Item LIGHT_GRAY_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.LIGHT_GRAY_RETRACTED_FULL1_CYLINDRICAL_ROD);
+    public static final Item CYAN_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.CYAN_RETRACTED_FULL1_CYLINDRICAL_ROD);
+    public static final Item PURPLE_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.PURPLE_RETRACTED_FULL1_CYLINDRICAL_ROD);
+    public static final Item BLUE_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.BLUE_RETRACTED_FULL1_CYLINDRICAL_ROD);
+    public static final Item BROWN_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.BROWN_RETRACTED_FULL1_CYLINDRICAL_ROD);
+    public static final Item GREEN_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.GREEN_RETRACTED_FULL1_CYLINDRICAL_ROD);
+    public static final Item RED_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.RED_RETRACTED_FULL1_CYLINDRICAL_ROD);
+    public static final Item BLACK_RETRACTED_FULL1_CYLINDRICAL_ROD =
+    registerNormal(AllBlocks.BLACK_RETRACTED_FULL1_CYLINDRICAL_ROD);
     public static final Item WHITE_ROD_WITH_LAMP =
     registerNormal(AllBlocks.WHITE_ROD_WITH_LAMP);
     public static final Item ORANGE_ROD_WITH_LAMP =
@@ -1124,6 +1253,20 @@ public class AllBlockItems {
     registerNormal(AllBlocks.WHITE_THIN_45_FLOOR_LINE);
     public static final Item YELLOW_THIN_45_FLOOR_LINE =
     registerNormal(AllBlocks.YELLOW_THIN_45_FLOOR_LINE);
+    public static final Item YELLOW_GRID_LINE_INNER =
+    registerNormal(AllBlocks.YELLOW_GRID_LINE_INNER);
+    public static final Item YELLOW_GRID_LINE_EDGE =
+    registerNormal(AllBlocks.YELLOW_GRID_LINE_EDGE);
+    public static final Item YELLOW_GRID_LINE_CORNER =
+    registerNormal(AllBlocks.YELLOW_GRID_LINE_CORNER);
+    public static final Item YELLOW_WIDE_GRID_LINE_INNER =
+    registerNormal(AllBlocks.YELLOW_WIDE_GRID_LINE_INNER);
+    public static final Item YELLOW_WIDE_GRID_LINE_EDGE =
+    registerNormal(AllBlocks.YELLOW_WIDE_GRID_LINE_EDGE);
+    public static final Item YELLOW_WIDE_GRID_LINE_CORNER1 =
+    registerNormal(AllBlocks.YELLOW_WIDE_GRID_LINE_CORNER1);
+    public static final Item YELLOW_WIDE_GRID_LINE_CORNER2 =
+    registerNormal(AllBlocks.YELLOW_WIDE_GRID_LINE_CORNER2);
     public static final Item WHITE_R1_12_C1_12_FLOOR_LINE =
     registerNormal(AllBlocks.WHITE_R1_12_C1_12_FLOOR_LINE);
     public static final Item WHITE_R1_12_C2_12_FLOOR_LINE =
@@ -1347,7 +1490,7 @@ public class AllBlockItems {
     public static final Item COUNTDOWN_TIMER =
     registerNormal(AllBlocks.COUNTDOWN_TIMER);
     public static final Item TRAFFIC_LIGHT_CONNECTOR = registerItem(
-        commitAndGet(Registries.ITEM, "traffic_light_connector"),
+        RegisterHelper.nsId("traffic_light_connector"),
         TrafficLightConnectorItem::new, new Item.Settings().maxCount(1)
     );
     public static final ItemGroup ITEM_GROUP;
@@ -1461,6 +1604,78 @@ public class AllBlockItems {
             PURPLE_FULL1_CYLINDRICAL_ROD, BLUE_FULL1_CYLINDRICAL_ROD,
             BROWN_FULL1_CYLINDRICAL_ROD, GREEN_FULL1_CYLINDRICAL_ROD,
             RED_FULL1_CYLINDRICAL_ROD, BLACK_FULL1_CYLINDRICAL_ROD
+        };
+        Item[] EXTENDED_HALF1_CYLINDRICAL_ROD_ITEMS = new Item[]{
+            WHITE_EXTENDED_HALF1_CYLINDRICAL_ROD,
+            ORANGE_EXTENDED_HALF1_CYLINDRICAL_ROD,
+            MAGENTA_EXTENDED_HALF1_CYLINDRICAL_ROD,
+            LIGHT_BLUE_EXTENDED_HALF1_CYLINDRICAL_ROD,
+            YELLOW_EXTENDED_HALF1_CYLINDRICAL_ROD,
+            LIME_EXTENDED_HALF1_CYLINDRICAL_ROD,
+            PINK_EXTENDED_HALF1_CYLINDRICAL_ROD,
+            GRAY_EXTENDED_HALF1_CYLINDRICAL_ROD,
+            LIGHT_GRAY_EXTENDED_HALF1_CYLINDRICAL_ROD,
+            CYAN_EXTENDED_HALF1_CYLINDRICAL_ROD,
+            PURPLE_EXTENDED_HALF1_CYLINDRICAL_ROD,
+            BLUE_EXTENDED_HALF1_CYLINDRICAL_ROD,
+            BROWN_EXTENDED_HALF1_CYLINDRICAL_ROD,
+            GREEN_EXTENDED_HALF1_CYLINDRICAL_ROD,
+            RED_EXTENDED_HALF1_CYLINDRICAL_ROD,
+            BLACK_EXTENDED_HALF1_CYLINDRICAL_ROD
+        };
+        Item[] RETRACTED_HALF1_CYLINDRICAL_ROD_ITEMS = new Item[]{
+            WHITE_RETRACTED_HALF1_CYLINDRICAL_ROD,
+            ORANGE_RETRACTED_HALF1_CYLINDRICAL_ROD,
+            MAGENTA_RETRACTED_HALF1_CYLINDRICAL_ROD,
+            LIGHT_BLUE_RETRACTED_HALF1_CYLINDRICAL_ROD,
+            YELLOW_RETRACTED_HALF1_CYLINDRICAL_ROD,
+            LIME_RETRACTED_HALF1_CYLINDRICAL_ROD,
+            PINK_RETRACTED_HALF1_CYLINDRICAL_ROD,
+            GRAY_RETRACTED_HALF1_CYLINDRICAL_ROD,
+            LIGHT_GRAY_RETRACTED_HALF1_CYLINDRICAL_ROD,
+            CYAN_RETRACTED_HALF1_CYLINDRICAL_ROD,
+            PURPLE_RETRACTED_HALF1_CYLINDRICAL_ROD,
+            BLUE_RETRACTED_HALF1_CYLINDRICAL_ROD,
+            BROWN_RETRACTED_HALF1_CYLINDRICAL_ROD,
+            GREEN_RETRACTED_HALF1_CYLINDRICAL_ROD,
+            RED_RETRACTED_HALF1_CYLINDRICAL_ROD,
+            BLACK_RETRACTED_HALF1_CYLINDRICAL_ROD
+        };
+        Item[] EXTENDED_FULL1_CYLINDRICAL_ROD_ITEMS = new Item[]{
+            WHITE_EXTENDED_FULL1_CYLINDRICAL_ROD,
+            ORANGE_EXTENDED_FULL1_CYLINDRICAL_ROD,
+            MAGENTA_EXTENDED_FULL1_CYLINDRICAL_ROD,
+            LIGHT_BLUE_EXTENDED_FULL1_CYLINDRICAL_ROD,
+            YELLOW_EXTENDED_FULL1_CYLINDRICAL_ROD,
+            LIME_EXTENDED_FULL1_CYLINDRICAL_ROD,
+            PINK_EXTENDED_FULL1_CYLINDRICAL_ROD,
+            GRAY_EXTENDED_FULL1_CYLINDRICAL_ROD,
+            LIGHT_GRAY_EXTENDED_FULL1_CYLINDRICAL_ROD,
+            CYAN_EXTENDED_FULL1_CYLINDRICAL_ROD,
+            PURPLE_EXTENDED_FULL1_CYLINDRICAL_ROD,
+            BLUE_EXTENDED_FULL1_CYLINDRICAL_ROD,
+            BROWN_EXTENDED_FULL1_CYLINDRICAL_ROD,
+            GREEN_EXTENDED_FULL1_CYLINDRICAL_ROD,
+            RED_EXTENDED_FULL1_CYLINDRICAL_ROD,
+            BLACK_EXTENDED_FULL1_CYLINDRICAL_ROD
+        };
+        Item[] RETRACTED_FULL1_CYLINDRICAL_ROD_ITEMS = new Item[]{
+            WHITE_RETRACTED_FULL1_CYLINDRICAL_ROD,
+            ORANGE_RETRACTED_FULL1_CYLINDRICAL_ROD,
+            MAGENTA_RETRACTED_FULL1_CYLINDRICAL_ROD,
+            LIGHT_BLUE_RETRACTED_FULL1_CYLINDRICAL_ROD,
+            YELLOW_RETRACTED_FULL1_CYLINDRICAL_ROD,
+            LIME_RETRACTED_FULL1_CYLINDRICAL_ROD,
+            PINK_RETRACTED_FULL1_CYLINDRICAL_ROD,
+            GRAY_RETRACTED_FULL1_CYLINDRICAL_ROD,
+            LIGHT_GRAY_RETRACTED_FULL1_CYLINDRICAL_ROD,
+            CYAN_RETRACTED_FULL1_CYLINDRICAL_ROD,
+            PURPLE_RETRACTED_FULL1_CYLINDRICAL_ROD,
+            BLUE_RETRACTED_FULL1_CYLINDRICAL_ROD,
+            BROWN_RETRACTED_FULL1_CYLINDRICAL_ROD,
+            GREEN_RETRACTED_FULL1_CYLINDRICAL_ROD,
+            RED_RETRACTED_FULL1_CYLINDRICAL_ROD,
+            BLACK_RETRACTED_FULL1_CYLINDRICAL_ROD
         };
         Item[] ROD_WITH_LAMP_ITEMS = new Item[]{
             WHITE_ROD_WITH_LAMP, ORANGE_ROD_WITH_LAMP, MAGENTA_ROD_WITH_LAMP,
@@ -1713,6 +1928,18 @@ public class AllBlockItems {
             for (Item i : FULL1_CYLINDRICAL_ROD_ITEMS) {
                 e.add(i);
             }
+            for (Item i : EXTENDED_HALF1_CYLINDRICAL_ROD_ITEMS) {
+                e.add(i);
+            }
+            for (Item i : RETRACTED_HALF1_CYLINDRICAL_ROD_ITEMS) {
+                e.add(i);
+            }
+            for (Item i : EXTENDED_FULL1_CYLINDRICAL_ROD_ITEMS) {
+                e.add(i);
+            }
+            for (Item i : RETRACTED_FULL1_CYLINDRICAL_ROD_ITEMS) {
+                e.add(i);
+            }
             for (Item i : ROD_WITH_LAMP_ITEMS) {
                 e.add(i);
             }
@@ -1739,6 +1966,13 @@ public class AllBlockItems {
             e.add(YELLOW_THIN_22D5_FLOOR_LINE);
             e.add(WHITE_THIN_45_FLOOR_LINE);
             e.add(YELLOW_THIN_45_FLOOR_LINE);
+            e.add(YELLOW_GRID_LINE_INNER);
+            e.add(YELLOW_GRID_LINE_EDGE);
+            e.add(YELLOW_GRID_LINE_CORNER);
+            e.add(YELLOW_WIDE_GRID_LINE_INNER);
+            e.add(YELLOW_WIDE_GRID_LINE_EDGE);
+            e.add(YELLOW_WIDE_GRID_LINE_CORNER1);
+            e.add(YELLOW_WIDE_GRID_LINE_CORNER2);
             for (Item i : FLOOR_LINE_CROSS_ITEMS) {
                 e.add(i);
             }
