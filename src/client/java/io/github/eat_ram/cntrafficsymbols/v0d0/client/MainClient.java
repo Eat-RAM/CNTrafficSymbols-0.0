@@ -7,7 +7,11 @@ import io.github.eat_ram.cntrafficsymbols.v0d0.block.be
 import io.github.eat_ram.cntrafficsymbols.v0d0.block.be
        .HighwayExitDistanceInfoNameBlockEntity;
 import io.github.eat_ram.cntrafficsymbols.v0d0.block.be
+       .HighwayExitNumberBlockEntity;
+import io.github.eat_ram.cntrafficsymbols.v0d0.block.be
        .HighwayHmSignBlockEntity;
+import io.github.eat_ram.cntrafficsymbols.v0d0.block.be
+       .MultiFuncSignBlockEntity;
 import io.github.eat_ram.cntrafficsymbols.v0d0.block.be
        .HighwayKmSignBlockEntity;
 import io.github.eat_ram.cntrafficsymbols.v0d0.block.be
@@ -19,7 +23,11 @@ import io.github.eat_ram.cntrafficsymbols.v0d0.client.render.be
 import io.github.eat_ram.cntrafficsymbols.v0d0.client.render.be
        .HighwayExitDistanceInfoNameBERenderer;
 import io.github.eat_ram.cntrafficsymbols.v0d0.client.render.be
+       .HighwayExitNumberBERenderer;
+import io.github.eat_ram.cntrafficsymbols.v0d0.client.render.be
        .HighwayHmSignBERenderer;
+import io.github.eat_ram.cntrafficsymbols.v0d0.client.render.be
+       .MultiFuncSignBERenderer;
 import io.github.eat_ram.cntrafficsymbols.v0d0.client.render.be
        .HighwayKmSignBERenderer;
 import io.github.eat_ram.cntrafficsymbols.v0d0.client.render.be
@@ -37,6 +45,12 @@ public class MainClient implements ClientModInitializer {
         BlockEntityRendererFactories.register(
             HighwayExitDistanceInfoNameBlockEntity.TYPE,
             HighwayExitDistanceInfoNameBERenderer::new
+        );
+        BlockEntityRendererFactories.register(
+            HighwayExitNumberBlockEntity.TYPE, HighwayExitNumberBERenderer::new
+        );
+        BlockEntityRendererFactories.register(
+            MultiFuncSignBlockEntity.TYPE, MultiFuncSignBERenderer::new
         );
         BlockEntityRendererFactories.register(
             HighwayExitDistanceInfoKmBlockEntity.TYPE,

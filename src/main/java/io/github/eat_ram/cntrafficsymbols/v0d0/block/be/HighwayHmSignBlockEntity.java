@@ -28,7 +28,21 @@ public class HighwayHmSignBlockEntity extends BlockEntity implements Nameable {
         HighwayHmSignBlockEntity::new, AllBlocks.HIGHWAY_1HM,
         AllBlocks.HIGHWAY_2HM, AllBlocks.HIGHWAY_3HM, AllBlocks.HIGHWAY_4HM,
         AllBlocks.HIGHWAY_5HM, AllBlocks.HIGHWAY_6HM, AllBlocks.HIGHWAY_7HM,
-        AllBlocks.HIGHWAY_8HM, AllBlocks.HIGHWAY_9HM
+        AllBlocks.HIGHWAY_8HM, AllBlocks.HIGHWAY_9HM,
+        AllBlocks.PRISM_DELINEATOR_1HM, AllBlocks.PRISM_DELINEATOR_2HM,
+        AllBlocks.PRISM_DELINEATOR_3HM, AllBlocks.PRISM_DELINEATOR_4HM,
+        AllBlocks.PRISM_DELINEATOR_5HM, AllBlocks.PRISM_DELINEATOR_6HM,
+        AllBlocks.PRISM_DELINEATOR_7HM, AllBlocks.PRISM_DELINEATOR_8HM,
+        AllBlocks.PRISM_DELINEATOR_9HM,
+        AllBlocks.PRISM_DELINEATOR_LUMINOUS_1HM,
+        AllBlocks.PRISM_DELINEATOR_LUMINOUS_2HM,
+        AllBlocks.PRISM_DELINEATOR_LUMINOUS_3HM,
+        AllBlocks.PRISM_DELINEATOR_LUMINOUS_4HM,
+        AllBlocks.PRISM_DELINEATOR_LUMINOUS_5HM,
+        AllBlocks.PRISM_DELINEATOR_LUMINOUS_6HM,
+        AllBlocks.PRISM_DELINEATOR_LUMINOUS_7HM,
+        AllBlocks.PRISM_DELINEATOR_LUMINOUS_8HM,
+        AllBlocks.PRISM_DELINEATOR_LUMINOUS_9HM
     ).build();
 
     private @Nullable Text customName;
@@ -39,7 +53,7 @@ public class HighwayHmSignBlockEntity extends BlockEntity implements Nameable {
 
     @Override
     public Text getName() {
-        return (this.customName == null) ?
+        return this.customName == null ?
                Text.translatable("block.cntrafficsymbols_0d0.highway_hm")
                : this.customName;
     }

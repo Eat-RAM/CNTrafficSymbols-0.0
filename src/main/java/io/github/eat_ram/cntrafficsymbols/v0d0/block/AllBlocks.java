@@ -3217,6 +3217,441 @@ public class AllBlocks {
         gridLineCorner("yellow_wide_grid_line_corner2"),
         Block.Settings.create().nonOpaque().strength(13.5f, 13.5f).solid()
     );
+    public static final PrismDelineatorBlock PRISM_DELINEATOR = registerBlock(
+        nsId("prism_delineator"), delineatorPost("prism_delineator"),
+        Block.Settings.create().nonOpaque().strength(3f, 12f).solid()
+    );
+    public static final PrismDelineatorWithHmBlock
+    PRISM_DELINEATOR_1HM = registerBlock(
+        nsId("prism_delineator_1hm"),
+        delineatorPostWithHm("prism_delineator_1hm"),
+        Block.Settings.create().nonOpaque().strength(3f, 12f).solid()
+    );
+    public static final PrismDelineatorWithHmBlock
+    PRISM_DELINEATOR_2HM = registerBlock(
+        nsId("prism_delineator_2hm"),
+        delineatorPostWithHm("prism_delineator_2hm"),
+        Block.Settings.create().nonOpaque().strength(3f, 12f).solid()
+    );
+    public static final PrismDelineatorWithHmBlock
+    PRISM_DELINEATOR_3HM = registerBlock(
+        nsId("prism_delineator_3hm"),
+        delineatorPostWithHm("prism_delineator_3hm"),
+        Block.Settings.create().nonOpaque().strength(3f, 12f).solid()
+    );
+    public static final PrismDelineatorWithHmBlock
+    PRISM_DELINEATOR_4HM = registerBlock(
+        nsId("prism_delineator_4hm"),
+        delineatorPostWithHm("prism_delineator_4hm"),
+        Block.Settings.create().nonOpaque().strength(3f, 12f).solid()
+    );
+    public static final PrismDelineatorWithHmBlock
+    PRISM_DELINEATOR_5HM = registerBlock(
+        nsId("prism_delineator_5hm"),
+        delineatorPostWithHm("prism_delineator_5hm"),
+        Block.Settings.create().nonOpaque().strength(3f, 12f).solid()
+    );
+    public static final PrismDelineatorWithHmBlock
+    PRISM_DELINEATOR_6HM = registerBlock(
+        nsId("prism_delineator_6hm"),
+        delineatorPostWithHm("prism_delineator_6hm"),
+        Block.Settings.create().nonOpaque().strength(3f, 12f).solid()
+    );
+    public static final PrismDelineatorWithHmBlock
+    PRISM_DELINEATOR_7HM = registerBlock(
+        nsId("prism_delineator_7hm"),
+        delineatorPostWithHm("prism_delineator_7hm"),
+        Block.Settings.create().nonOpaque().strength(3f, 12f).solid()
+    );
+    public static final PrismDelineatorWithHmBlock
+    PRISM_DELINEATOR_8HM = registerBlock(
+        nsId("prism_delineator_8hm"),
+        delineatorPostWithHm("prism_delineator_8hm"),
+        Block.Settings.create().nonOpaque().strength(3f, 12f).solid()
+    );
+    public static final PrismDelineatorWithHmBlock
+    PRISM_DELINEATOR_9HM = registerBlock(
+        nsId("prism_delineator_9hm"),
+        delineatorPostWithHm("prism_delineator_9hm"),
+        Block.Settings.create().nonOpaque().strength(3f, 12f).solid()
+    );
+    public static final PrismDelineatorBlock
+    PRISM_DELINEATOR_LUMINOUS = registerBlock(
+        nsId("prism_delineator_luminous"),
+        delineatorPost("prism_delineator_luminous"),
+        Block.Settings.create().nonOpaque().strength(3f, 12f)
+        .luminance(st -> 6).solid()
+    );
+    public static final PrismDelineatorWithHmBlock
+    PRISM_DELINEATOR_LUMINOUS_1HM = registerBlock(
+        nsId("prism_delineator_luminous_1hm"),
+        delineatorPostWithHm("prism_delineator_luminous_1hm"),
+        Block.Settings.create().nonOpaque().strength(3f, 12f)
+        .luminance(st -> 6).solid()
+    );
+    public static final PrismDelineatorWithHmBlock
+    PRISM_DELINEATOR_LUMINOUS_2HM = registerBlock(
+        nsId("prism_delineator_luminous_2hm"),
+        delineatorPostWithHm("prism_delineator_luminous_2hm"),
+        Block.Settings.create().nonOpaque().strength(3f, 12f)
+        .luminance(st -> 6).solid()
+    );
+    public static final PrismDelineatorWithHmBlock
+    PRISM_DELINEATOR_LUMINOUS_3HM = registerBlock(
+        nsId("prism_delineator_luminous_3hm"),
+        delineatorPostWithHm("prism_delineator_luminous_3hm"),
+        Block.Settings.create().nonOpaque().strength(3f, 12f)
+        .luminance(st -> 6).solid()
+    );
+    public static final PrismDelineatorWithHmBlock
+    PRISM_DELINEATOR_LUMINOUS_4HM = registerBlock(
+        nsId("prism_delineator_luminous_4hm"),
+        delineatorPostWithHm("prism_delineator_luminous_4hm"),
+        Block.Settings.create().nonOpaque().strength(3f, 12f)
+        .luminance(st -> 6).solid()
+    );
+    public static final PrismDelineatorWithHmBlock
+    PRISM_DELINEATOR_LUMINOUS_5HM = registerBlock(
+        nsId("prism_delineator_luminous_5hm"),
+        delineatorPostWithHm("prism_delineator_luminous_5hm"),
+        Block.Settings.create().nonOpaque().strength(3f, 12f)
+        .luminance(st -> 6).solid()
+    );
+    public static final PrismDelineatorWithHmBlock
+    PRISM_DELINEATOR_LUMINOUS_6HM = registerBlock(
+        nsId("prism_delineator_luminous_6hm"),
+        delineatorPostWithHm("prism_delineator_luminous_6hm"),
+        Block.Settings.create().nonOpaque().strength(3f, 12f)
+        .luminance(st -> 6).solid()
+    );
+    public static final PrismDelineatorWithHmBlock
+    PRISM_DELINEATOR_LUMINOUS_7HM = registerBlock(
+        nsId("prism_delineator_luminous_7hm"),
+        delineatorPostWithHm("prism_delineator_luminous_7hm"),
+        Block.Settings.create().nonOpaque().strength(3f, 12f)
+        .luminance(st -> 6).solid()
+    );
+    public static final PrismDelineatorWithHmBlock
+    PRISM_DELINEATOR_LUMINOUS_8HM = registerBlock(
+        nsId("prism_delineator_luminous_8hm"),
+        delineatorPostWithHm("prism_delineator_luminous_8hm"),
+        Block.Settings.create().nonOpaque().strength(3f, 12f)
+        .luminance(st -> 6).solid()
+    );
+    public static final PrismDelineatorWithHmBlock
+    PRISM_DELINEATOR_LUMINOUS_9HM = registerBlock(
+        nsId("prism_delineator_luminous_9hm"),
+        delineatorPostWithHm("prism_delineator_luminous_9hm"),
+        Block.Settings.create().nonOpaque().strength(3f, 12f)
+        .luminance(st -> 6).solid()
+    );
+    public static final HighwayExitNumberShortLeftBlock
+    HIGHWAY_EXIT_NUMBER_SHORT_LEFT = registerBlock(
+        nsId("highway_exit_number_short_left"),
+        highwayExitNumberShortLeft("highway_exit_number_short_left"),
+        Block.Settings.create().strength(7.875f, 31.5f)
+    );
+    public static final HighwayExitNumberMiddleBlock
+    HIGHWAY_EXIT_NUMBER_SHORT_MIDDLE = registerBlock(
+        nsId("highway_exit_number_short_middle"),
+        highwayExitNumberMiddle(
+            HIGHWAY_EXIT_NUMBER_SHORT_LEFT, "highway_exit_number_short_middle"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
+    public static final HighwayExitNumberSideBlock
+    HIGHWAY_EXIT_NUMBER_SHORT_RIGHT = registerBlock(
+        nsId("highway_exit_number_short_right"),
+        highwayExitNumberSide(
+            HIGHWAY_EXIT_NUMBER_SHORT_LEFT, "highway_exit_number_short_right"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
+    public static final HighwayExitNumberSideBlock
+    HIGHWAY_EXIT_NUMBER_LONG_LEFT = registerBlock(
+        nsId("highway_exit_number_long_left"),
+        highwayExitNumberSide("highway_exit_number_long_left"),
+        Block.Settings.create().strength(21f, 84f)
+    );
+    public static final HighwayExitNumberMiddleBlock
+    HIGHWAY_EXIT_NUMBER_LONG_MIDDLE = registerBlock(
+        nsId("highway_exit_number_long_middle"),
+        highwayExitNumberMiddle(
+            HIGHWAY_EXIT_NUMBER_LONG_LEFT, "highway_exit_number_long_middle"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
+    public static final HighwayExitNumberSideBlock
+    HIGHWAY_EXIT_NUMBER_LONG_RIGHT = registerBlock(
+        nsId("highway_exit_number_long_right"),
+        highwayExitNumberSide(
+            HIGHWAY_EXIT_NUMBER_LONG_LEFT, "highway_exit_number_long_right"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_TM = registerBlock(
+        nsId("green_multifunc_sign_tm"),
+        multiFuncSign(0, 1, 1, false, false, "green_multifunc_sign_tm"),
+        Block.Settings.create().strength(21f, 84f)
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_TM_H50 = registerBlock(
+        nsId("green_multifunc_sign_tm_h50"),
+        multiFuncSign(
+            0, 1, 0.5, false, false, "green_multifunc_sign_tm_h50"
+        ), Block.Settings.create().strength(21f, 84f).solid()
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_MM = registerBlock(
+        nsId("green_multifunc_sign_mm"),
+        multiFuncSign(0, 1, 1, false, false, "green_multifunc_sign_mm"),
+        Block.Settings.create().strength(21f, 84f)
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_BM = registerBlock(
+        nsId("green_multifunc_sign_bm"),
+        multiFuncSign(0, 1, 1, false, false, "green_multifunc_sign_bm"),
+        Block.Settings.create().strength(21f, 84f)
+    );
+    public static final MultiFuncSignBeBlock
+    GREEN_MULTIFUNC_SIGN_LS_TL = registerBlock(
+        nsId("green_multifunc_sign_ls_tl"),
+        multiFuncSignBe(
+            0, 1, 1, true, false, "green_multifunc_sign_ls_tl"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
+    public static final MultiFuncSignBeBlock
+    GREEN_MULTIFUNC_SIGN_LS_TL_H50 = registerBlock(
+        nsId("green_multifunc_sign_ls_tl_h50"),
+        multiFuncSignBe(
+            0, 1, 0.5, true, false, "green_multifunc_sign_ls_tl_h50"
+        ), Block.Settings.create().strength(21f, 84f).solid()
+    );
+    public static final MultiFuncSignBeBlock
+    GREEN_MULTIFUNC_SIGN_LS_ML = registerBlock(
+        nsId("green_multifunc_sign_ls_ml"),
+        multiFuncSignBe(
+            0, 1, 1, true, false, "green_multifunc_sign_ls_ml"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
+    public static final MultiFuncSignBeBlock
+    GREEN_MULTIFUNC_SIGN_LS_BL = registerBlock(
+        nsId("green_multifunc_sign_ls_bl"),
+        multiFuncSignBe(
+            0, 1, 1, true, false, "green_multifunc_sign_ls_bl"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_LS_TR = registerBlock(
+        nsId("green_multifunc_sign_ls_tr"),
+        multiFuncSign(
+            0, 1, 1, false, true, "green_multifunc_sign_ls_tr"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_LS_TR_W75 = registerBlock(
+        nsId("green_multifunc_sign_ls_tr_w75"),
+        multiFuncSign(
+            0, 0.75, 1, false, true, "green_multifunc_sign_ls_tr_w75"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_LS_TR_W50 = registerBlock(
+        nsId("green_multifunc_sign_ls_tr_w50"),
+        multiFuncSign(
+            0, 0.5, 1, false, true, "green_multifunc_sign_ls_tr_w50"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_LS_TR_H50 = registerBlock(
+        nsId("green_multifunc_sign_ls_tr_h50"),
+        multiFuncSign(
+            0, 1, 0.5, false, true, "green_multifunc_sign_ls_tr_h50"
+        ), Block.Settings.create().strength(21f, 84f).solid()
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_LS_TR_W75_H50 = registerBlock(
+        nsId("green_multifunc_sign_ls_tr_w75_h50"),
+        multiFuncSign(
+            0, 0.75, 0.5, false, true, "green_multifunc_sign_ls_tr_w75_h50"
+        ), Block.Settings.create().strength(21f, 84f).solid()
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_LS_TR_W50_H50 = registerBlock(
+        nsId("green_multifunc_sign_ls_tr_w50_h50"),
+        multiFuncSign(
+            0, 0.5, 0.5, false, true, "green_multifunc_sign_ls_tr_w50_h50"
+        ), Block.Settings.create().strength(21f, 84f).solid()
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_LS_MR = registerBlock(
+        nsId("green_multifunc_sign_ls_mr"),
+        multiFuncSign(
+            0, 1, 1, false, true, "green_multifunc_sign_ls_mr"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_LS_MR_W75 = registerBlock(
+        nsId("green_multifunc_sign_ls_mr_w75"),
+        multiFuncSign(
+            0, 0.75, 1, false, true, "green_multifunc_sign_ls_mr_w75"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_LS_MR_W50 = registerBlock(
+        nsId("green_multifunc_sign_ls_mr_w50"),
+        multiFuncSign(
+            0, 0.5, 1, false, true, "green_multifunc_sign_ls_mr_w50"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_LS_BR = registerBlock(
+        nsId("green_multifunc_sign_ls_br"),
+        multiFuncSign(
+            0, 1, 1, false, true, "green_multifunc_sign_ls_br"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_LS_BR_W75 = registerBlock(
+        nsId("green_multifunc_sign_ls_br_w75"),
+        multiFuncSign(
+            0, 0.75, 1, false, true, "green_multifunc_sign_ls_br_w75"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_LS_BR_W50 = registerBlock(
+        nsId("green_multifunc_sign_ls_br_w50"),
+        multiFuncSign(
+            0, 0.5, 1, false, true, "green_multifunc_sign_ls_br_w50"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
+    public static final MultiFuncSignBeBlock
+    GREEN_MULTIFUNC_SIGN_RS_TR = registerBlock(
+        nsId("green_multifunc_sign_rs_tr"),
+        multiFuncSignBe(
+            0, 1, 1, false, true,
+            GREEN_MULTIFUNC_SIGN_LS_TL, "green_multifunc_sign_rs_tr"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
+    public static final MultiFuncSignBeBlock
+    GREEN_MULTIFUNC_SIGN_RS_TR_H50 = registerBlock(
+        nsId("green_multifunc_sign_rs_tr_h50"),
+        multiFuncSignBe(
+            0, 1, 0.5, false, true,
+            GREEN_MULTIFUNC_SIGN_LS_TL_H50, "green_multifunc_sign_rs_tr_h50"
+        ), Block.Settings.create().strength(21f, 84f).solid()
+    );
+    public static final MultiFuncSignBeBlock
+    GREEN_MULTIFUNC_SIGN_RS_MR = registerBlock(
+        nsId("green_multifunc_sign_rs_mr"),
+        multiFuncSignBe(
+            0, 1, 1, false, true,
+            GREEN_MULTIFUNC_SIGN_LS_ML, "green_multifunc_sign_rs_mr"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
+    public static final MultiFuncSignBeBlock
+    GREEN_MULTIFUNC_SIGN_RS_BR = registerBlock(
+        nsId("green_multifunc_sign_rs_br"),
+        multiFuncSignBe(
+            0, 1, 1, false, true,
+            GREEN_MULTIFUNC_SIGN_LS_BL, "green_multifunc_sign_rs_br"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_RS_TL = registerBlock(
+        nsId("green_multifunc_sign_rs_tl"),
+        multiFuncSign(
+            0, 1, 1, true, false,
+            GREEN_MULTIFUNC_SIGN_LS_TR, "green_multifunc_sign_rs_tl"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_RS_TL_W75 = registerBlock(
+        nsId("green_multifunc_sign_rs_tl_w75"),
+        multiFuncSign(
+            0.25, 1, 1, true, false,
+            GREEN_MULTIFUNC_SIGN_LS_TR_W75, "green_multifunc_sign_rs_tl_w75"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_RS_TL_W50 = registerBlock(
+        nsId("green_multifunc_sign_rs_tl_w50"),
+        multiFuncSign(
+            0.5, 1, 1, true, false,
+            GREEN_MULTIFUNC_SIGN_LS_TR_W50, "green_multifunc_sign_rs_tl_w50"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_RS_TL_H50 = registerBlock(
+        nsId("green_multifunc_sign_rs_tl_h50"),
+        multiFuncSign(
+            0, 1, 0.5, true, false,
+            GREEN_MULTIFUNC_SIGN_LS_TR_H50, "green_multifunc_sign_rs_tl_h50"
+        ), Block.Settings.create().strength(21f, 84f).solid()
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_RS_TL_W75_H50 = registerBlock(
+        nsId("green_multifunc_sign_rs_tl_w75_h50"),
+        multiFuncSign(
+            0.25, 1, 0.5, true, false,
+            GREEN_MULTIFUNC_SIGN_LS_TR_W75_H50,
+            "green_multifunc_sign_rs_tl_w75_h50"
+        ), Block.Settings.create().strength(21f, 84f).solid()
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_RS_TL_W50_H50 = registerBlock(
+        nsId("green_multifunc_sign_rs_tl_w50_h50"),
+        multiFuncSign(
+            0.5, 1, 0.5, true, false,
+            GREEN_MULTIFUNC_SIGN_LS_TR_W50_H50,
+            "green_multifunc_sign_rs_tl_w50_h50"
+        ), Block.Settings.create().strength(21f, 84f).solid()
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_RS_ML = registerBlock(
+        nsId("green_multifunc_sign_rs_ml"),
+        multiFuncSign(
+            0, 1, 1, true, false,
+            GREEN_MULTIFUNC_SIGN_LS_MR, "green_multifunc_sign_rs_ml"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_RS_ML_W75 = registerBlock(
+        nsId("green_multifunc_sign_rs_ml_w75"),
+        multiFuncSign(
+            0.25, 1, 1, true, false,
+            GREEN_MULTIFUNC_SIGN_LS_MR_W75, "green_multifunc_sign_rs_ml_w75"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_RS_ML_W50 = registerBlock(
+        nsId("green_multifunc_sign_rs_ml_w50"),
+        multiFuncSign(
+            0.5, 1, 1, true, false,
+            GREEN_MULTIFUNC_SIGN_LS_MR_W50, "green_multifunc_sign_rs_ml_w50"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_RS_BL = registerBlock(
+        nsId("green_multifunc_sign_rs_bl"),
+        multiFuncSign(
+            0, 1, 1, true, false,
+            GREEN_MULTIFUNC_SIGN_LS_BR, "green_multifunc_sign_rs_bl"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_RS_BL_W75 = registerBlock(
+        nsId("green_multifunc_sign_rs_bl_w75"),
+        multiFuncSign(
+            0.25, 1, 1, true, false,
+            GREEN_MULTIFUNC_SIGN_LS_BR_W75, "green_multifunc_sign_rs_bl_w75"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
+    public static final MultiFuncSignBlock
+    GREEN_MULTIFUNC_SIGN_RS_BL_W50 = registerBlock(
+        nsId("green_multifunc_sign_rs_bl_w50"),
+        multiFuncSign(
+            0.5, 1, 1, true, false,
+            GREEN_MULTIFUNC_SIGN_LS_BR_W50, "green_multifunc_sign_rs_bl_w50"
+        ), Block.Settings.create().strength(21f, 84f)
+    );
     public static final DiagonalFloorLineCrossBlock
     WHITE_R1_12_C1_12_FLOOR_LINE = registerBlock(
         nsId("white_r1_12_c1_12_floor_line"),
@@ -3906,6 +4341,18 @@ public class AllBlocks {
 
     public static void init() {}
 
+    private static void pairSelf(WideBoardBlock a) {
+        a.addToArr(a);
+        a.freezeArr();
+    }
+
+    private static void pairMirror(WideBoardBlock a, WideBoardBlock b) {
+        a.addToArr(a);
+        a.addToArr(b);
+        a.freezeArr();
+        b.freezeArr();
+    }
+
     static {
         FLOOR_LINE_EIGHTHS.setItm1(AllBlockItems.WHITE_FLOOR_LINE_EIGHTH);
         FLOOR_LINE_EIGHTHS.setItm2(AllBlockItems.YELLOW_FLOOR_LINE_EIGHTH);
@@ -4000,5 +4447,47 @@ public class AllBlocks {
         KEEP_SPACE_VARIANT2_LOWERLEFT.freezeArr();
         KEEP_SPACE_VARIANT2_LOWER.freezeArr();
         KEEP_SPACE_VARIANT2_LOWERRIGHT.freezeArr();
+        pairSelf(GREEN_MULTIFUNC_SIGN_TM);
+        pairSelf(GREEN_MULTIFUNC_SIGN_TM_H50);
+        pairSelf(GREEN_MULTIFUNC_SIGN_MM);
+        pairSelf(GREEN_MULTIFUNC_SIGN_BM);
+        pairMirror(GREEN_MULTIFUNC_SIGN_LS_TL, GREEN_MULTIFUNC_SIGN_RS_TR);
+        pairMirror(
+            GREEN_MULTIFUNC_SIGN_LS_TL_H50, GREEN_MULTIFUNC_SIGN_RS_TR_H50
+        );
+        pairMirror(GREEN_MULTIFUNC_SIGN_LS_ML, GREEN_MULTIFUNC_SIGN_RS_MR);
+        pairMirror(GREEN_MULTIFUNC_SIGN_LS_BL, GREEN_MULTIFUNC_SIGN_RS_BR);
+        pairMirror(GREEN_MULTIFUNC_SIGN_LS_TR, GREEN_MULTIFUNC_SIGN_RS_TL);
+        pairMirror(
+            GREEN_MULTIFUNC_SIGN_LS_TR_W75, GREEN_MULTIFUNC_SIGN_RS_TL_W75
+        );
+        pairMirror(
+            GREEN_MULTIFUNC_SIGN_LS_TR_W50, GREEN_MULTIFUNC_SIGN_RS_TL_W50
+        );
+        pairMirror(
+            GREEN_MULTIFUNC_SIGN_LS_TR_H50, GREEN_MULTIFUNC_SIGN_RS_TL_H50
+        );
+        pairMirror(
+            GREEN_MULTIFUNC_SIGN_LS_TR_W75_H50,
+            GREEN_MULTIFUNC_SIGN_RS_TL_W75_H50
+        );
+        pairMirror(
+            GREEN_MULTIFUNC_SIGN_LS_TR_W50_H50,
+            GREEN_MULTIFUNC_SIGN_RS_TL_W50_H50
+        );
+        pairMirror(GREEN_MULTIFUNC_SIGN_LS_MR, GREEN_MULTIFUNC_SIGN_RS_ML);
+        pairMirror(
+            GREEN_MULTIFUNC_SIGN_LS_MR_W75, GREEN_MULTIFUNC_SIGN_RS_ML_W75
+        );
+        pairMirror(
+            GREEN_MULTIFUNC_SIGN_LS_MR_W50, GREEN_MULTIFUNC_SIGN_RS_ML_W50
+        );
+        pairMirror(GREEN_MULTIFUNC_SIGN_LS_BR, GREEN_MULTIFUNC_SIGN_RS_BL);
+        pairMirror(
+            GREEN_MULTIFUNC_SIGN_LS_BR_W75, GREEN_MULTIFUNC_SIGN_RS_BL_W75
+        );
+        pairMirror(
+            GREEN_MULTIFUNC_SIGN_LS_BR_W50, GREEN_MULTIFUNC_SIGN_RS_BL_W50
+        );
     }
 }

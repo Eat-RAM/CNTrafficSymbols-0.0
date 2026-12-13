@@ -1,0 +1,7 @@
+{
+  "parent": "cntrafficsymbols_0d0:block/prism_delineator_northwest",
+  "textures": {
+    "particle": "#this",
+    "this": "cntrafficsymbols_0d0:block/prism_delineator_9hm"
+  }
+}

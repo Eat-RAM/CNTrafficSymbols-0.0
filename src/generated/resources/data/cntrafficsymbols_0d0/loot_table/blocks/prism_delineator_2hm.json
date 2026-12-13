@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {"type": "minecraft:survives_explosion"},
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "modifier": [
+            {
+              "type": "minecraft:explosion_decay"
+            },
+            {
+              "type": "minecraft:copy_components",
+              "include": [
+                "minecraft:custom_name"
+              ],
+              "source": "block_entity"
+            }
+          ],
+          "name": "cntrafficsymbols_0d0:prism_delineator_2hm"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "cntrafficsymbols_0d0:prism_delineator_2hm"
+}

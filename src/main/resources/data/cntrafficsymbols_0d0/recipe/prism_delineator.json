@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "W": "minecraft:white_concrete",
+    "B": "minecraft:black_concrete"
+  },
+  "pattern": [
+    "W",
+    "B",
+    "W"
+  ],
+  "result": {
+    "id": "cntrafficsymbols_0d0:prism_delineator",
+    "count": 20
+  },
+  "show_notification": true
+}

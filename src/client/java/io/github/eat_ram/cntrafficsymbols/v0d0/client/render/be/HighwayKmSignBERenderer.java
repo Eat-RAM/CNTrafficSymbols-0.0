@@ -1,5 +1,6 @@
 package io.github.eat_ram.cntrafficsymbols.v0d0.client.render.be;
 
+import io.github.eat_ram.cntrafficsymbols.v0d0.client.render.ShadeColorHelper;
 import net.minecraft.block.BlockState;
 import net.minecraft.client.font.TextRenderer;
 import net.minecraft.client.render.block.entity.BlockEntityRendererFactory;
@@ -85,7 +86,7 @@ implements CustomBERenderer<HighwayKmSignBlockEntity> {
     ) {
         matrices.push();
         setTextAngles(matrices, front, TEXT_OFFSET);
-        int i = -1;
+        int i = ShadeColorHelper.shadeColor(matrices, -1);
         int j = 16;
         OrderedText odt = tx.asOrderedText();
         queue.submitText(
@@ -111,7 +112,7 @@ implements CustomBERenderer<HighwayKmSignBlockEntity> {
     ) {
         matrices.push();
         setIntAngles(matrices, front, INT_OFFSET);
-        int i = -1;
+        int i = ShadeColorHelper.shadeColor(matrices, -1);
         int j = 16;
         String s = v + (pointFive ? ".\u2085" : "");
         OrderedText odt = Text.literal(s).asOrderedText();

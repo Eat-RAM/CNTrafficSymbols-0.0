@@ -1,6 +1,6 @@
 {
   "type": "minecraft:stonecutting",
-  "ingredient": "#cntrafficsymbols_0d0:green_wideboard",
+  "ingredient": "#cntrafficsymbols_0d0:green_wideboard_1000x1000",
   "result": {
     "id": "cntrafficsymbols_0d0:distance_detection_0m_right"
   }

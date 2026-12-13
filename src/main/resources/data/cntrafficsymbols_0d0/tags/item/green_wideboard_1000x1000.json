@@ -1,0 +1,26 @@
+{
+  "values": [
+    "#cntrafficsymbols_0d0:distance_detection",
+    "#cntrafficsymbols_0d0:highway_exit_distance_info",
+    "cntrafficsymbols_0d0:highway_exit_number_short_middle",
+    "cntrafficsymbols_0d0:highway_exit_number_short_right",
+    "cntrafficsymbols_0d0:highway_exit_number_long_left",
+    "cntrafficsymbols_0d0:highway_exit_number_long_middle",
+    "cntrafficsymbols_0d0:highway_exit_number_long_right",
+    "cntrafficsymbols_0d0:green_multifunc_sign_tm",
+    "cntrafficsymbols_0d0:green_multifunc_sign_mm",
+    "cntrafficsymbols_0d0:green_multifunc_sign_bm",
+    "cntrafficsymbols_0d0:green_multifunc_sign_ls_tl",
+    "cntrafficsymbols_0d0:green_multifunc_sign_ls_ml",
+    "cntrafficsymbols_0d0:green_multifunc_sign_ls_bl",
+    "cntrafficsymbols_0d0:green_multifunc_sign_ls_tr",
+    "cntrafficsymbols_0d0:green_multifunc_sign_ls_mr",
+    "cntrafficsymbols_0d0:green_multifunc_sign_ls_br",
+    "cntrafficsymbols_0d0:green_multifunc_sign_rs_tr",
+    "cntrafficsymbols_0d0:green_multifunc_sign_rs_mr",
+    "cntrafficsymbols_0d0:green_multifunc_sign_rs_br",
+    "cntrafficsymbols_0d0:green_multifunc_sign_rs_tl",
+    "cntrafficsymbols_0d0:green_multifunc_sign_rs_ml",
+    "cntrafficsymbols_0d0:green_multifunc_sign_rs_bl"
+  ]
+}

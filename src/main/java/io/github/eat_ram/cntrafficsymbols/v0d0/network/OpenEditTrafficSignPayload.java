@@ -17,6 +17,8 @@ public record OpenEditTrafficSignPayload(
     public static final byte TYPE_HIGHWAY_HM = 1;
     public static final byte TYPE_HIGHWAY_EXIT_INFO = 2;
     public static final byte TYPE_ROD_WITH_LAMP = 3;
+    public static final byte TYPE_HIGHWAY_EXIT_NUMBER = 4;
+    public static final byte TYPE_MULTIFUNC_SIGN = 5;
 
     @Contract(pure = true)
     public OpenEditTrafficSignPayload(BlockPos pos, byte type) {

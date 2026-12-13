@@ -12,7 +12,7 @@ FACING_STATES: Tuple[str, ...] = ("north_south", "east_west")
 
 def blocks(tags_dir: str) -> Iterable[str]:
     for item in resolve_tag_items(tags_dir, "wideboard"):
-        name = item.split(":", maxsplit=1)[-1]
+        name: str = item.split(":", maxsplit=1)[-1]
         if not name.startswith("highway_exit_distance_info_"):
             yield name
 

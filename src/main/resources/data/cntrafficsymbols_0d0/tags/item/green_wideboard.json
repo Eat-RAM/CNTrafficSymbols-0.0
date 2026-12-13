@@ -1,6 +1,8 @@
 {
   "values": [
-    "#cntrafficsymbols_0d0:distance_detection",
-    "#cntrafficsymbols_0d0:highway_exit_distance_info"
+    "#cntrafficsymbols_0d0:green_wideboard_1000",
+    "#cntrafficsymbols_0d0:green_wideboard_750",
+    "#cntrafficsymbols_0d0:green_wideboard_500",
+    "#cntrafficsymbols_0d0:green_wideboard_375"
   ]
 }

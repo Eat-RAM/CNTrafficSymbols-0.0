@@ -19,8 +19,11 @@ import io.github.eat_ram.cntrafficsymbols.v0d0.block.be
        .HighwayExitDistanceInfoKmBlockEntity;
 import io.github.eat_ram.cntrafficsymbols.v0d0.block.be
        .HighwayExitDistanceInfoNameBlockEntity;
+import io.github.eat_ram.cntrafficsymbols.v0d0.block.be.HighwayExitNumberBlockEntity;
 import io.github.eat_ram.cntrafficsymbols.v0d0.block.be
        .HighwayHmSignBlockEntity;
+import io.github.eat_ram.cntrafficsymbols.v0d0.block.be
+       .MultiFuncSignBlockEntity;
 import io.github.eat_ram.cntrafficsymbols.v0d0.block.be
        .HighwayKmSignBlockEntity;
 import io.github.eat_ram.cntrafficsymbols.v0d0.block.be.RodWithLampBlockEntity;
@@ -308,6 +311,12 @@ WORLD_CONFIG.rodWallUpConnectionMode.name()
         Registry.register(Registries.BLOCK_ENTITY_TYPE, RegisterHelper.nsId(
             "countdown_timer"
         ), CountdownTimerBlockEntity.TYPE);
+        Registry.register(Registries.BLOCK_ENTITY_TYPE, RegisterHelper.nsId(
+            "highway_exit_number"
+        ), HighwayExitNumberBlockEntity.TYPE);
+        Registry.register(Registries.BLOCK_ENTITY_TYPE, RegisterHelper.nsId(
+            "multifunc_sign"
+        ), MultiFuncSignBlockEntity.TYPE);
         io.github.eat_ram.cntrafficsymbols.v0d0.network.ModNetworking.init();
         push();
     }

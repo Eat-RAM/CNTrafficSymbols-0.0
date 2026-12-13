@@ -1,5 +1,6 @@
 package io.github.eat_ram.cntrafficsymbols.v0d0.client.render.be;
 
+import io.github.eat_ram.cntrafficsymbols.v0d0.client.render.ShadeColorHelper;
 import net.minecraft.block.BlockState;
 import net.minecraft.client.font.TextRenderer;
 import net.minecraft.client.render.block.entity.BlockEntityRendererFactory;
@@ -294,7 +295,7 @@ implements CustomBERenderer<HighwayExitDistanceInfoNameBlockEntity> {
     ) {
         matrices.push();
         setTextAngles(st, matrices, front, TEXT_OFFSET);
-        int i = -1;
+        int i = ShadeColorHelper.shadeColor(matrices, -1);
         int j = 16;
         net.minecraft.text.OrderedText odt = tx.asOrderedText();
         float o = Float.NaN;

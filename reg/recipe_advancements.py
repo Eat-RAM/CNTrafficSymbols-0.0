@@ -36,7 +36,12 @@ TAGS: Dict[Tuple[str, str], Iterable[str]] = {
     ("all_3_traffic_lights", "{0}_swap"): (
         "horizontal3_traffic_light", "horizontal3_sqmid_traffic_light",
         "vertical3_traffic_light", "vertical3_sqmid_traffic_light"
-    )
+    ),
+    ("prism_delineator_hm", "{0}"): ("prism_delineator",),
+    ("prism_delineator_hm", "{0}_swap"): ("prism_delineator",),
+    ("prism_delineator_luminous_hm", "{0}"): ("prism_delineator_luminous",),
+    ("prism_delineator_luminous_hm", "{0}_swap"):
+    ("prism_delineator_luminous",)
 }
 
 RECIPES_TO_ITEMS: Dict[str, Iterable[str]] = {
@@ -54,7 +59,6 @@ RECIPES_TO_ITEMS: Dict[str, Iterable[str]] = {
     ("minecraft:orange_concrete", "minecraft:white_concrete"),
     "barricade_50cm_edge_75cm_height":
     ("minecraft:orange_concrete", "minecraft:white_concrete"),
-    "full_square_backboard": ("iron_plate",),
     "white_12_12_floor_line": ("white_floor_line_eighth",),
     "yellow_12_12_floor_line": ("yellow_floor_line_eighth",),
     "white_12_yellow_12_floor_line":
@@ -88,7 +92,12 @@ RECIPES_TO_ITEMS: Dict[str, Iterable[str]] = {
     "yellow_wide_grid_line_corner1":
     ("yellow_floor_line_eighth", "yellow_wide_grid_line_edge"),
     "yellow_wide_grid_line_corner2":
-    ("yellow_thin_45_floor_line", "yellow_wide_grid_line_edge")
+    ("yellow_thin_45_floor_line", "yellow_wide_grid_line_edge"),
+    "full_square_backboard": ("iron_plate",),
+    "prism_delineator":
+    ("minecraft:white_concrete", "minecraft:black_concrete"),
+    "prism_delineator_luminous":
+    ("prism_delineator", "minecraft:redstone_lamp")
 }
 
 
@@ -132,6 +141,9 @@ RECIPES_TO_ITEMS \
 RECIPES_TO_ITEMS.update({
     f"highway_{i}hm_swap": ("minecraft:lime_concrete",) for i in range(1, 10)
 })
+RECIPES_TO_ITEMS.update({f"prism_delineator_luminous_{i}hm_compose": (
+    f"prism_delineator_{i}hm", "minecraft:redstone_lamp"
+) for i in range(1, 10)})
 
 
 def make_advancement(recipe_id: str, item_ids: Iterable[str]) -> Any:

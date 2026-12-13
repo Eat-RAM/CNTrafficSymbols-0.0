@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": "cntrafficsymbols_0d0:prism_delineator_3hm",
+    "L": "minecraft:redstone_lamp"
+  },
+  "pattern": [
+    "DDD",
+    "DLD",
+    "DDD"
+  ],
+  "result": {
+    "id": "cntrafficsymbols_0d0:prism_delineator_luminous_3hm",
+    "count": 8
+  },
+  "show_notification": true
+}

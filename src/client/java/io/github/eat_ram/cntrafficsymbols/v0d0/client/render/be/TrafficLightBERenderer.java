@@ -22,7 +22,6 @@ import net.minecraft.client.font.TextRenderer;
 import net.minecraft.client.render.RenderLayers;
 import net.minecraft.client.render.block.entity.BlockEntityRendererFactory;
 import net.minecraft.client.render.command.OrderedRenderCommandQueue;
-import net.minecraft.client.render.state.CameraRenderState;
 import net.minecraft.client.util.math.MatrixStack;
 import net.minecraft.text.OrderedText;
 import net.minecraft.text.Text;
@@ -91,7 +90,7 @@ implements CustomBERenderer<TrafficLightBlockEntity> {
     public void render(
         CustomBERenderState<TrafficLightBlockEntity> state,
         MatrixStack matrices, OrderedRenderCommandQueue queue,
-        CameraRenderState cameraState
+        net.minecraft.client.render.state.CameraRenderState cameraState
     ) {
         TrafficLightBlockEntity be = state.blockEntity;
         World world = be.getWorld();

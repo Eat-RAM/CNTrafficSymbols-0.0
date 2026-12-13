@@ -15,6 +15,11 @@ from . import (
     cylindrical_rod_itemmodels,
     cylindrical_rod_models,
     cylindrical_rod_parent_models,
+    prism_delineator_blockstates,
+    prism_delineator_hm_recipes,
+    prism_delineator_itemmodels,
+    prism_delineator_models,
+    prism_delineator_textures,
     derived_langs,
     double90_loot_tables,
     double_loot_tables,
@@ -28,6 +33,9 @@ from . import (
     generated_item_models,
     half1_cylindrical_rod_recipes,
     highway_exit_distance_info_loot_tables,
+    highway_exit_number_models,
+    highway_exit_number_textures,
+    multifunc_sign_textures,
     highway_hm_loot_tables,
     highway_hm_models,
     highway_hm_recipes,
@@ -59,6 +67,7 @@ from . import (
     traffic_light_parent_models,
     traffic_light_textures,
     wideboard_models,
+    wideboard_parent_models,
     wideboard_recipes,
     yellow_grid_line_blockstates,
     yellow_grid_line_item_models,
@@ -148,14 +157,21 @@ def main(argv: Optional[List[str]] = None) -> None:
         out_res, "assets", "cntrafficsymbols_0d0", "textures", "entity",
         "traffic_light"
     )
+    out_b_tex: str = path.join(
+        out_res, "assets", "cntrafficsymbols_0d0", "textures", "block"
+    )
 
     dry_arg: List[str] = ["--dry-run"] if args.dry_run else []
 
     tasks: Tuple[Tuple[Callable[[Optional[List[str]]], None], List[str]], ...]\
     = (
-        # Textures (1)
+        # Textures (4)
         (traffic_light_textures.main, ["--dir", out_tl_tex] + dry_arg),
-        # Recipes (7)
+        (prism_delineator_textures.main,
+         [out_b_tex, "--texture", src_tex_b] + dry_arg),
+        (highway_exit_number_textures.main, [out_b_tex] + dry_arg),
+        (multifunc_sign_textures.main, [out_b_tex] + dry_arg),
+        # Recipes (8)
         (full1_cylindrical_rod_recipes.main, [out_recipes] + dry_arg),
         (half1_cylindrical_rod_recipes.main, [out_recipes] + dry_arg),
         (highway_hm_recipes.main, [out_recipes] + dry_arg),
@@ -165,9 +181,10 @@ def main(argv: Optional[List[str]] = None) -> None:
         (tp_recipes.main, [out_recipes] + dry_arg),
         (wideboard_recipes.main,
          [out_recipes, "--tags-dir", src_tag_i] + dry_arg),
+        (prism_delineator_hm_recipes.main, [out_recipes] + dry_arg),
         # Advancements (1)
         (recipe_advancements.main, [out_adv, "--tags-dir", src_tag_i]+dry_arg),
-        # Blockstates (12)
+        # Blockstates (13)
         (countdown_timer_blockstates.main, [out_bst] + dry_arg),
         (doublefacefacing90_blockstates.main,
          [out_bst, "--tags-dir", src_tag_b] + dry_arg),
@@ -183,6 +200,7 @@ def main(argv: Optional[List[str]] = None) -> None:
         (traffic_light_blockstates.main,
          [out_bst, "--tags-dir", src_tag_b] + dry_arg),
         (yellow_grid_line_blockstates.main, [out_bst] + dry_arg),
+        (prism_delineator_blockstates.main, [out_bst] + dry_arg),
         # Loot tables (5)
         (double_loot_tables.main, [out_loot, "--tags-dir", src_tag_b]+dry_arg),
         (double90_loot_tables.main,
@@ -191,10 +209,11 @@ def main(argv: Optional[List[str]] = None) -> None:
         (highway_hm_loot_tables.main, [out_loot] + dry_arg),
         (state_independent_loot_tables.main,
          [out_loot, "--tags-dir", src_tag_b] + dry_arg),
-        # Items (3)
+        # Items (4)
         (cylindrical_rod_itemmodels.main, [out_items] + dry_arg),
         (model_itemmodels.main, [out_items, "--tags-dir", src_tag_i]+dry_arg),
         (tp_itemmodels.main, [out_items] + dry_arg),
+        (prism_delineator_itemmodels.main, [out_items] + dry_arg),
         # Item models (5)
         (countdown_timer_item_models.main, [out_i_models] + dry_arg),
         (generated_item_models.main,
@@ -204,7 +223,7 @@ def main(argv: Optional[List[str]] = None) -> None:
         (traffic_light_item_models.main,
          [out_i_models, "--tags-dir", src_tag_i] + dry_arg),
         (yellow_grid_line_item_models.main, [out_i_models] + dry_arg),
-        # Block models (19)
+        # Block models (22)
         (circle_models.main, [out_b_models, "--tags-dir", src_tag_b]+dry_arg),
         (circle_parent_models.main,
          [out_b_models, "--texture", src_tex_b] + dry_arg),
@@ -225,9 +244,12 @@ def main(argv: Optional[List[str]] = None) -> None:
         (tp_models.main, [out_b_models] + dry_arg),
         (tp_parent_models.main, [out_b_models] + dry_arg),
         (traffic_light_parent_models.main, [out_b_models] + dry_arg),
+        (wideboard_parent_models.main, [out_b_models] + dry_arg),
         (wideboard_models.main,
          [out_b_models, "--tags-dir", src_tag_b] + dry_arg),
         (yellow_grid_line_models.main, [out_b_models] + dry_arg),
+        (prism_delineator_models.main, [out_b_models] + dry_arg),
+        (highway_exit_number_models.main, [out_b_models] + dry_arg),
         # Tags (2)
         (dyed_ctags.main, [out_ctag_b] + dry_arg),
         (dyed_ctags.main, [out_ctag_i] + dry_arg),

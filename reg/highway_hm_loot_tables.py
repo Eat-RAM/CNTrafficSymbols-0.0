@@ -60,6 +60,35 @@ def main(argv: Optional[List[str]] = None) -> None:
         to_write = make_loot_table(block)
         write_json_idempotent(args.dir, f"{block}.json", to_write,
                               args.dry_run, compact=True)
+        for prefix in ("prism_delineator", "prism_delineator_luminous"):
+            block = f"{prefix}_{i}hm"
+            to_write = {
+                "type": "minecraft:block",
+                "pools": [
+                    {
+                        "condition":
+                        CompactDict({"type": "minecraft:survives_explosion"}),
+                        "entries": [
+                            {
+                                "type": "minecraft:item",
+                                "modifier": [
+                                    {"type": "minecraft:explosion_decay"},
+                                    {
+                                        "type": "minecraft:copy_components",
+                                        "include": ["minecraft:custom_name"],
+                                        "source": "block_entity"
+                                    }
+                                ],
+                                "name": f"cntrafficsymbols_0d0:{block}"
+                            }
+                        ],
+                        "rolls": 1
+                    }
+                ],
+                "random_sequence": f"cntrafficsymbols_0d0:{block}"
+            }
+            write_json_idempotent(args.dir, f"{block}.json", to_write,
+                                  args.dry_run, compact=True)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "#cntrafficsymbols_0d0:green_wideboard_1000s500",
+  "result": {
+    "id": "cntrafficsymbols_0d0:green_multifunc_sign_rs_tl_w50"
+  }
+}

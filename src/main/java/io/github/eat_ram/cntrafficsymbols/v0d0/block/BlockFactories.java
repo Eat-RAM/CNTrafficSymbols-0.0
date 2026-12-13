@@ -23,6 +23,7 @@ import net.minecraft.util.shape.VoxelShape;
 import net.minecraft.world.BlockView;
 import org.jetbrains.annotations.Contract;
 import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
 
 import static net.minecraft.state.property.Properties.WATERLOGGED;
 import static net.minecraft.util.shape.VoxelShapes.cuboid;
@@ -49,8 +50,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -83,8 +83,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -116,8 +115,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -149,8 +147,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -183,8 +180,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -217,8 +213,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -254,8 +249,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -293,8 +287,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -332,8 +325,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -371,8 +363,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -406,8 +397,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -439,8 +429,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -472,8 +461,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -533,8 +521,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -567,8 +554,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -607,8 +593,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -644,8 +629,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -683,8 +667,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -724,8 +707,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -829,8 +811,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -863,8 +844,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -903,8 +883,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -946,8 +925,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -982,8 +960,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -1022,8 +999,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -1056,8 +1032,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -1090,8 +1065,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -1130,8 +1104,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -1151,6 +1124,212 @@ public abstract class BlockFactories {
     }
 
     public static @NotNull Function<
+        Block.Settings, @NotNull PrismDelineatorBlock
+    > delineatorPost(@NotNull String name) {
+        if (FluidloggingConfig.resolve(name) == FluidloggableType.VANILLA) {
+            class WaterloggedPrismDelineatorBlock extends PrismDelineatorBlock
+            implements VanillaWaterloggable {
+                WaterloggedPrismDelineatorBlock(Settings settings) {
+                    super(settings);
+                    this.setDefaultState(
+                        this.getDefaultState().with(WATERLOGGED, false)
+                    );
+                }
+
+                @Override
+                protected void appendProperties(
+                    StateManager.Builder<Block, BlockState> builder
+                ) {
+                    super.appendProperties(builder);
+                    builder.add(WATERLOGGED);
+                }
+
+                @Override
+                public FluidState getFluidState(BlockState state) {
+                    return state.get(WATERLOGGED) ?
+                           Fluids.WATER.getStill(false) :
+                           super.getFluidState(state);
+                }
+            }
+            return wrap(name, WaterloggedPrismDelineatorBlock::new);
+        }
+        return wrap(name, PrismDelineatorBlock::new);
+    }
+
+    public static @NotNull Function<
+        Block.Settings, @NotNull PrismDelineatorWithHmBlock
+    > delineatorPostWithHm(@NotNull String name) {
+        if (FluidloggingConfig.resolve(name) == FluidloggableType.VANILLA) {
+            class WaterloggedPrismDelineatorWithHmBlock
+            extends PrismDelineatorWithHmBlock implements VanillaWaterloggable {
+                WaterloggedPrismDelineatorWithHmBlock(Settings settings) {
+                    super(settings);
+                    this.setDefaultState(
+                        this.getDefaultState().with(WATERLOGGED, false)
+                    );
+                }
+
+                @Override
+                protected void appendProperties(
+                    StateManager.Builder<Block, BlockState> builder
+                ) {
+                    super.appendProperties(builder);
+                    builder.add(WATERLOGGED);
+                }
+
+                @Override
+                public FluidState getFluidState(BlockState state) {
+                    return state.get(WATERLOGGED) ?
+                           Fluids.WATER.getStill(false) :
+                           super.getFluidState(state);
+                }
+            }
+            return wrap(name, WaterloggedPrismDelineatorWithHmBlock::new);
+        }
+        return wrap(name, PrismDelineatorWithHmBlock::new);
+    }
+
+    public static @NotNull Function<
+        Block.Settings, @NotNull HighwayExitNumberShortLeftBlock
+    > highwayExitNumberShortLeft(@NotNull String name) {
+        if (FluidloggingConfig.resolve(name) == FluidloggableType.VANILLA) {
+            class WaterloggedHighwayExitNumberShortLeftBlock
+            extends HighwayExitNumberShortLeftBlock
+            implements VanillaWaterloggable {
+                WaterloggedHighwayExitNumberShortLeftBlock(Settings settings) {
+                    super(settings);
+                    this.setDefaultState(
+                        this.getDefaultState().with(WATERLOGGED, false)
+                    );
+                }
+
+                @Override
+                protected void appendProperties(
+                    StateManager.Builder<Block, BlockState> builder
+                ) {
+                    super.appendProperties(builder);
+                    builder.add(WATERLOGGED);
+                }
+
+                @Override
+                public FluidState getFluidState(BlockState state) {
+                    return state.get(WATERLOGGED) ?
+                           Fluids.WATER.getStill(false) :
+                           super.getFluidState(state);
+                }
+            }
+            return wrap(name, WaterloggedHighwayExitNumberShortLeftBlock::new);
+        }
+        return wrap(name, HighwayExitNumberShortLeftBlock::new);
+    }
+
+    public static @NotNull Function<
+        Block.Settings, @NotNull HighwayExitNumberSideBlock
+    > highwayExitNumberSide(@NotNull String name) {
+        if (FluidloggingConfig.resolve(name) == FluidloggableType.VANILLA) {
+            class WaterloggedHighwayExitNumberSideBlock
+            extends HighwayExitNumberSideBlock
+            implements VanillaWaterloggable {
+                WaterloggedHighwayExitNumberSideBlock(Settings settings) {
+                    super(settings);
+                    this.setDefaultState(
+                        this.getDefaultState().with(WATERLOGGED, false)
+                    );
+                }
+
+                @Override
+                protected void appendProperties(
+                    StateManager.Builder<Block, BlockState> builder
+                ) {
+                    super.appendProperties(builder);
+                    builder.add(WATERLOGGED);
+                }
+
+                @Override
+                public FluidState getFluidState(BlockState state) {
+                    return state.get(WATERLOGGED) ?
+                           Fluids.WATER.getStill(false) :
+                           super.getFluidState(state);
+                }
+            }
+            return wrap(name, WaterloggedHighwayExitNumberSideBlock::new);
+        }
+        return wrap(name, HighwayExitNumberSideBlock::new);
+    }
+
+    public static @NotNull Function<
+        Block.Settings, @NotNull HighwayExitNumberSideBlock
+    > highwayExitNumberSide(WideBoardBlock cb, @NotNull String name) {
+        if (FluidloggingConfig.resolve(name) == FluidloggableType.VANILLA) {
+            class WaterloggedHighwayExitNumberSideBlock
+            extends HighwayExitNumberSideBlock
+            implements VanillaWaterloggable {
+                WaterloggedHighwayExitNumberSideBlock(Settings settings) {
+                    super(cb, settings);
+                    this.setDefaultState(
+                        this.getDefaultState().with(WATERLOGGED, false)
+                    );
+                }
+
+                @Override
+                protected void appendProperties(
+                    StateManager.Builder<Block, BlockState> builder
+                ) {
+                    super.appendProperties(builder);
+                    builder.add(WATERLOGGED);
+                }
+
+                @Override
+                public FluidState getFluidState(BlockState state) {
+                    return state.get(WATERLOGGED) ?
+                           Fluids.WATER.getStill(false) :
+                           super.getFluidState(state);
+                }
+            }
+            return wrap(name, WaterloggedHighwayExitNumberSideBlock::new);
+        }
+        return wrap(
+            name, settings -> new HighwayExitNumberSideBlock(cb, settings)
+        );
+    }
+
+    public static @NotNull Function<
+        Block.Settings, @NotNull HighwayExitNumberMiddleBlock
+    > highwayExitNumberMiddle(WideBoardBlock cb, @NotNull String name) {
+        if (FluidloggingConfig.resolve(name) == FluidloggableType.VANILLA) {
+            class WaterloggedHighwayExitNumberMiddleBlock
+            extends HighwayExitNumberMiddleBlock
+            implements VanillaWaterloggable {
+                WaterloggedHighwayExitNumberMiddleBlock(Settings settings) {
+                    super(cb, settings);
+                    this.setDefaultState(
+                        this.getDefaultState().with(WATERLOGGED, false)
+                    );
+                }
+
+                @Override
+                protected void appendProperties(
+                    StateManager.Builder<Block, BlockState> builder
+                ) {
+                    super.appendProperties(builder);
+                    builder.add(WATERLOGGED);
+                }
+
+                @Override
+                public FluidState getFluidState(BlockState state) {
+                    return state.get(WATERLOGGED) ?
+                           Fluids.WATER.getStill(false) :
+                           super.getFluidState(state);
+                }
+            }
+            return wrap(name, WaterloggedHighwayExitNumberMiddleBlock::new);
+        }
+        return wrap(
+            name, settings -> new HighwayExitNumberMiddleBlock(cb, settings)
+        );
+    }
+
+    public static @NotNull Function<
         Block.Settings, @NotNull DiagonalFloorLineCrossBlock
     > diagonalFloorLineCross(
         @NotNull String name, int r, int wr, int c, int wc
@@ -1167,8 +1346,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -1204,8 +1382,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -1241,8 +1418,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -1276,8 +1452,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -1311,8 +1486,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -1348,8 +1522,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -1384,8 +1557,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -1419,8 +1591,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -1454,8 +1625,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -1488,8 +1658,7 @@ public abstract class BlockFactories {
                 }
 
                 @Override
-                protected void
-                appendProperties(
+                protected void appendProperties(
                     StateManager.Builder<Block, BlockState> builder
                 ) {
                     super.appendProperties(builder);
@@ -1506,5 +1675,135 @@ public abstract class BlockFactories {
             return wrap(name, WaterloggedCountdownTimerBlock::new);
         }
         return wrap(name, CountdownTimerBlock::new);
+    }
+
+    public static @NotNull Function<
+        Block.Settings, @NotNull MultiFuncSignBlock
+    > multiFuncSign(
+        double xMin, double xMax, double yMax,
+        boolean leftEdge, boolean rightEdge, @NotNull String name
+    ) {
+        return multiFuncSign(
+            xMin, xMax, yMax, leftEdge, rightEdge, null, name
+        );
+    }
+
+    public static @NotNull Function<
+        Block.Settings, @NotNull MultiFuncSignBlock
+    > multiFuncSign(
+        double xMin, double xMax, double yMax, boolean isLeftEdge,
+        boolean isRightEdge, @Nullable WideBoardBlock cb, @NotNull String name
+    ) {
+        if (FluidloggingConfig.resolve(name) == FluidloggableType.VANILLA) {
+            class WaterloggedMultiFuncSignBlock extends MultiFuncSignBlock
+            implements VanillaWaterloggable {
+                WaterloggedMultiFuncSignBlock(Settings settings) {
+                    super(xMin, xMax, yMax, isLeftEdge, isRightEdge, settings);
+                    this.setDefaultState(
+                        this.getDefaultState().with(WATERLOGGED, false)
+                    );
+                }
+
+                WaterloggedMultiFuncSignBlock(
+                    WideBoardBlock cbArg, Settings settings
+                ) {
+                    super(
+                        xMin, xMax, yMax, isLeftEdge, isRightEdge, cbArg,
+                        settings
+                    );
+                    this.setDefaultState(
+                        this.getDefaultState().with(WATERLOGGED, false)
+                    );
+                }
+
+                @Override
+                protected void appendProperties(
+                    StateManager.Builder<Block, BlockState> builder
+                ) {
+                    super.appendProperties(builder);
+                    builder.add(WATERLOGGED);
+                }
+
+                @Override
+                public FluidState getFluidState(BlockState state) {
+                    return state.get(WATERLOGGED) ?
+                           Fluids.WATER.getStill(false) :
+                           super.getFluidState(state);
+                }
+            }
+            return wrap(name, cb == null ? WaterloggedMultiFuncSignBlock::new :
+                              s -> new WaterloggedMultiFuncSignBlock(cb, s));
+        }
+        return wrap(name, cb == null ? s -> new MultiFuncSignBlock(
+            xMin, xMax, yMax, isLeftEdge, isRightEdge, s
+        ) : s -> new MultiFuncSignBlock(
+            xMin, xMax, yMax, isLeftEdge, isRightEdge, cb, s
+        ));
+    }
+
+    public static @NotNull Function<
+        Block.Settings, @NotNull MultiFuncSignBeBlock
+    > multiFuncSignBe(
+        double xMin, double xMax, double yMax,
+        boolean leftEdge, boolean rightEdge, @NotNull String name
+    ) {
+        return multiFuncSignBe(
+            xMin, xMax, yMax, leftEdge, rightEdge, null, name
+        );
+    }
+
+    public static @NotNull Function<
+        Block.Settings, @NotNull MultiFuncSignBeBlock
+    > multiFuncSignBe(
+        double xMin, double xMax, double yMax, boolean isLeftEdge,
+        boolean isRightEdge, @Nullable WideBoardBlock cb, @NotNull String name
+    ) {
+        if (FluidloggingConfig.resolve(name) == FluidloggableType.VANILLA) {
+            class WaterloggedMultiFuncSignBeBlock extends MultiFuncSignBeBlock
+            implements VanillaWaterloggable {
+                WaterloggedMultiFuncSignBeBlock(Settings settings) {
+                    super(xMin, xMax, yMax, isLeftEdge, isRightEdge, settings);
+                    this.setDefaultState(
+                        this.getDefaultState().with(WATERLOGGED, false)
+                    );
+                }
+
+                WaterloggedMultiFuncSignBeBlock(
+                    WideBoardBlock cbArg, Settings settings
+                ) {
+                    super(
+                        xMin, xMax, yMax, isLeftEdge, isRightEdge, cbArg,
+                        settings
+                    );
+                    this.setDefaultState(
+                        this.getDefaultState().with(WATERLOGGED, false)
+                    );
+                }
+
+                @Override
+                protected void appendProperties(
+                    StateManager.Builder<Block, BlockState> builder
+                ) {
+                    super.appendProperties(builder);
+                    builder.add(WATERLOGGED);
+                }
+
+                @Override
+                public FluidState getFluidState(BlockState state) {
+                    return state.get(WATERLOGGED) ?
+                           Fluids.WATER.getStill(false) :
+                           super.getFluidState(state);
+                }
+            }
+            return wrap(
+                name, cb == null ? WaterloggedMultiFuncSignBeBlock::new :
+                      s -> new WaterloggedMultiFuncSignBeBlock(cb, s)
+            );
+        }
+        return wrap(name, cb == null ? s -> new MultiFuncSignBeBlock(
+            xMin, xMax, yMax, isLeftEdge, isRightEdge, s
+        ) : s -> new MultiFuncSignBeBlock(
+            xMin, xMax, yMax, isLeftEdge, isRightEdge, cb, s
+        ));
     }
 }

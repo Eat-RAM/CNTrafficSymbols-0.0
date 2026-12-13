@@ -9,22 +9,19 @@ import java.util.Map;
 import java.util.function.Function;
 import java.util.regex.Pattern;
 
+import org.apache.commons.lang3.tuple.Pair;
+
 import io.github.eat_ram.cntrafficsymbols.v0d0.block.FluidloggableType;
 import net.minecraft.block.Block;
 import net.minecraft.block.MapColor;
-
-import org.apache.commons.lang3.tuple.Pair;
+import net.minecraft.state.property.Properties;
 import org.jetbrains.annotations.Contract;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
-import static io.github.eat_ram.cntrafficsymbols.v0d0.helper.FluidloggingConfig
-              .globToPattern;
-import static net.minecraft.state.property.Properties.WATERLOGGED;
-
 public abstract class MapColorConfig {
     public static final String DEFAULT_RULES =
-"highway_*hm=green/cyan;highway_km=green/cyan;barricades_1=orange/purple;*=clear";
+"*_*hm=green/cyan;highway_km=green/cyan;barricades_1=orange/purple;*=clear";
     private static final Map<String, MapColor> COLOR_MAP = new HashMap<>();
     private static @NotNull List<Function<String, @Nullable String>>
     rules = Collections.emptyList();
@@ -70,7 +67,7 @@ public abstract class MapColorConfig {
             if ("*".equals(patternStr)) {
                 list.add(s -> valStr);
             } else if (patternStr.contains("*") || patternStr.contains("?")) {
-                Pattern pattern = globToPattern(patternStr);
+                Pattern pattern = FluidloggingConfig.globToPattern(patternStr);
                 list.add(s -> pattern.matcher(s).matches() ? valStr : null);
             } else {
                 list.add(s -> s.equals(patternStr) ? valStr : null);
@@ -103,27 +100,28 @@ public abstract class MapColorConfig {
             return (color != null) ? color : MapColor.CLEAR;
         }
 
-        String dryStr = valStr.substring(0, slash).strip();
-        String wetStr = valStr.substring(slash + 1).strip();
-        MapColor dry = parseColor(dryStr);
-        if (dry == null) {
-            dry = MapColor.CLEAR;
+        String wfStr = valStr.substring(0, slash).strip();
+        String wtStr = valStr.substring(slash + 1).strip();
+        MapColor wfCol = parseColor(wfStr);
+        if (wfCol == null) {
+            wfCol = MapColor.CLEAR;
         }
 
         FluidloggableType type = FluidloggingConfig.resolve(path);
         if (type == FluidloggableType.NONE) {
-            return dry;
+            return wfCol;
         }
 
         if (type == FluidloggableType.VANILLA) {
-            MapColor wet = parseColor(wetStr);
-            return (wet == null || wet == dry) ? dry : Pair.of(dry, wet);
+            MapColor wtCol = parseColor(wtStr);
+            return (wtCol == null || wtCol == wfCol) ? wfCol :
+                   Pair.of(wfCol, wtCol);
         }
 
         Map<String, MapColor> fluidMap = new HashMap<>();
-        fluidMap.put("dry", dry);
-        if (wetStr.contains(":") || wetStr.contains(",")) {
-            for (String part : wetStr.split(",")) {
+        fluidMap.put("minecraft:empty", wfCol);
+        if (wtStr.contains(":") || wtStr.contains(",")) {
+            for (String part : wtStr.split(",")) {
                 int col = part.indexOf(':');
                 if (col != -1) {
                     String fName = part.substring(0, col).strip();
@@ -134,10 +132,10 @@ public abstract class MapColorConfig {
                 }
             }
         } else {
-            MapColor wet = parseColor(wetStr);
-            if (wet != null) {
-                fluidMap.put("water", wet);
-                fluidMap.put("minecraft:water", wet);
+            MapColor wtCol = parseColor(wtStr);
+            if (wtCol != null) {
+                fluidMap.put("water", wtCol);
+                fluidMap.put("minecraft:water", wtCol);
             }
         }
         return Collections.unmodifiableMap(fluidMap);
@@ -151,19 +149,20 @@ public abstract class MapColorConfig {
                    settings.mapColor((MapColor)colorConf) : settings;
         }
         if (colorConf instanceof Pair<?, ?> p) {
-            MapColor dry = (MapColor)p.getLeft();
-            MapColor wet = (MapColor)p.getRight();
+            MapColor wf = (MapColor)p.getLeft();
+            MapColor wt = (MapColor)p.getRight();
             return settings.mapColor(st -> (
-                st.getOrEmpty(WATERLOGGED).orElse(Boolean.FALSE)
-            ) ? wet : dry);
-        }/* else if (colorConf instanceof Map<?, ?> m) {
+                st.getOrEmpty(Properties.WATERLOGGED).orElse(Boolean.FALSE)
+            ) ? wt : wf);
+        }/*if (colorConf instanceof Map<?, ?> m) {
             @SuppressWarnings("unchecked")
             Map<String, MapColor> fluidMap = (Map<String, MapColor>)m;
-            MapColor dry = fluidMap.getOrDefault("dry", MapColor.CLEAR);
+            MapColor dft =
+            fluidMap.getOrDefault("minecraft:empty", MapColor.CLEAR);
             settings.mapColor(st -> {
                 FluidState fs = st.getFluidState();
                 if (fs.isEmpty()) {
-                    return dry;
+                    return dft;
                 }
                 Identifier fid = Registries.FLUID.getId(fs.getFluid());
                 MapColor mc = fluidMap.get(fid.toString());

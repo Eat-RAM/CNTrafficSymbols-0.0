@@ -36,7 +36,14 @@ TAGS: Dict[Tuple[str, str], Tuple[str, ...]] = {
     ("yellow_25_25_floor_line", "{0}"): (),
     ("white_25_yellow_25_floor_line", "{0}"): (),
     ("l2_traffic_lights", "{0}_swap"): (),
-    ("all_3_traffic_lights", "{0}_swap"): ()
+    ("all_3_traffic_lights", "{0}_swap"): (),
+    ("green_wideboard_1000x1000", "{0}_swap"): (),
+    ("green_wideboard_750x1000", "{0}_swap"): (),
+    ("green_wideboard_375x1000", "{0}_swap"): (),
+    ("green_wideboard_1000s500", "{0}_swap"): (),
+    ("green_wideboard_750x500", "{0}_swap"): (),
+    ("green_wideboard_500x500", "{0}_swap"): (),
+    ("yellow_wideboard", "{0}_swap"): ()
 }
 
 

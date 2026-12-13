@@ -6,7 +6,11 @@ import io.github.eat_ram.cntrafficsymbols.v0d0.block.be
 import io.github.eat_ram.cntrafficsymbols.v0d0.block.be
        .HighwayExitDistanceInfoNameBlockEntity;
 import io.github.eat_ram.cntrafficsymbols.v0d0.block.be
+       .HighwayExitNumberBlockEntity;
+import io.github.eat_ram.cntrafficsymbols.v0d0.block.be
        .HighwayHmSignBlockEntity;
+import io.github.eat_ram.cntrafficsymbols.v0d0.block.be
+       .MultiFuncSignBlockEntity;
 import io.github.eat_ram.cntrafficsymbols.v0d0.block.be
        .HighwayKmSignBlockEntity;
 import io.github.eat_ram.cntrafficsymbols.v0d0.block.be.RodWithLampBlockEntity;
@@ -74,20 +78,20 @@ public abstract class ModNetworking {
                 hmSign.markDirty();
                 world.updateListeners(pos, bst, bst, Block.NOTIFY_ALL);
             } else if (be instanceof
-                       HighwayExitDistanceInfoNameBlockEntity exitName) {
+                       HighwayExitDistanceInfoNameBlockEntity ediName) {
                 if (data.contains("CustomName")) {
                     String name = data.getString("CustomName", "");
-                    exitName
+                    ediName
                     .setCustomName(name.isEmpty() ? null : Text.literal(name));
                 }
-                exitName.markDirty();
+                ediName.markDirty();
                 world.updateListeners(pos, bst, bst, Block.NOTIFY_ALL);
             } else if (be instanceof
-                       HighwayExitDistanceInfoKmBlockEntity exitKm) {
+                       HighwayExitDistanceInfoKmBlockEntity ediKm) {
                 if (data.contains("km")) {
-                    exitKm.setKm(data.getFloat("km", 0f));
+                    ediKm.setKm(data.getFloat("km", 0f));
                 }
-                exitKm.markDirty();
+                ediKm.markDirty();
                 world.updateListeners(pos, bst, bst, Block.NOTIFY_ALL);
             } else if (be instanceof RodWithLampBlockEntity rodLamp) {
                 if (data.contains("Duration")) {
@@ -104,6 +108,22 @@ public abstract class ModNetworking {
                     world.setBlockState(pos, bst, Block.NOTIFY_ALL);
                 }
                 rodLamp.markDirty();
+                world.updateListeners(pos, bst, bst, Block.NOTIFY_ALL);
+            } else if (be instanceof HighwayExitNumberBlockEntity en) {
+                if (data.contains("Line1")) {
+                    en.setLine1(data.getString("Line1", ""));
+                }
+                if (data.contains("Line2")) {
+                    en.setLine2(data.getString("Line2", ""));
+                }
+                if (data.contains("ExitNumber")) {
+                    en.setExitNumber(data.getString("ExitNumber", ""));
+                }
+                en.markDirty();
+                world.updateListeners(pos, bst, bst, Block.NOTIFY_ALL);
+            } else if (be instanceof MultiFuncSignBlockEntity mf) {
+                mf.readFromNbt(data);
+                mf.markDirty();
                 world.updateListeners(pos, bst, bst, Block.NOTIFY_ALL);
             }
         });

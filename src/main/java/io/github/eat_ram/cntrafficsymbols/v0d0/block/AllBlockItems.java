@@ -1264,6 +1264,130 @@ public class AllBlockItems {
     registerNormal(AllBlocks.YELLOW_WIDE_GRID_LINE_CORNER1);
     public static final Item YELLOW_WIDE_GRID_LINE_CORNER2 =
     registerNormal(AllBlocks.YELLOW_WIDE_GRID_LINE_CORNER2);
+    public static final Item PRISM_DELINEATOR =
+    registerNormal(AllBlocks.PRISM_DELINEATOR);
+    public static final Item PRISM_DELINEATOR_1HM =
+    registerNormal(AllBlocks.PRISM_DELINEATOR_1HM);
+    public static final Item PRISM_DELINEATOR_2HM =
+    registerNormal(AllBlocks.PRISM_DELINEATOR_2HM);
+    public static final Item PRISM_DELINEATOR_3HM =
+    registerNormal(AllBlocks.PRISM_DELINEATOR_3HM);
+    public static final Item PRISM_DELINEATOR_4HM =
+    registerNormal(AllBlocks.PRISM_DELINEATOR_4HM);
+    public static final Item PRISM_DELINEATOR_5HM =
+    registerNormal(AllBlocks.PRISM_DELINEATOR_5HM);
+    public static final Item PRISM_DELINEATOR_6HM =
+    registerNormal(AllBlocks.PRISM_DELINEATOR_6HM);
+    public static final Item PRISM_DELINEATOR_7HM =
+    registerNormal(AllBlocks.PRISM_DELINEATOR_7HM);
+    public static final Item PRISM_DELINEATOR_8HM =
+    registerNormal(AllBlocks.PRISM_DELINEATOR_8HM);
+    public static final Item PRISM_DELINEATOR_9HM =
+    registerNormal(AllBlocks.PRISM_DELINEATOR_9HM);
+    public static final Item PRISM_DELINEATOR_LUMINOUS =
+    registerNormal(AllBlocks.PRISM_DELINEATOR_LUMINOUS);
+    public static final Item PRISM_DELINEATOR_LUMINOUS_1HM =
+    registerNormal(AllBlocks.PRISM_DELINEATOR_LUMINOUS_1HM);
+    public static final Item PRISM_DELINEATOR_LUMINOUS_2HM =
+    registerNormal(AllBlocks.PRISM_DELINEATOR_LUMINOUS_2HM);
+    public static final Item PRISM_DELINEATOR_LUMINOUS_3HM =
+    registerNormal(AllBlocks.PRISM_DELINEATOR_LUMINOUS_3HM);
+    public static final Item PRISM_DELINEATOR_LUMINOUS_4HM =
+    registerNormal(AllBlocks.PRISM_DELINEATOR_LUMINOUS_4HM);
+    public static final Item PRISM_DELINEATOR_LUMINOUS_5HM =
+    registerNormal(AllBlocks.PRISM_DELINEATOR_LUMINOUS_5HM);
+    public static final Item PRISM_DELINEATOR_LUMINOUS_6HM =
+    registerNormal(AllBlocks.PRISM_DELINEATOR_LUMINOUS_6HM);
+    public static final Item PRISM_DELINEATOR_LUMINOUS_7HM =
+    registerNormal(AllBlocks.PRISM_DELINEATOR_LUMINOUS_7HM);
+    public static final Item PRISM_DELINEATOR_LUMINOUS_8HM =
+    registerNormal(AllBlocks.PRISM_DELINEATOR_LUMINOUS_8HM);
+    public static final Item PRISM_DELINEATOR_LUMINOUS_9HM =
+    registerNormal(AllBlocks.PRISM_DELINEATOR_LUMINOUS_9HM);
+    public static final Item HIGHWAY_EXIT_NUMBER_SHORT_LEFT =
+    registerNormal(AllBlocks.HIGHWAY_EXIT_NUMBER_SHORT_LEFT);
+    public static final Item HIGHWAY_EXIT_NUMBER_SHORT_MIDDLE =
+    registerNormal(AllBlocks.HIGHWAY_EXIT_NUMBER_SHORT_MIDDLE);
+    public static final Item HIGHWAY_EXIT_NUMBER_SHORT_RIGHT =
+    registerNormal(AllBlocks.HIGHWAY_EXIT_NUMBER_SHORT_RIGHT);
+    public static final Item HIGHWAY_EXIT_NUMBER_LONG_LEFT =
+    registerNormal(AllBlocks.HIGHWAY_EXIT_NUMBER_LONG_LEFT);
+    public static final Item HIGHWAY_EXIT_NUMBER_LONG_MIDDLE =
+    registerNormal(AllBlocks.HIGHWAY_EXIT_NUMBER_LONG_MIDDLE);
+    public static final Item HIGHWAY_EXIT_NUMBER_LONG_RIGHT =
+    registerNormal(AllBlocks.HIGHWAY_EXIT_NUMBER_LONG_RIGHT);
+    public static final Item GREEN_MULTIFUNC_SIGN_TM =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_TM);
+    public static final Item GREEN_MULTIFUNC_SIGN_TM_H50 =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_TM_H50);
+    public static final Item GREEN_MULTIFUNC_SIGN_MM =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_MM);
+    public static final Item GREEN_MULTIFUNC_SIGN_BM =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_BM);
+    public static final Item GREEN_MULTIFUNC_SIGN_LS_TL =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_LS_TL);
+    public static final Item GREEN_MULTIFUNC_SIGN_LS_TL_H50 =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_LS_TL_H50);
+    public static final Item GREEN_MULTIFUNC_SIGN_LS_ML =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_LS_ML);
+    public static final Item GREEN_MULTIFUNC_SIGN_LS_BL =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_LS_BL);
+    public static final Item GREEN_MULTIFUNC_SIGN_LS_TR =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_LS_TR);
+    public static final Item GREEN_MULTIFUNC_SIGN_LS_TR_W75 =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_LS_TR_W75);
+    public static final Item GREEN_MULTIFUNC_SIGN_LS_TR_W50 =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_LS_TR_W50);
+    public static final Item GREEN_MULTIFUNC_SIGN_LS_TR_H50 =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_LS_TR_H50);
+    public static final Item GREEN_MULTIFUNC_SIGN_LS_TR_W75_H50 =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_LS_TR_W75_H50);
+    public static final Item GREEN_MULTIFUNC_SIGN_LS_TR_W50_H50 =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_LS_TR_W50_H50);
+    public static final Item GREEN_MULTIFUNC_SIGN_LS_MR =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_LS_MR);
+    public static final Item GREEN_MULTIFUNC_SIGN_LS_MR_W75 =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_LS_MR_W75);
+    public static final Item GREEN_MULTIFUNC_SIGN_LS_MR_W50 =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_LS_MR_W50);
+    public static final Item GREEN_MULTIFUNC_SIGN_LS_BR =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_LS_BR);
+    public static final Item GREEN_MULTIFUNC_SIGN_LS_BR_W75 =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_LS_BR_W75);
+    public static final Item GREEN_MULTIFUNC_SIGN_LS_BR_W50 =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_LS_BR_W50);
+    public static final Item GREEN_MULTIFUNC_SIGN_RS_TR =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_RS_TR);
+    public static final Item GREEN_MULTIFUNC_SIGN_RS_TR_H50 =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_RS_TR_H50);
+    public static final Item GREEN_MULTIFUNC_SIGN_RS_MR =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_RS_MR);
+    public static final Item GREEN_MULTIFUNC_SIGN_RS_BR =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_RS_BR);
+    public static final Item GREEN_MULTIFUNC_SIGN_RS_TL =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_RS_TL);
+    public static final Item GREEN_MULTIFUNC_SIGN_RS_TL_W75 =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_RS_TL_W75);
+    public static final Item GREEN_MULTIFUNC_SIGN_RS_TL_W50 =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_RS_TL_W50);
+    public static final Item GREEN_MULTIFUNC_SIGN_RS_TL_H50 =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_RS_TL_H50);
+    public static final Item GREEN_MULTIFUNC_SIGN_RS_TL_W75_H50 =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_RS_TL_W75_H50);
+    public static final Item GREEN_MULTIFUNC_SIGN_RS_TL_W50_H50 =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_RS_TL_W50_H50);
+    public static final Item GREEN_MULTIFUNC_SIGN_RS_ML =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_RS_ML);
+    public static final Item GREEN_MULTIFUNC_SIGN_RS_ML_W75 =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_RS_ML_W75);
+    public static final Item GREEN_MULTIFUNC_SIGN_RS_ML_W50 =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_RS_ML_W50);
+    public static final Item GREEN_MULTIFUNC_SIGN_RS_BL =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_RS_BL);
+    public static final Item GREEN_MULTIFUNC_SIGN_RS_BL_W75 =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_RS_BL_W75);
+    public static final Item GREEN_MULTIFUNC_SIGN_RS_BL_W50 =
+    registerNormal(AllBlocks.GREEN_MULTIFUNC_SIGN_RS_BL_W50);
     public static final Item WHITE_R1_12_C1_12_FLOOR_LINE =
     registerNormal(AllBlocks.WHITE_R1_12_C1_12_FLOOR_LINE);
     public static final Item WHITE_R1_12_C2_12_FLOOR_LINE =
@@ -1970,6 +2094,68 @@ public class AllBlockItems {
             e.add(YELLOW_WIDE_GRID_LINE_EDGE);
             e.add(YELLOW_WIDE_GRID_LINE_CORNER1);
             e.add(YELLOW_WIDE_GRID_LINE_CORNER2);
+            e.add(PRISM_DELINEATOR);
+            e.add(PRISM_DELINEATOR_1HM);
+            e.add(PRISM_DELINEATOR_2HM);
+            e.add(PRISM_DELINEATOR_3HM);
+            e.add(PRISM_DELINEATOR_4HM);
+            e.add(PRISM_DELINEATOR_5HM);
+            e.add(PRISM_DELINEATOR_6HM);
+            e.add(PRISM_DELINEATOR_7HM);
+            e.add(PRISM_DELINEATOR_8HM);
+            e.add(PRISM_DELINEATOR_9HM);
+            e.add(PRISM_DELINEATOR_LUMINOUS);
+            e.add(PRISM_DELINEATOR_LUMINOUS_1HM);
+            e.add(PRISM_DELINEATOR_LUMINOUS_2HM);
+            e.add(PRISM_DELINEATOR_LUMINOUS_3HM);
+            e.add(PRISM_DELINEATOR_LUMINOUS_4HM);
+            e.add(PRISM_DELINEATOR_LUMINOUS_5HM);
+            e.add(PRISM_DELINEATOR_LUMINOUS_6HM);
+            e.add(PRISM_DELINEATOR_LUMINOUS_7HM);
+            e.add(PRISM_DELINEATOR_LUMINOUS_8HM);
+            e.add(PRISM_DELINEATOR_LUMINOUS_9HM);
+            e.add(HIGHWAY_EXIT_NUMBER_SHORT_LEFT);
+            e.add(HIGHWAY_EXIT_NUMBER_SHORT_MIDDLE);
+            e.add(HIGHWAY_EXIT_NUMBER_SHORT_RIGHT);
+            e.add(HIGHWAY_EXIT_NUMBER_LONG_LEFT);
+            e.add(HIGHWAY_EXIT_NUMBER_LONG_MIDDLE);
+            e.add(HIGHWAY_EXIT_NUMBER_LONG_RIGHT);
+            e.add(GREEN_MULTIFUNC_SIGN_LS_TL);
+            e.add(GREEN_MULTIFUNC_SIGN_TM);
+            e.add(GREEN_MULTIFUNC_SIGN_LS_TR);
+            e.add(GREEN_MULTIFUNC_SIGN_RS_TL_W50);
+            e.add(GREEN_MULTIFUNC_SIGN_LS_TR_W50);
+            e.add(GREEN_MULTIFUNC_SIGN_RS_TL_W75);
+            e.add(GREEN_MULTIFUNC_SIGN_LS_TR_W75);
+            e.add(GREEN_MULTIFUNC_SIGN_RS_TL_H50);
+            e.add(GREEN_MULTIFUNC_SIGN_LS_TR_H50);
+            e.add(GREEN_MULTIFUNC_SIGN_LS_ML);
+            e.add(GREEN_MULTIFUNC_SIGN_MM);
+            e.add(GREEN_MULTIFUNC_SIGN_LS_MR);
+            e.add(GREEN_MULTIFUNC_SIGN_RS_BL_W50);
+            e.add(GREEN_MULTIFUNC_SIGN_LS_BR_W50);
+            e.add(GREEN_MULTIFUNC_SIGN_RS_BL_W75);
+            e.add(GREEN_MULTIFUNC_SIGN_LS_BR_W75);
+            e.add(GREEN_MULTIFUNC_SIGN_RS_TL_W75_H50);
+            e.add(GREEN_MULTIFUNC_SIGN_LS_TR_W75_H50);
+            e.add(GREEN_MULTIFUNC_SIGN_LS_BL);
+            e.add(GREEN_MULTIFUNC_SIGN_BM);
+            e.add(GREEN_MULTIFUNC_SIGN_LS_BR);
+            e.add(GREEN_MULTIFUNC_SIGN_LS_TL_H50);
+            e.add(GREEN_MULTIFUNC_SIGN_RS_TR_H50);
+            e.add(GREEN_MULTIFUNC_SIGN_RS_TL);
+            e.add(GREEN_MULTIFUNC_SIGN_RS_TR);
+            e.add(GREEN_MULTIFUNC_SIGN_RS_TL_W50_H50);
+            e.add(GREEN_MULTIFUNC_SIGN_LS_TR_W50_H50);
+            e.add(GREEN_MULTIFUNC_SIGN_TM_H50);
+            e.add(GREEN_MULTIFUNC_SIGN_LS_MR_W75);
+            e.add(GREEN_MULTIFUNC_SIGN_LS_MR_W50);
+            e.add(GREEN_MULTIFUNC_SIGN_RS_MR);
+            e.add(GREEN_MULTIFUNC_SIGN_RS_BR);
+            e.add(GREEN_MULTIFUNC_SIGN_RS_ML);
+            e.add(GREEN_MULTIFUNC_SIGN_RS_ML_W75);
+            e.add(GREEN_MULTIFUNC_SIGN_RS_ML_W50);
+            e.add(GREEN_MULTIFUNC_SIGN_RS_BL);
             for (Item i : FLOOR_LINE_CROSS_ITEMS) {
                 e.add(i);
             }

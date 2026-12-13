@@ -173,14 +173,30 @@ implements net.minecraft.block.BlockEntityProvider {
     }
 
     public static int getHmDigit(net.minecraft.block.Block block) {
-        if (block == AllBlocks.HIGHWAY_2HM) return 2;
-        if (block == AllBlocks.HIGHWAY_3HM) return 3;
-        if (block == AllBlocks.HIGHWAY_4HM) return 4;
-        if (block == AllBlocks.HIGHWAY_5HM) return 5;
-        if (block == AllBlocks.HIGHWAY_6HM) return 6;
-        if (block == AllBlocks.HIGHWAY_7HM) return 7;
-        if (block == AllBlocks.HIGHWAY_8HM) return 8;
-        if (block == AllBlocks.HIGHWAY_9HM) return 9;
+        if (block == AllBlocks.HIGHWAY_2HM ||
+            block == AllBlocks.PRISM_DELINEATOR_2HM ||
+            block == AllBlocks.PRISM_DELINEATOR_LUMINOUS_2HM) return 2;
+        if (block == AllBlocks.HIGHWAY_3HM ||
+            block == AllBlocks.PRISM_DELINEATOR_3HM ||
+            block == AllBlocks.PRISM_DELINEATOR_LUMINOUS_3HM) return 3;
+        if (block == AllBlocks.HIGHWAY_4HM ||
+            block == AllBlocks.PRISM_DELINEATOR_4HM ||
+            block == AllBlocks.PRISM_DELINEATOR_LUMINOUS_4HM) return 4;
+        if (block == AllBlocks.HIGHWAY_5HM ||
+            block == AllBlocks.PRISM_DELINEATOR_5HM ||
+            block == AllBlocks.PRISM_DELINEATOR_LUMINOUS_5HM) return 5;
+        if (block == AllBlocks.HIGHWAY_6HM ||
+            block == AllBlocks.PRISM_DELINEATOR_6HM ||
+            block == AllBlocks.PRISM_DELINEATOR_LUMINOUS_6HM) return 6;
+        if (block == AllBlocks.HIGHWAY_7HM ||
+            block == AllBlocks.PRISM_DELINEATOR_7HM ||
+            block == AllBlocks.PRISM_DELINEATOR_LUMINOUS_7HM) return 7;
+        if (block == AllBlocks.HIGHWAY_8HM ||
+            block == AllBlocks.PRISM_DELINEATOR_8HM ||
+            block == AllBlocks.PRISM_DELINEATOR_LUMINOUS_8HM) return 8;
+        if (block == AllBlocks.HIGHWAY_9HM ||
+            block == AllBlocks.PRISM_DELINEATOR_9HM ||
+            block == AllBlocks.PRISM_DELINEATOR_LUMINOUS_9HM) return 9;
         return 1;
     }
 }

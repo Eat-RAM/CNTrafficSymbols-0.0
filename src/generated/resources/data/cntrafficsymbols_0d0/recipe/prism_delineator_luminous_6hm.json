@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": "cntrafficsymbols_0d0:prism_delineator_luminous",
+    "S": "cntrafficsymbols_0d0:highway_6hm"
+  },
+  "pattern": [
+    "RS"
+  ],
+  "result": {"id": "cntrafficsymbols_0d0:prism_delineator_luminous_6hm"},
+  "show_notification": true
+}

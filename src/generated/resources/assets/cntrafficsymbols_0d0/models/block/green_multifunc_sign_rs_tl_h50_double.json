@@ -1,0 +1,7 @@
+{
+  "parent": "cntrafficsymbols_0d0:block/wideboard_double_dh500",
+  "textures": {
+    "front": "cntrafficsymbols_0d0:block/green_multifunc_sign_rs_tl_h50",
+    "side": "cntrafficsymbols_0d0:block/full_square_backboard"
+  }
+}

@@ -2,7 +2,7 @@
   "parent": "cntrafficsymbols_0d0:block/wideboard_wall",
   "textures": {
     "front": "cntrafficsymbols_0d0:block/keep_space_variant1_upper",
-    "back": "cntrafficsymbols_0d0:block/full_square_backboard",
-    "side": "cntrafficsymbols_0d0:block/full_square_backboard"
+    "side": "cntrafficsymbols_0d0:block/full_square_backboard",
+    "back": "cntrafficsymbols_0d0:block/full_square_backboard"
   }
 }

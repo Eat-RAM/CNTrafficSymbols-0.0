@@ -1,5 +1,6 @@
 package io.github.eat_ram.cntrafficsymbols.v0d0.client.render.be;
 
+import io.github.eat_ram.cntrafficsymbols.v0d0.client.render.ShadeColorHelper;
 import net.minecraft.block.BlockState;
 import net.minecraft.client.font.TextRenderer;
 import net.minecraft.client.render.block.entity.BlockEntityRendererFactory;
@@ -8,8 +9,13 @@ import net.minecraft.client.util.math.MatrixStack;
 import net.minecraft.text.Text;
 import net.minecraft.util.math.RotationAxis;
 import net.minecraft.util.math.Vec3d;
+import io.github.eat_ram.cntrafficsymbols.core.struct.HorPosition9;
+import io.github.eat_ram.cntrafficsymbols.v0d0.block.PrismDelineatorBlock;
+import io.github.eat_ram.cntrafficsymbols.v0d0.block
+       .PrismDelineatorWithHmBlock;
 import io.github.eat_ram.cntrafficsymbols.v0d0.block.be
        .HighwayHmSignBlockEntity;
+import org.joml.Vector2dc;
 
 import static io.github.eat_ram.cntrafficsymbols.core.struct.Attachment3
               .ATTACHMENT;
@@ -21,6 +27,8 @@ public class HighwayHmSignBERenderer
 implements CustomBERenderer<HighwayHmSignBlockEntity> {
     private static final Vec3d TEXT_OFFSET =
     new Vec3d(0, 0.1640625, 0.0234375);
+    private static final Vec3d POST_TEXT_OFFSET =
+    new Vec3d(0, 0.0390625, 0.048875);
     public static final float UP_OFFSET = 0.4375f;
     public static final float DOWN_OFFSET = -0.4375f;
     private final TextRenderer tr;
@@ -45,12 +53,29 @@ implements CustomBERenderer<HighwayHmSignBlockEntity> {
         wrld != null ? getBlockBrightness(wrld, ett.getPos()) : 15728880;
         BlockState st = ett.getCachedState();
         matrices.push();
-        this.setAngles(matrices, st.get(FACING).isWall() ? (
-            26 - st.get(FACING).id
-        ) * 90f : (((32 - st.get(FACING).id) % 16) * 22.5f), st);
-        this.renderText(matrices, light, queue, tx, true);
-        if (!st.get(FACING).isSingle()) {
-            this.renderText(matrices, light, queue, tx, false);
+        if (st.getBlock() instanceof PrismDelineatorWithHmBlock) {
+            Vector2dc c = PrismDelineatorBlock.SUB_CENTERS.get(
+                st.get(HorPosition9.POSITION).id
+            );
+            matrices.translate(c.x(), 0.9124756, c.y());
+            float deg = switch (st.get(PrismDelineatorBlock.FACING)) {
+                case SOUTH -> 90f;
+                case EAST -> 180f;
+                case NORTH -> 270f;
+                default -> 0f;
+            };
+            matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(deg));
+            this
+            .renderText(matrices, light, queue, tx, true, POST_TEXT_OFFSET);
+        } else {
+            this.setAngles(matrices, st.get(FACING).isWall() ? (
+                26 - st.get(FACING).id
+            ) * 90f : (((32 - st.get(FACING).id) % 16) * 22.5f), st);
+            this.renderText(matrices, light, queue, tx, true, TEXT_OFFSET);
+            if (!st.get(FACING).isSingle()) {
+                this
+                .renderText(matrices, light, queue, tx, false, TEXT_OFFSET);
+            }
         }
         matrices.pop();
     }
@@ -72,11 +97,11 @@ implements CustomBERenderer<HighwayHmSignBlockEntity> {
 
     void renderText(
         MatrixStack matrices, int light, OrderedRenderCommandQueue queue,
-        Text tx, boolean front
+        Text tx, boolean front, Vec3d offset
     ) {
         matrices.push();
-        setTextAngles(matrices, front, TEXT_OFFSET);
-        int i = 0xff009030;
+        setTextAngles(matrices, front, offset);
+        int i = ShadeColorHelper.shadeColor(matrices, 0xff009030);
         int j = 16;
         net.minecraft.text.OrderedText odt = tx.asOrderedText();
         queue.submitText(
